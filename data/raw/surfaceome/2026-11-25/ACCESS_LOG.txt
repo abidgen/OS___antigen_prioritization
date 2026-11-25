@@ -1,0 +1,1 @@
+2026-11-25T02:10:01-05:00	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6243280/supplementaryFiles (local copy: /tmp/claude-1000/-media-wrath-antigen-prioritization/93f9ce2e-7444-40be-bdea-c9981361b873/scratchpad/epmc_supp/PMC6243280_supp.zip)	PMC6243280_supp.zip -> pnas.1808790115.sd01.xls

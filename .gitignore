@@ -1,0 +1,32 @@
+# Raw downloads: immutable, large, re-fetchable via scripts/phase0b/fetch_*.sh (CLAUDE.md §8).
+# Only their provenance records are versioned.
+data/raw/**
+!data/raw/**/
+!data/raw/**/ACCESS_LOG.txt
+!data/raw/**/SHA256SUMS
+!data/raw/**/MANIFEST.txt
+
+# Large derived extracts (multi-GB RDS/h5ad; regenerable from data/raw)
+data/interim/extract_cite_meta/
+data/interim/extract_spatial/
+data/interim/phase0b/census_cells.parquet
+data/interim/phase0b/cite_9donor_metadata.tsv
+data/interim/phase0b/cite_annotated_metadata.tsv
+
+# Publisher PDFs / supplementary files kept locally for reading — not ours to redistribute
+GSE245108/
+GSE253355/
+Hanemaaijer_2026/
+
+# Tooling
+.claude/settings.local.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.nextflow*
+work/
+
+# Owner's private planning notes — never committed
+CLAUDE.md
+PROJECT_OUTLINE.md
+PROJECT_PLAN_REVIEW.md

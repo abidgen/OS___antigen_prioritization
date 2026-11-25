@@ -1,0 +1,27 @@
+date: 2026-11-24T14:01:01-05:00
+config: /media/wrath/antigen_prioritization/config/liability_tiers.yaml (38d8bc5e4dd7)
+
+min_cells_per_person=20  pilot_floor=10  sensitivity=20  exclude_prenatal=True
+
+                           id       role accepted_assays  persons_qualified_cell  persons_qualified_nucleus  persons_qualified_atlas  prenatal_persons_excluded  persons_qualified_accepted  meets_pilot_floor_10  meets_sensitivity_floor_20
+                   marrow_HSC   required    cite_seq_rna                     NaN                        NaN                      9.0                        NaN                           9                 False                       False
+     marrow_early_progenitors supporting    cite_seq_rna                     NaN                        NaN                      9.0                        NaN                           9                 False                       False
+                     lung_AT2   required            cell                   213.0                       28.0                      NaN                       26.0                         213                  True                        True
+                     lung_AT1   required            cell                   147.0                       21.0                      NaN                       14.0                         147                  True                        True
+   lung_capillary_endothelium   required            cell                   106.0                       15.0                      NaN                       12.0                         106                  True                        True
+                    lung_club supporting            cell                    68.0                       15.0                      NaN                       12.0                          68                  True                        True
+          heart_cardiomyocyte   required    cell,nucleus                     7.0                      109.0                      NaN                       21.0                         116                  True                        True
+            heart_endothelium   required            cell                    28.0                       76.0                      NaN                       12.0                          28                  True                        True
+                 brain_neuron   required            cell                   125.0                      658.0                      NaN                      119.0                         125                  True                        True
+              brain_astrocyte   required            cell                   104.0                      686.0                      NaN                       86.0                         104                  True                        True
+        brain_oligodendrocyte   required            cell                    85.0                      690.0                      NaN                       62.0                          85                  True                        True
+      brain_mural_endothelial   required            cell                    17.0                      479.0                      NaN                       43.0                          17                  True                       False
+              kidney_podocyte   required            cell                    14.0                       32.0                      NaN                       11.0                          14                  True                       False
+       kidney_proximal_tubule   required            cell                    84.0                       46.0                      NaN                       15.0                          84                  True                        True
+kidney_glomerular_endothelium supporting            cell                     7.0                        8.0                      NaN                        0.0                           7                 False                       False
+             liver_hepatocyte   required            cell                    51.0                       10.0                      NaN                       14.0                          51                  True                        True
+          liver_cholangiocyte   required            cell                    33.0                        7.0                      NaN                        0.0                          33                  True                        True
+ liver_sinusoidal_endothelium   required            cell                    45.0                        4.0                      NaN                        0.0                          45                  True                        True
+
+required compartments below pilot floor: 1 / 15 -> ['marrow_HSC']
+wrote /media/wrath/antigen_prioritization/data/interim/phase0b/tier_coverage.tsv

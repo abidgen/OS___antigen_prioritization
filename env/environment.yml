@@ -1,0 +1,40 @@
+# osteosarcoma-cart-target-discovery — development environment
+# Phase 0. Pins are major.minor; the fully solved env is exported to
+# env/environment.lock.yml after creation, with the machine-specific `prefix:` stripped.
+name: osarc-cart
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # workflow
+  - python=3.12
+  - nextflow=24.10
+  - openjdk=21        # nextflow runtime
+  # core numerics / tables
+  - pandas=2.2
+  - numpy=1.26
+  - xlrd=2.0           # reads the legacy .xls of PNAS Dataset S1 (Bausch-Fluck surfaceome)
+  - scipy=1.14
+  - pyarrow=17.0
+  - openpyxl=3.1
+  - pyyaml=6.0
+  # single-cell
+  - anndata=0.10
+  - scanpy=1.10
+  - h5py=3.11
+  - igraph=0.10
+  - leidenalg=0.10
+  # normal-tissue reference access (Phase 0b inventory + Phase 2 ingest)
+  - cellxgene-census=1.18
+  # provenance / IO
+  - requests=2.32
+  - tqdm=4.66
+  # testing
+  - pytest=8.3
+  - pytest-cov=5.0
+  # R: ONLY to export metadata out of the atlas .RDS objects into TSV.
+  # No analysis runs in R. r-seuratobject alone deserializes the Seurat S4 objects;
+  # full Seurat is deliberately NOT installed - it is not needed for a metadata
+  # export, and its absence only suppresses printing the SCT assay dimensions.
+  - r-base=4.5
+  - r-seuratobject=5.4

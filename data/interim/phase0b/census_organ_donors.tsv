@@ -1,0 +1,11 @@
+organ_query	suspension_type	n_cells	n_datasets	n_collections	n_donor_records	n_persons_liberal	n_persons_conservative
+brain	cell	4446356	38	12	1930	201	200
+brain	nucleus	14093475	150	31	1222	861	850
+heart	cell	253615	9	9	40	40	40
+heart	nucleus	1709422	11	10	149	149	149
+kidney	cell	454057	13	12	125	125	120
+kidney	nucleus	203992	5	5	48	48	48
+liver	cell	774297	21	14	287	127	127
+liver	nucleus	181729	4	4	20	20	20
+lung	cell	2632674	29	25	467	461	460
+lung	nucleus	516154	7	7	45	45	45

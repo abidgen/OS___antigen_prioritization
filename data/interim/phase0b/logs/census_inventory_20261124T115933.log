@@ -1,0 +1,39 @@
+date:   2026-11-24T11:59:33-05:00
+host:   abid-AMD-Ryzen-7-9800X3D-8-Core-Processor
+python: /home/abid/miniforge3/envs/osarc-cart/bin/python (3.12.16)
+mode:   parquet
+cmd:    /home/abid/miniforge3/envs/osarc-cart/bin/python -I /media/wrath/antigen_prioritization/scripts/phase0b/census_inventory.py /media/wrath/antigen_prioritization/data/interim/phase0b/census --from-parquet
+
+loaded 41,328,941 cells from /media/wrath/antigen_prioritization/data/interim/phase0b/census_cells.parquet (no Census query; release is whatever the parquet was built from)
+
+== per-organ x suspension_type (ALL disease states) ==
+organ_query suspension_type  n_cells  n_donor_records  n_donor_labels_lower_bound  n_datasets  n_cell_types
+      brain            cell  5928920             2239                         501          46           165
+      brain         nucleus 23038189             2715                        2186         162           121
+      heart            cell   315202               70                          69          10            65
+      heart         nucleus  2789619              293                         291          13            61
+     kidney            cell  1006588              201                         192          18           159
+     kidney         nucleus   457354              120                         120           6            54
+      liver            cell  1031867              368                         202          28           163
+      liver         nucleus   593471               51                          51           7            50
+       lung            cell  5331844              959                         942          40           255
+       lung         nucleus   835887               94                          94           7           115
+
+== disease == 'normal' only ==
+organ_query suspension_type  n_cells  n_donor_records  n_donor_labels_lower_bound  n_datasets  n_cell_types
+      brain            cell  4446356             1930                         200          38           138
+      brain         nucleus 14093475             1222                         840         150           117
+      heart            cell   253615               40                          39           9            65
+      heart         nucleus  1709422              149                         147          11            61
+     kidney            cell   454057              125                         120          13           149
+     kidney         nucleus   203992               48                          48           5            54
+      liver            cell   774297              287                         121          21           154
+      liver         nucleus   181729               20                          20           4            30
+       lung            cell  2632674              467                         454          29           246
+       lung         nucleus   516154               45                          45           7           113
+
+NOTE: n_donor_records counts (dataset_id, donor_id) pairs - RECORDS, pending overlap checks. n_donor_labels_lower_bound counts bare labels and is a LOWER BOUND. Neither is the number of independent people.
+
+wrote dataset x compartment coverage: 4,045 rows
+
+wrote /media/wrath/antigen_prioritization/data/interim/phase0b/census_cells.parquet / _summary.tsv / _normal_summary.tsv / _dataset_by_compartment.tsv

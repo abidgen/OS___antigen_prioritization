@@ -1,0 +1,29 @@
+date:   2026-11-24T12:07:51-05:00
+python: /home/abid/miniforge3/envs/osarc-cart/bin/python
+mode:   cache
+cmd:    /home/abid/miniforge3/envs/osarc-cart/bin/python -I /media/wrath/antigen_prioritization/scripts/phase0b/census_donor_overlap.py /media/wrath/antigen_prioritization/data/interim/phase0b/census --from-cache
+
+
+== bare labels appearing in >1 dataset, by class ==
+class
+within_collection_reuse       319
+label_collision                35
+cross_collection_candidate     34
+generic_cross_collection       28
+
+== disease == 'normal', primary only: records vs estimated persons ==
+organ_query suspension_type  n_cells  n_datasets  n_collections  n_donor_records  n_persons_liberal  n_persons_conservative
+      brain            cell  4446356          38             12             1930                201                     200
+      brain         nucleus 14093475         150             31             1222                861                     850
+      heart            cell   253615           9              9               40                 40                      40
+      heart         nucleus  1709422          11             10              149                149                     149
+     kidney            cell   454057          13             12              125                125                     120
+     kidney         nucleus   203992           5              5               48                 48                      48
+      liver            cell   774297          21             14              287                127                     127
+      liver         nucleus   181729           4              4               20                 20                      20
+       lung            cell  2632674          29             25              467                461                     460
+       lung         nucleus   516154           7              7               45                 45                      45
+
+wrote compartment table: 1,127 rows
+
+NOTE: one person deposited under different labels in different collections is invisible to metadata; n_persons_conservative is the most-merged estimate this metadata supports, not a strict lower bound.

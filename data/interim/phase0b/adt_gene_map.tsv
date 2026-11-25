@@ -1,0 +1,145 @@
+adt_feature	target	hgnc_symbols	mapping_status	mapping_source_note
+Hu.CD101	CD101	CD101	exact	hgnc_cd
+Hu.CD103	CD103	ITGAE	exact	hgnc_cd
+Hu.CD105_43A3	CD105	ENG	exact	hgnc_cd
+Hu.CD107a	CD107a	LAMP1	exact	override
+Hu.CD112	CD112	NECTIN2	exact	hgnc_cd
+Hu.CD115	CD115	CSF1R	exact	hgnc_cd
+Hu.CD119	CD119	IFNGR1	exact	hgnc_cd
+Hu.CD11a	CD11a	ITGAL	exact	override
+Hu.CD11b	CD11b	ITGAM	exact	override
+Hu.CD11c	CD11c	ITGAX	exact	override
+Hu.CD122	CD122	IL2RB	exact	hgnc_cd
+Hu.CD123	CD123	IL3RA	exact	hgnc_cd
+Hu.CD124	CD124	IL4R	exact	hgnc_cd
+Hu.CD127	CD127	IL7R	exact	hgnc_cd
+Hu.CD13	CD13	ANPEP	exact	hgnc_cd
+Hu.CD134	CD134	TNFRSF4	exact	hgnc_cd
+Hu.CD137	CD137	TNFRSF9	exact	hgnc_cd
+Hu.CD141	CD141	THBD	exact	hgnc_cd
+Hu.CD142	CD142	F3	exact	hgnc_cd
+Hu.CD146	CD146	MCAM	exact	hgnc_cd
+Hu.CD14_M5E2	CD14	CD14	exact	hgnc_cd
+Hu.CD152	CD152	CTLA4	exact	hgnc_cd
+Hu.CD154	CD154	CD40LG	exact	hgnc_cd
+Hu.CD155	CD155	PVR	exact	hgnc_cd
+Hu.CD158	CD158	KIR2DL1|KIR2DS1|KIR2DS3|KIR2DS5	multi_gene	override; KIR2DL1/S1/S3/S5 family antibody
+Hu.CD158b	CD158b	KIR2DL2|KIR2DL3|KIR2DS2	multi_gene	override; KIR2DL2/L3/S2
+Hu.CD158e1	CD158e1	KIR3DL1	exact	override
+Hu.CD16	CD16	FCGR3A|FCGR3B	multi_gene	override; CD16a/b not distinguished
+Hu.CD161	CD161	KLRB1	exact	hgnc_cd
+Hu.CD162	CD162	SELPLG	exact	hgnc_cd
+Hu.CD163	CD163	CD163	exact	hgnc_cd
+Hu.CD169	CD169	SIGLEC1	exact	hgnc_cd
+Hu.CD172a	CD172a	SIRPA	exact	override
+Hu.CD18	CD18	ITGB2	exact	hgnc_cd
+Hu.CD185	CD185	CXCR5	exact	hgnc_cd
+Hu.CD19	CD19	CD19	exact	hgnc_cd
+Hu.CD192	CD192	CCR2	exact	hgnc_cd
+Hu.CD194	CD194	CCR4	exact	hgnc_cd
+Hu.CD195	CD195	CCR5	exact	hgnc_cd
+Hu.CD196	CD196	CCR6	exact	hgnc_cd
+Hu.CD1c	CD1c	CD1C	exact	override
+Hu.CD1d	CD1d	CD1D	exact	override
+Hu.CD2	CD2	CD2	exact	hgnc_cd
+Hu.CD201	CD201	PROCR	exact	hgnc_cd
+Hu.CD20_2H7	CD20	MS4A1	exact	hgnc_cd
+Hu.CD21	CD21	CR2	exact	hgnc_cd
+Hu.CD22	CD22	CD22	exact	hgnc_cd
+Hu.CD223	CD223	LAG3	exact	hgnc_cd
+Hu.CD224	CD224	GGT1	exact	hgnc_cd
+Hu.CD226_11A8	CD226	CD226	exact	hgnc_cd
+Hu.CD23	CD23	FCER2	exact	hgnc_cd
+Hu.CD24	CD24	CD24	exact	hgnc_cd
+Hu.CD244	CD244	CD244	exact	hgnc_cd
+Hu.CD25	CD25	IL2RA	exact	hgnc_cd
+Hu.CD26	CD26	DPP4	exact	hgnc_cd
+Hu.CD268	CD268	TNFRSF13C	exact	hgnc_cd
+Hu.CD27	CD27	CD27	exact	hgnc_cd
+Hu.CD270	CD270	TNFRSF14	exact	hgnc_cd
+Hu.CD271	CD271	NGFR	exact	hgnc_cd
+Hu.CD272	CD272	BTLA	exact	hgnc_cd
+Hu.CD274	CD274	CD274	exact	hgnc_cd
+Hu.CD279	CD279	PDCD1	exact	hgnc_cd
+Hu.CD28	CD28	CD28	exact	hgnc_cd
+Hu.CD29	CD29	ITGB1	exact	hgnc_cd
+Hu.CD303	CD303	CLEC4C	exact	hgnc_cd
+Hu.CD304	CD304	NRP1	exact	hgnc_cd
+Hu.CD31	CD31	PECAM1	exact	hgnc_cd
+Hu.CD314	CD314	KLRK1	exact	hgnc_cd
+Hu.CD319	CD319	SLAMF7	exact	hgnc_cd
+Hu.CD32	CD32	FCGR2A|FCGR2B|FCGR2C	multi_gene	override; CD32 a/b/c not distinguished
+Hu.CD328	CD328	SIGLEC7	exact	override
+Hu.CD33	CD33	CD33	exact	hgnc_cd
+Hu.CD335	CD335	NCR1	exact	hgnc_cd
+Hu.CD34	CD34	CD34	exact	hgnc_cd
+Hu.CD35	CD35	CR1	exact	hgnc_cd
+Hu.CD352	CD352	SLAMF6	exact	override
+Hu.CD36	CD36	CD36	exact	hgnc_cd
+Hu.CD38_HIT2	CD38	CD38	exact	hgnc_cd
+Hu.CD39	CD39	ENTPD1	exact	hgnc_cd
+Hu.CD3_UCHT1	CD3	CD3E	exact	override; clone UCHT1 binds CD3 epsilon
+Hu.CD40	CD40	CD40	exact	hgnc_cd
+Hu.CD41	CD41	ITGA2B	exact	hgnc_cd
+Hu.CD42b	CD42b	GP1BA	exact	hgnc_cd
+Hu.CD45RA	CD45RA	PTPRC	isoform_specific	override; CD45RA isoform of PTPRC
+Hu.CD45RO	CD45RO	PTPRC	isoform_specific	override; CD45RO isoform of PTPRC
+Hu.CD45_HI30	CD45	PTPRC	exact	override; pan-CD45 clone HI30
+Hu.CD47	CD47	CD47	exact	hgnc_cd
+Hu.CD48	CD48	CD48	exact	hgnc_cd
+Hu.CD49a	CD49a	ITGA1	exact	override
+Hu.CD49b	CD49b	ITGA2	exact	override
+Hu.CD49d	CD49d	ITGA4	exact	override
+Hu.CD4_RPA.T4	CD4	CD4	exact	override
+Hu.CD5	CD5	CD5	exact	hgnc_cd
+Hu.CD52	CD52	CD52	exact	hgnc_cd
+Hu.CD54	CD54	ICAM1	exact	hgnc_cd
+Hu.CD56	CD56	NCAM1	exact	hgnc_cd
+Hu.CD57	CD57	B3GAT1	glycan_epitope	override; HNK-1 carbohydrate; B3GAT1 is the synthase
+Hu.CD58	CD58	CD58	exact	hgnc_cd
+Hu.CD62L	CD62L	SELL	exact	override
+Hu.CD62P	CD62P	SELP	exact	override
+Hu.CD63	CD63	CD63	exact	hgnc_cd
+Hu.CD64	CD64	FCGR1A	exact	override; FCGR1A; FCGR1B transcript exists but CD64 = FcgRIa
+Hu.CD69	CD69	CD69	exact	hgnc_cd
+Hu.CD7	CD7	CD7	exact	hgnc_cd
+Hu.CD71	CD71	TFRC	exact	hgnc_cd
+Hu.CD72	CD72	CD72	exact	hgnc_cd
+Hu.CD73	CD73	NT5E	exact	hgnc_cd
+Hu.CD79b	CD79b	CD79B	exact	override
+Hu.CD8	CD8	CD8A|CD8B	multi_gene	override; CD8 antibody; alpha/beta chain not stated
+Hu.CD81	CD81	CD81	exact	hgnc_cd
+Hu.CD82	CD82	CD82	exact	hgnc_cd
+Hu.CD83	CD83	CD83	exact	hgnc_cd
+Hu.CD85j	CD85j	LILRB1	exact	override
+Hu.CD86	CD86	CD86	exact	hgnc_cd
+Hu.CD88	CD88	C5AR1	exact	hgnc_cd
+Hu.CD9	CD9	CD9	exact	hgnc_cd
+Hu.CD90	CD90	THY1	exact	hgnc_cd
+Hu.CD93	CD93	CD93	exact	hgnc_cd
+Hu.CD94	CD94	KLRD1	exact	hgnc_cd
+Hu.CD95	CD95	FAS	exact	hgnc_cd
+Hu.CX3CR1	CX3CR1	CX3CR1	exact	hgnc_symbol
+Hu.FceRIa	FceRIa	FCER1A	exact	override
+Hu.HLA.ABC	HLA.ABC	HLA-A|HLA-B|HLA-C	multi_gene	override; pan class I
+Hu.HLA.DR	HLA.DR	HLA-DRA|HLA-DRB1|HLA-DRB3|HLA-DRB4|HLA-DRB5	multi_gene	override; HLA-DR alpha/beta
+Hu.HLA.E	HLA.E	HLA-E	exact	override
+Hu.IgD	IgD	IGHD	complex	override; BCR isotype
+Hu.IgM	IgM	IGHM	complex	override; BCR isotype
+Hu.KLRG1	KLRG1	KLRG1	exact	hgnc_symbol
+Hu.LOX.1	LOX.1	OLR1	exact	override; LOX-1
+Hu.Podoplanin	Podoplanin	PDPN	exact	override
+Hu.TCR.AB	TCR.AB		complex	override; TCR alpha/beta, rearranged
+Hu.TCR.Va7.2	TCR.Va7.2	TRAV1-2	complex	override; TCR V segment, rearranged
+Hu.TCR.Vd2	TCR.Vd2	TRDV2	complex	override; TCR V segment, rearranged
+Hu.TIGIT	TIGIT	TIGIT	exact	hgnc_symbol
+HuMs.CD44	CD44	CD44	exact	hgnc_symbol
+HuMs.CD49f	CD49f	ITGA6	exact	override
+HuMs.integrin.b7	integrin.b7	ITGB7	exact	override
+HuMsRt.CD278	CD278	ICOS	exact	hgnc_cd
+Isotype_MOPC.173			control	isotype control
+Isotype_MOPC.21			control	isotype control
+Isotype_MPC.11			control	isotype control
+Isotype_RTK2071			control	isotype control
+Isotype_RTK2758			control	isotype control
+Isotype_RTK4530			control	isotype control

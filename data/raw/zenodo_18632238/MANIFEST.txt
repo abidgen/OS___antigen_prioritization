@@ -1,0 +1,9 @@
+# Zenodo record 18632238 (concept DOI 10.5281/zenodo.14168864)
+# Hanemaaijer et al. 2026 Nat Immunol - pediatric bone marrow atlas
+# Downloaded: 2026-11-23T13:38:09-05:00
+# key<TAB>expected_md5<TAB>size_bytes<TAB>md5_verified
+20260213_loupe.zip	a92493288ec4b2c424e5c8fc8a24a93a	850743127	OK
+Figure_scripts.zip	a604ffdd075d2bf7a2b8d4dbe96bbe5e	4226204	OK
+20250917_spatial.zip	a6203715480c58b5b5769194e046aabe	1278148779	OK
+20250917_cite.zip	04a15667b17685e86471aae8a2754cd0	13368999201	OK
+20250917_legendplex.zip	a213e6377032524b6d58d8ab658ff768	5542	OK

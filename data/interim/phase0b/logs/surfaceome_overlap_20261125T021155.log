@@ -1,0 +1,21 @@
+date: 2026-11-25T02:11:55-05:00
+surfaceome: /media/wrath/antigen_prioritization/data/raw/surfaceome/2026-11-25/pnas.1808790115.sd01.xls
+hgnc: /media/wrath/antigen_prioritization/data/raw/hgnc/2026-11-24/hgnc_complete_set.txt
+
+surfaceome rows: 2,886 (2,886 distinct accessions)
+cite_rna: 16 runs, identical universe of 36,601 genes
+                                        assay  n_measurable  of_surfaceome  fraction
+                                    adt_exact           114           2886    0.0395
+                                adt_ambiguous           101           2886    0.0350
+                                       xenium           240           2886    0.0832
+                                     cite_rna          2802           2886    0.9709
+                    adt_exact__distinct_genes           114           2801    0.0407
+                adt_ambiguous__distinct_genes            22           2801    0.0079
+                       xenium__distinct_genes           161           2801    0.0575
+                     cite_rna__distinct_genes          2719           2801    0.9707
+                              id_status=exact          2794           2886    0.9681
+id_status=no_hgnc_uniprot_fallback_table_gene            88           2886    0.0305
+                         id_status=multi_hgnc             2           2886    0.0007
+   id_status=unresolved_no_hgnc_no_table_gene             2           2886    0.0007
+
+wrote /media/wrath/antigen_prioritization/data/interim/phase0b/surfaceome_measurability_by_protein.tsv / _summary.tsv

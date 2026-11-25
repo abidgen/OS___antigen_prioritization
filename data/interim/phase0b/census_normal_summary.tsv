@@ -1,0 +1,11 @@
+organ_query	suspension_type	n_cells	n_donor_records	n_donor_labels_lower_bound	n_datasets	n_cell_types
+brain	cell	4446356	1930	200	38	138
+brain	nucleus	14093475	1222	840	150	117
+heart	cell	253615	40	39	9	65
+heart	nucleus	1709422	149	147	11	61
+kidney	cell	454057	125	120	13	149
+kidney	nucleus	203992	48	48	5	54
+liver	cell	774297	287	121	21	154
+liver	nucleus	181729	20	20	4	30
+lung	cell	2632674	467	454	29	246
+lung	nucleus	516154	45	45	7	113

@@ -1,0 +1,345 @@
+# Liability tier table — DRAFT, PROVISIONAL. Not frozen.
+#
+# Freeze point: after the owner reviews the observed coverage
+# (data/interim/phase0b/tier_coverage.tsv, built from this file by
+# scripts/phase0b/run_tier_coverage.sh) and BEFORE any benchmark score is computed.
+# Every `justification` below is a draft argument for the owner to accept, edit or reject.
+#
+# Semantics (liability is a hard constraint, not a soft penalty):
+#   Tier A is a GATE evaluated before ranking, never a term in the score.
+#   role: required    -> must be assayed with >= floor qualified persons, else the candidate
+#                        is `insufficient_evidence` and this compartment is named as the cause.
+#   role: supporting  -> reported and used as evidence; a shortfall never blocks the gate.
+#   A supporting compartment can NEVER stand in for a required one. In particular, abundant
+#   downstream progenitors (LMPP, MEP, ...) do not provide HSC coverage.
+#   organ_baseline and indication_weight are SEPARATE fields: a reader may accept one and
+#   reject the other.
+
+schema_version: "0.1"
+status: provisional
+drafted: "2026-11-24"
+
+floors:
+  # Persons are counted as n_persons_conservative (census_donor_overlap.py, rules R1-R3):
+  # the most-merged, i.e. the STRICTER, person estimate.
+  person_count: person_conservative   # column in census_donor_persons.tsv
+  # A person qualifies for a compartment only with at least this many cells of it under an
+  # accepted assay. Provisional; below ~20 cells a per-donor detection fraction is noise.
+  min_cells_per_person: 20
+  pilot_min_persons: 10        # provisional pilot floor
+  sensitivity_min_persons: 20  # reported alongside; never used to relax the pilot floor
+  # Prenatal donors are excluded from liability counts: fetal tissue is not the tissue a
+  # pediatric/AYA patient carries. Excluded counts are reported, not dropped silently.
+  exclude_prenatal_donors: true
+
+tiers:
+  A: {effect: gate, meaning: "disqualifying on a measured positive"}
+  B: {effect: heavy_penalty, meaning: "scored, never gating"}
+  C: {effect: noted, meaning: "reported only"}
+
+sources:
+  census:
+    kind: cellxgene_census
+    release: "2025-11-08"
+    filter: "is_primary_data == True and disease == 'normal'"
+  pediatric_atlas:
+    kind: zenodo
+    doi: "10.5281/zenodo.14168864"
+    label_column: ann_l3
+    donor_column: donor
+    n_donors: 9
+  gse245108:
+    kind: geo
+    accession: GSE245108
+    # From GEO sample titles, 2026-11-24. Cells NOT yet inventoried.
+    healthy_donors: [BF21, BF32, BM27, BM32, WF26, WF32, WM22, WM34]
+    excluded_rule: "sample title starts with 'AML_' (AML_7, AML_12, AML_14) -> excluded from all normal-liability computation"
+    independence_with_pediatric_atlas: unverified   # atlas inputs: GSE253355, DISCO BM, GSE128639, GSE189161; DISCO is itself an aggregate
+
+compartments:
+
+  # ---------------- marrow ----------------
+  - id: marrow_HSC
+    organ: bone_marrow
+    tier: A
+    role: required
+    label: hematopoietic stem cell
+    cl_id: "CL:0000037"
+    source: [pediatric_atlas, gse245108]
+    pediatric_atlas_labels: [HSC]
+    accepted_assays: [cite_seq_rna]
+    organ_baseline: >-
+      HSC loss is irreversible marrow failure; no tumor benefit offsets it, which is why HSC is a gate, not a penalty.
+    indication_weight: >-
+      Elevated: osteosarcoma arises adjacent to marrow and the osteoblastic niche supports
+      HSCs; the ALPL-1 CAR-T work made this argument explicitly.
+    floor_decision: OPEN   # owner sets one of: pool | per_source | accept_9 | staged_accept_9_then_per_source
+    floor_note: >-
+      The pediatric atlas has 9 donors, so pilot_min_persons=10 fails HSC BY CONSTRUCTION
+      from that source alone. Left as is, every candidate would be insufficient_evidence on
+      HSC before any data is looked at, and the pilot could not produce an eligible candidate.
+      Do not let this default silently, and do not resolve it by relaxing the expression
+      threshold (a separate parameter). The floor governs only the path to eligible; a
+      measured positive in any donor flags at any donor count. Facts and costed options
+      below; evidence in data/interim/phase0b/INVENTORY.md §10.
+    floor_facts:   # verified 2026-11-25
+      pediatric_atlas: {persons: 9, qualified_at_20_cells: 9, hsc_cells: 4826, min_cells_per_donor: 124, ages: "2.1-31.3"}
+      gse245108: {persons_healthy: 8, ages: "21-34", hsc_cells: not_yet_counted, ingested: false}
+      benchmarks_on_either_adt_panel: none
+      person_overlap_atlas_vs_gse245108: implausible   # atlas cells are HD1-HD9 only; external sets are label-transfer refs
+      open_check: "does the DISCO BM label reference contain GSE245108 cells? (label independence only)"
+    floor_options:
+      pool:
+        rule: "atlas + GSE245108 healthy donors counted together: 9 + 8 = 17 >= 10"
+        requires: [GSE245108 in pilot, written atlas<->Zhang HSC label map before expression is viewed]
+        cost: "one pooled detection estimate across two protocols"
+      per_source:
+        rule: ">= 5 qualified donors in EACH source; positive in either -> flagged; clear needs assayed_not_detected in both; conflicting negatives -> insufficient_evidence"
+        requires: [GSE245108 in pilot, written atlas<->Zhang HSC label map, justification for 5]
+        cost: "more insufficient_evidence via source disagreement"
+      accept_9:
+        rule: "HSC floor = 9; bound stated in limitations and coverage census"
+        requires: [per-compartment override with justification]
+        cost: "floor equals one source's donor count; single cohort carries the HSC call"
+      staged_accept_9_then_per_source:
+        rule: "accept_9 for the Phase 1b pilot only (pilot HSC decisions marked provisional); per_source required before the production freeze"
+        requires: [both of the above, at different phases]
+        cost: "two rule states to track"
+    floor_decision_date: null
+    floor_decision_rationale: null
+
+  - id: marrow_early_progenitors
+    organ: bone_marrow
+    tier: A
+    role: supporting
+    label: early multipotent / lineage-primed progenitors
+    source: [pediatric_atlas]
+    pediatric_atlas_labels: [LMPP, MEP]
+    accepted_assays: [cite_seq_rna]
+    organ_baseline: >-
+      Progenitor loss produces cytopenias; recoverable in principle if HSCs are spared.
+    indication_weight: Same marrow adjacency argument as HSC.
+    note: Never substitutes for marrow_HSC coverage.
+
+  # ---------------- lung ----------------
+  - id: lung_AT2
+    organ: lung
+    tier: A
+    role: required
+    label: pulmonary alveolar type 2 cell
+    cl_id: "CL:0002063"
+    census_labels: [pulmonary alveolar type 2 cell, cycling pulmonary alveolar type 2 cell]
+    accepted_assays: [cell]
+    organ_baseline: >-
+      Surfactant production and alveolar repair; the alveolar progenitor. Loss is
+      respiratory failure.
+    indication_weight: >-
+      Elevated: lung is the dominant metastatic site, so CAR-T will traffic to and be
+      activated in lung, raising the cost of any alveolar expression.
+
+  - id: lung_AT1
+    organ: lung
+    tier: A
+    role: required
+    label: pulmonary alveolar type 1 cell
+    cl_id: "CL:0002062"
+    census_labels: [pulmonary alveolar type 1 cell]
+    accepted_assays: [cell]
+    organ_baseline: Gas-exchange surface; most of the alveolar area.
+    indication_weight: Elevated, as lung_AT2 (lung is the dominant metastatic site).
+
+  - id: lung_capillary_endothelium
+    organ: lung
+    tier: A
+    role: required
+    label: pulmonary capillary endothelial cell
+    census_labels: [capillary endothelial cell, pulmonary capillary endothelial cell,
+                    alveolar capillary type 1 endothelial cell,
+                    alveolar capillary type 2 endothelial cell]
+    accepted_assays: [cell]
+    organ_baseline: >-
+      Alveolar-capillary barrier; endothelial targeting risks capillary leak and pulmonary
+      edema.
+    indication_weight: Elevated, as lung_AT2 (lung is the dominant metastatic site).
+
+  - id: lung_club
+    organ: lung
+    tier: A
+    role: supporting
+    label: club cell
+    cl_id: "CL:0000158"
+    census_labels: [club cell]
+    accepted_assays: [cell]
+    organ_baseline: Airway secretory/progenitor cell.
+    indication_weight: Elevated, as lung_AT2 (lung is the dominant metastatic site).
+
+  # ---------------- heart ----------------
+  - id: heart_cardiomyocyte
+    organ: heart
+    tier: A
+    role: required
+    label: cardiac muscle cell
+    cl_id: "CL:0000746"
+    census_labels: [cardiac muscle cell, ventricular cardiac muscle cell,
+                    regular atrial cardiac myocyte, fetal cardiomyocyte]
+    accepted_assays: [cell, nucleus]
+    assay_note: >-
+      snRNA admitted for THIS compartment only, and reported separately from scRNA.
+      Reason: adult cardiomyocytes are too large for most droplet scRNA, so scRNA
+      under-samples them systematically (9 qualified persons scRNA vs 118 snRNA before the
+      cell floor). This is an assay-scope argument, not a floor relaxation.
+    organ_baseline: Contractile tissue; no regenerative reserve.
+    indication_weight: >-
+      Elevated: anthracycline (doxorubicin, MAP) exposure in osteosarcoma leaves a heart
+      with reduced reserve.
+
+  - id: heart_endothelium
+    organ: heart
+    tier: A
+    role: required
+    label: cardiac endothelial cell
+    census_labels: [endothelial cell, endothelial cell of artery, vein endothelial cell,
+                    capillary endothelial cell, cardiac endothelial cell]
+    accepted_assays: [cell]
+    organ_baseline: Coronary microvasculature; endothelial injury drives myocardial injury.
+    indication_weight: None beyond organ baseline.
+
+  # ---------------- brain ----------------
+  - id: brain_neuron
+    organ: brain
+    tier: A
+    role: required
+    label: neuron
+    cl_id: "CL:0000540"
+    census_labels: [neuron, glutamatergic neuron, GABAergic neuron, interneuron,
+                    inhibitory interneuron, pyramidal neuron, cerebral cortex neuron,
+                    cerebral cortex pyramidal neuron, cerebral cortex GABAergic interneuron,
+                    L6b glutamatergic cortical neuron, sst GABAergic cortical interneuron,
+                    L2/3-6 intratelencephalic projecting glutamatergic neuron,
+                    VIP GABAergic cortical interneuron,
+                    chandelier pvalb GABAergic cortical interneuron,
+                    corticothalamic-projecting glutamatergic cortical neuron,
+                    lamp5 GABAergic cortical interneuron,
+                    near-projecting glutamatergic cortical neuron,
+                    pvalb GABAergic cortical interneuron, sncg GABAergic cortical interneuron,
+                    L5 extratelencephalic projecting glutamatergic cortical neuron,
+                    caudal ganglionic eminence derived cortical interneuron]
+    accepted_assays: [cell]
+    organ_baseline: Non-regenerating; any on-target neuronal killing is permanent.
+    indication_weight: None beyond organ baseline.
+
+  - id: brain_astrocyte
+    organ: brain
+    tier: A
+    role: required
+    label: astrocyte
+    cl_id: "CL:0000127"
+    census_labels: [astrocyte, astrocyte of the cerebral cortex, mature astrocyte]
+    accepted_assays: [cell]
+    organ_baseline: Blood-brain barrier support and neuronal homeostasis.
+    indication_weight: None beyond organ baseline.
+
+  - id: brain_oligodendrocyte
+    organ: brain
+    tier: A
+    role: required
+    label: oligodendrocyte
+    cl_id: "CL:0000128"
+    census_labels: [oligodendrocyte]
+    accepted_assays: [cell]
+    organ_baseline: Myelination; loss is demyelinating injury.
+    indication_weight: None beyond organ baseline.
+
+  - id: brain_mural_endothelial
+    organ: brain
+    tier: A
+    role: required
+    label: brain endothelial and mural cells
+    census_labels: [cerebral cortex endothelial cell, endothelial cell,
+                    blood vessel endothelial cell, pericyte]
+    accepted_assays: [cell]
+    organ_baseline: >-
+      Blood-brain barrier. Precedent: CD19 expression on brain mural cells was proposed as a
+      cause of CD19 CAR-T neurotoxicity (Parker et al. 2020, Cell), which is exactly the
+      rare-population liability bulk GTEx averages away.
+    indication_weight: None beyond organ baseline.
+    note: >-
+      Pericytes alone have ~10 persons on scRNA; they are pooled here with endothelium as
+      one barrier compartment. Splitting them would likely fail the floor; owner to decide.
+
+  # ---------------- kidney ----------------
+  - id: kidney_podocyte
+    organ: kidney
+    tier: A
+    role: required
+    label: podocyte
+    cl_id: "CL:0000653"
+    census_labels: [podocyte]
+    accepted_assays: [cell]
+    organ_baseline: Glomerular filtration barrier; podocytes are post-mitotic.
+    indication_weight: >-
+      Elevated: cisplatin and high-dose methotrexate (MAP) are nephrotoxic, reducing reserve.
+
+  - id: kidney_proximal_tubule
+    organ: kidney
+    tier: A
+    role: required
+    label: epithelial cell of proximal tubule
+    cl_id: "CL:0002306"
+    census_labels: [epithelial cell of proximal tubule,
+                    epithelial cell of proximal tubule segment 1,
+                    epithelial cell of proximal tubule segment 3,
+                    kidney proximal convoluted tubule epithelial cell]
+    accepted_assays: [cell]
+    organ_baseline: Bulk of renal reabsorption; dominant site of nephrotoxic injury.
+    indication_weight: Elevated, as podocyte (cisplatin, HD-MTX).
+
+  - id: kidney_glomerular_endothelium
+    organ: kidney
+    tier: A
+    role: supporting
+    label: glomerular endothelial cell
+    census_labels: [glomerular endothelial cell, glomerular capillary endothelial cell]
+    accepted_assays: [cell]
+    organ_baseline: Glomerular filtration barrier.
+    indication_weight: As podocyte.
+    note: Supporting, not required, in this draft because it has ~10 persons on scRNA.
+
+  # ---------------- liver ----------------
+  - id: liver_hepatocyte
+    organ: liver
+    tier: A
+    role: required
+    label: hepatocyte
+    cl_id: "CL:0000182"
+    census_labels: [hepatocyte, periportal region hepatocyte, midzonal region hepatocyte,
+                    centrilobular region hepatocyte]
+    accepted_assays: [cell]
+    organ_baseline: Hepatic synthetic and metabolic function; high-mass organ.
+    indication_weight: >-
+      Mild: high-dose methotrexate is hepatotoxic. Recorded, not weighted, in this draft.
+
+  - id: liver_cholangiocyte
+    organ: liver
+    tier: A
+    role: required
+    label: cholangiocyte
+    cl_id: "CL:1000488"
+    census_labels: [cholangiocyte, intrahepatic cholangiocyte]
+    accepted_assays: [cell]
+    organ_baseline: >-
+      Biliary epithelium. Precedent: on-target cholangiocyte toxicity from CAIX-directed
+      CAR-T (Lamers et al. 2006/2013).
+    indication_weight: None beyond organ baseline.
+
+  - id: liver_sinusoidal_endothelium
+    organ: liver
+    tier: A
+    role: required
+    label: endothelial cell of hepatic sinusoid
+    census_labels: [endothelial cell of hepatic sinusoid,
+                    endothelial cell of pericentral hepatic sinusoid,
+                    endothelial cell of periportal hepatic sinusoid]
+    accepted_assays: [cell]
+    organ_baseline: Sinusoidal injury causes sinusoidal obstruction syndrome.
+    indication_weight: None beyond organ baseline.

@@ -1,0 +1,417 @@
+donor_label	class	n_datasets	n_collections	n_attribute_clusters	sexes	stages	collections
+H19.30.001	cross_collection_candidate	92	3	1	male	42-year-old stage	Human Brain Cell Atlas v1.0 || SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas || Transcriptomic cytoarchitecture reveals principles of human neocortex organization
+H18.30.002	cross_collection_candidate	91	3	1	male	50-year-old stage	Human Brain Cell Atlas v1.0 || SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas || Transcriptomic cytoarchitecture reveals principles of human neocortex organization
+H19.30.002	cross_collection_candidate	88	3	1	male	29-year-old stage	Human Brain Cell Atlas v1.0 || SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas || Transcriptomic cytoarchitecture reveals principles of human neocortex organization
+H18.30.001	cross_collection_candidate	7	3	1	female	60-year-old stage	Human Brain Cell Atlas v1.0 || SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas || Transcriptomic cytoarchitecture reveals principles of human neocortex organization
+H200.1023	cross_collection_candidate	7	2	1	female	43-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas || Transcriptomic cytoarchitecture reveals principles of human neocortex organization
+20-687_N	cross_collection_candidate	3	2	1	male	72-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+20-688_N	cross_collection_candidate	3	2	1	male	68-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+F35	cross_collection_candidate	3	3	1	female	Carnegie stage 22;embryonic stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs || Spatiotemporal immune zonation of the human kidney
+F38	cross_collection_candidate	3	3	1	male	13th week post-fertilization stage;14th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs || Spatiotemporal immune zonation of the human kidney
+F41	cross_collection_candidate	3	3	1	female	16th week post-fertilization stage;17th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs || Spatiotemporal immune zonation of the human kidney
+F45	cross_collection_candidate	3	3	1	female	12th week post-fertilization stage;13th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs || Spatiotemporal immune zonation of the human kidney
+21_015	cross_collection_candidate	2	2	1	female	57-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+56-ref	cross_collection_candidate	2	2	1	male	59-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+57-ref	cross_collection_candidate	2	2	1	male	69-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+A37	cross_collection_candidate	2	2	1	female	59-year-old stage;sixth decade stage	A spatially resolved atlas of the human lung characterizes a gland-associated immune niche || Cross-tissue immune cell analysis reveals tissue-specific features in humans
+BRC2256	cross_collection_candidate	2	2	1	female	embryonic stage	Chromatin accessibility during human first-trimester neurodevelopment || Integrated adult and foetal heart single-cell RNA sequencing
+F19	cross_collection_candidate	2	2	1	female	10th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F21	cross_collection_candidate	2	2	1	male	16th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F22	cross_collection_candidate	2	2	1	female	10th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F23	cross_collection_candidate	2	2	1	male	11th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F29	cross_collection_candidate	2	2	1	female	17th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F30	cross_collection_candidate	2	2	1	male	15th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F32	cross_collection_candidate	2	2	1	female	Carnegie stage 19	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F33	cross_collection_candidate	2	2	1	female	9th week post-fertilization stage	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F34	cross_collection_candidate	2	2	1	female	Carnegie stage 23	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+F61	cross_collection_candidate	2	2	1	male	Carnegie stage 20	Early human lung immune cell development and its role in epithelial cell fate || Mapping the developing human immune system across organs
+GW27-2-7-18	cross_collection_candidate	2	2	1	male	26th week post-fertilization stage;seventh LMP month stage	Molecular and cellular dynamics of the developing human neocortex at single-cell resolution || Single-cell analysis of prenatal and postnatal human cortical development
+HCA_29_ref	cross_collection_candidate	2	2	1	female	50-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+HCA_51_ref	cross_collection_candidate	2	2	1	male	67-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+HCA_55_ref	cross_collection_candidate	2	2	1	female	68-year-old stage	HCA kidney seed network: University of Michigan || Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+HSB628	cross_collection_candidate	2	2	1	female	50-year-old stage	Automatic cell-type harmonization and integration across Human Cell Atlas datasets || Molecular and cellular evolution of the primate dorsolateral prefrontal cortex
+R1	cross_collection_candidate	2	2	1	female;unknown	54-year-old stage;middle aged stage	Harmonized single-cell landscape, intercellular crosstalk and tumor architecture of glioblastoma || Transcriptomic Analysis of Air-Liquid Interface Culture in Human Lung Organoids Reveals Regulators of Epithelial Differentiation
+R2	cross_collection_candidate	2	2	1	female;unknown	69-year-old stage;late adult stage	Harmonized single-cell landscape, intercellular crosstalk and tumor architecture of glioblastoma || Transcriptomic Analysis of Air-Liquid Interface Culture in Human Lung Organoids Reveals Regulators of Epithelial Differentiation
+XDD:398	cross_collection_candidate	2	2	1	unknown	Carnegie stage 20	Comprehensive cell atlas of the first-trimester developing human brain || Single cell RNA-seq of slice explant cultures of human embryo telencephalon, cultured using the Organotypic Timelapse recording with Transcriptomic Readout (OTTR) protocol for 4-29 days
+C42	generic_cross_collection	9	2	1	male	90 year-old and over stage;young adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C58	generic_cross_collection	9	2	1	male	prime adult stage	Single-Cell, Single-Nucleus, and Spatial RNA Sequencing of the Human Liver Identifies Cholangiocyte and Mesenchymal Heterogeneity || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C70	generic_cross_collection	8	2	1	female	prime adult stage	Single-Cell, Single-Nucleus, and Spatial RNA Sequencing of the Human Liver Identifies Cholangiocyte and Mesenchymal Heterogeneity || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+donor1	generic_cross_collection	6	2	1	male	54-year-old stage	Automatic cell-type harmonization and integration across Human Cell Atlas datasets || Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+donor2	generic_cross_collection	6	2	1	male	51-year-old stage	Automatic cell-type harmonization and integration across Human Cell Atlas datasets || Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+4	generic_cross_collection	3	2	1	male;unknown	72-year-old stage;adult stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Transcriptome Analysis of Archived Tumor Tissues by Visium, GeoMx DSP, and Chromium Methods Reveals Inter- and Intra-Patient Heterogeneity
+5	generic_cross_collection	3	2	1	male;unknown	77-year-old stage;adult stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Transcriptome Analysis of Archived Tumor Tissues by Visium, GeoMx DSP, and Chromium Methods Reveals Inter- and Intra-Patient Heterogeneity
+donor3	generic_cross_collection	3	2	1	male	40-year-old stage	Automatic cell-type harmonization and integration across Human Cell Atlas datasets || Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+108	generic_cross_collection	2	2	1	female	76-year-old stage	Deciphering glial contributions to CSF1R-related disorder via single-nuclear transcriptomic profiling || Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons
+112	generic_cross_collection	2	2	1	male	70-year-old stage	Deciphering glial contributions to CSF1R-related disorder via single-nuclear transcriptomic profiling || Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons
+116	generic_cross_collection	2	2	1	male	68-year-old stage	Deciphering glial contributions to CSF1R-related disorder via single-nuclear transcriptomic profiling || Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons
+46	generic_cross_collection	2	2	1	male	83-year-old stage	Deciphering glial contributions to CSF1R-related disorder via single-nuclear transcriptomic profiling || Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons
+637C	generic_cross_collection	2	2	1	male	sixth decade stage	Cross-tissue immune cell analysis reveals tissue-specific features in humans || Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age
+640C	generic_cross_collection	2	2	1	female	eighth decade stage	Cross-tissue immune cell analysis reveals tissue-specific features in humans || Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age
+94	generic_cross_collection	2	2	1	male	82-year-old stage	Deciphering glial contributions to CSF1R-related disorder via single-nuclear transcriptomic profiling || Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons
+D11	generic_cross_collection	2	2	1	female	seventh decade stage	Cells of the adult human heart || Spatially resolved multiomics of human cardiac niches
+D3	generic_cross_collection	2	2	1	male	sixth decade stage	Cells of the adult human heart || Spatially resolved multiomics of human cardiac niches
+D496	generic_cross_collection	2	2	1	male	56-year-old stage;sixth decade stage	Cross-tissue immune cell analysis reveals tissue-specific features in humans || Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age
+D503	generic_cross_collection	2	2	1	female	67-year-old stage;seventh decade stage	Cross-tissue immune cell analysis reveals tissue-specific features in humans || Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age
+D7	generic_cross_collection	2	2	1	male	seventh decade stage	Cells of the adult human heart || Spatially resolved multiomics of human cardiac niches
+H02	generic_cross_collection	2	2	1	male	adult stage;sixth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H10	generic_cross_collection	2	2	1	male	55-year-old stage;seventh decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H13	generic_cross_collection	2	2	1	male	73-year-old stage;fifth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H21	generic_cross_collection	2	2	1	female	77-year-old stage;third decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H32	generic_cross_collection	2	2	1	male	33-year-old stage;seventh decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H33	generic_cross_collection	2	2	1	male	67-year-old stage;fourth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H37	generic_cross_collection	2	2	1	male	58-year-old stage;sixth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+P6	generic_cross_collection	2	2	1	male	46-year-old stage;47-year-old stage	Ex vivo modelling of human colorectal cancer liver metastasis by normothermic machine perfusion || Spatial multi-omic map of human myocardial infarction
+C39	label_collision	10	3	2	female;male	90 year-old and over stage;late adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-Cell Atlas Of Human Pediatric Liver Reveals Age-Related Hepatic Gene Signatures || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C41	label_collision	10	3	2	female;male	78-year-old stage;prime adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-Cell, Single-Nucleus, and Spatial RNA Sequencing of the Human Liver Identifies Cholangiocyte and Mesenchymal Heterogeneity || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C37	label_collision	9	2	2	female;male	79-year-old stage;prime adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C43	label_collision	9	2	2	female;male	90 year-old and over stage;young adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C46	label_collision	9	2	2	female;male	81-year-old stage;prime adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C48	label_collision	9	2	2	female;male	83-year-old stage;prime adult stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+2	label_collision	6	4	3	female;male;unknown	45-year-old stage;46-year-old stage;60-year-old stage;unknown	A human fetal lung cell atlas uncovers proximal-distal gradients of differentiation and key regulators of epithelial fates || A molecular cell atlas of the human lung from single cell RNA sequencing || Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Single-cell analysis of prenatal and postnatal human cortical development
+3	label_collision	6	4	3	female;male;unknown	51-year-old stage;71-year-old stage;adult stage;sixth LMP month stage	A molecular cell atlas of the human lung from single cell RNA sequencing || Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Single-cell analysis of prenatal and postnatal human cortical development || Transcriptome Analysis of Archived Tumor Tissues by Visium, GeoMx DSP, and Chromium Methods Reveals Inter- and Intra-Patient Heterogeneity
+1	label_collision	5	3	2	male;unknown	50-year-old stage;75-year-old stage;unknown	A human fetal lung cell atlas uncovers proximal-distal gradients of differentiation and key regulators of epithelial fates || A molecular cell atlas of the human lung from single cell RNA sequencing || Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease
+6	label_collision	4	3	2	female;male;unknown	87-year-old stage;adult stage;ninth LMP month stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Single-cell analysis of prenatal and postnatal human cortical development || Transcriptome Analysis of Archived Tumor Tissues by Visium, GeoMx DSP, and Chromium Methods Reveals Inter- and Intra-Patient Heterogeneity
+10	label_collision	3	2	2	male	82-year-old stage;eighth LMP month stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Single-cell analysis of prenatal and postnatal human cortical development
+30	label_collision	3	3	2	female;male	81-year-old stage;fifth LMP month stage	Deciphering glial contributions to CSF1R-related disorder via single-nuclear transcriptomic profiling || Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons || Single-cell analysis of prenatal and postnatal human cortical development
+9	label_collision	3	2	2	female;male	82-year-old stage;fourth LMP month stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease || Single-cell analysis of prenatal and postnatal human cortical development
+1791	label_collision	2	2	2	female;male	2-year-old stage;3-year-old stage	Cellular development and evolution of the mammalian cerebellum || Single-cell analysis of prenatal and postnatal human cortical development
+24	label_collision	2	2	2	female;male	79-year-old stage;fifth LMP month stage	Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons || Single-cell analysis of prenatal and postnatal human cortical development
+60	label_collision	2	2	2	female	73-year-old stage;eighth LMP month stage	Molecular Signatures of Resilience to Alzheimer’s Disease in Neocortical Layer 4 Neurons || Single-cell analysis of prenatal and postnatal human cortical development
+A43	label_collision	2	2	2	female;male	35-year-old stage;90 year-old and over stage	A spatially resolved atlas of the human lung characterizes a gland-associated immune niche || Brain vascular single-cell multi-omics elucidates disease risk associations
+A44	label_collision	2	2	2	female;male	66-year-old stage;88-year-old stage	A spatially resolved atlas of the human lung characterizes a gland-associated immune niche || Brain vascular single-cell multi-omics elucidates disease risk associations
+A48	label_collision	2	2	2	female;male	90 year-old and over stage;seventh decade stage	A spatially resolved atlas of the human lung characterizes a gland-associated immune niche || Brain vascular single-cell multi-omics elucidates disease risk associations
+A52	label_collision	2	2	2	female;male	88-year-old stage;seventh decade stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Cross-tissue immune cell analysis reveals tissue-specific features in humans
+C96	label_collision	2	2	2	female;male	15-19 year-old;87-year-old stage	Brain vascular single-cell multi-omics elucidates disease risk associations || Single-Cell Atlas Of Human Pediatric Liver Reveals Age-Related Hepatic Gene Signatures
+H04	label_collision	2	2	2	female;male	53-year-old stage;fifth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H06	label_collision	2	2	2	female;male	72-year-old stage;fourth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H07	label_collision	2	2	2	female;male	46-year-old stage;seventh decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H11	label_collision	2	2	2	female;male	53-year-old stage;fifth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H14	label_collision	2	2	2	female;male	75-year-old stage;fifth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H16	label_collision	2	2	2	female;male	66-year-old stage;third decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H18	label_collision	2	2	2	female;male	28-year-old stage;third decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H22	label_collision	2	2	2	female;male	55-year-old stage;third decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+H25	label_collision	2	2	2	female;male	49-year-old stage;sixth decade stage	Pathogenic variants damage cell composition and single cell transcription in cardiomyopathies || Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches
+P1	label_collision	2	2	2	female;male	39-year-old stage;44-year-old stage	Ex vivo modelling of human colorectal cancer liver metastasis by normothermic machine perfusion || Spatial multi-omic map of human myocardial infarction
+P2	label_collision	2	2	2	female;male	44-year-old stage;70-year-old stage	Ex vivo modelling of human colorectal cancer liver metastasis by normothermic machine perfusion || Spatial multi-omic map of human myocardial infarction
+P3	label_collision	2	2	2	male	39-year-old stage;57-year-old stage	Ex vivo modelling of human colorectal cancer liver metastasis by normothermic machine perfusion || Spatial multi-omic map of human myocardial infarction
+P4	label_collision	2	2	2	male	53-year-old stage;74-year-old stage	Ex vivo modelling of human colorectal cancer liver metastasis by normothermic machine perfusion || Spatial multi-omic map of human myocardial infarction
+P5	label_collision	2	2	2	female;male	56-year-old stage;63-year-old stage	Ex vivo modelling of human colorectal cancer liver metastasis by normothermic machine perfusion || Spatial multi-omic map of human myocardial infarction
+H15.03.003	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H15.03.005	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H15.03.006	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H15.06.018	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H16.03.005	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H16.03.010	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H16.06.004	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H16.06.010	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H17.03.007	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H17.03.015	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H17.06.005	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H17.06.012	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H17.06.013	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H17.06.015	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H17.26.005	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.03.002	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.03.008	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.03.010	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H18.03.315	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H18.03.323	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H18.06.002	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.06.005	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.06.359	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H18.06.363	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H18.06.365	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.06.371	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H18.26.001	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H18.26.404	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H19.03.306	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H19.03.310	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H19.03.311	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H19.03.313	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H19.03.319	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H19.06.351	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H19.26.403	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H20.03.303	within_collection_reuse	24	1	1	female	adult stage	HVS: Human variation study
+H20.26.401	within_collection_reuse	24	1	1	male	adult stage	HVS: Human variation study
+H15.03.002	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H15.06.008	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H15.06.017	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H16.03.001	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H16.03.002	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H16.03.011	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H16.06.003	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H16.06.011	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H16.06.012	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H17.03.002	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H18.06.004	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H18.06.367	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H18.06.368	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H18.26.403	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H19.03.304	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H19.03.314	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H19.03.317	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H19.06.362	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H19.26.404	within_collection_reuse	23	1	1	female	adult stage	HVS: Human variation study
+H20.06.354	within_collection_reuse	23	1	1	male	adult stage	HVS: Human variation study
+H16.03.008	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H16.06.008	within_collection_reuse	22	1	1	female	adult stage	HVS: Human variation study
+H18.03.003	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H18.03.009	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H18.03.012	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H18.03.313	within_collection_reuse	22	1	1	female	adult stage	HVS: Human variation study
+H18.03.317	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H18.03.319	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H18.06.362	within_collection_reuse	22	1	1	female	adult stage	HVS: Human variation study
+H19.03.301	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H19.03.315	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H19.06.356	within_collection_reuse	22	1	1	male	adult stage	HVS: Human variation study
+H20.03.301	within_collection_reuse	22	1	1	female	adult stage	HVS: Human variation study
+H16.06.009	within_collection_reuse	21	1	1	female	adult stage	HVS: Human variation study
+H17.03.012	within_collection_reuse	21	1	1	male	adult stage	HVS: Human variation study
+H17.06.003	within_collection_reuse	21	1	1	female	adult stage	HVS: Human variation study
+H17.26.003	within_collection_reuse	21	1	1	male	adult stage	HVS: Human variation study
+H19.03.302	within_collection_reuse	21	1	1	male	adult stage	HVS: Human variation study
+H19.03.322	within_collection_reuse	21	1	1	female	adult stage	HVS: Human variation study
+H20.26.406	within_collection_reuse	21	1	1	male	adult stage	HVS: Human variation study
+H18.26.405	within_collection_reuse	18	1	1	female	adult stage	HVS: Human variation study
+C49	within_collection_reuse	8	1	1	female	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C50	within_collection_reuse	8	1	1	female	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C51	within_collection_reuse	8	1	1	female	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C52	within_collection_reuse	8	1	1	male	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C53	within_collection_reuse	8	1	1	male	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C54	within_collection_reuse	8	1	1	female	late adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C56	within_collection_reuse	8	1	1	female	late adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C59	within_collection_reuse	8	1	1	male	young adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C61	within_collection_reuse	8	1	1	male	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C63	within_collection_reuse	8	1	1	female	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C64	within_collection_reuse	8	1	1	male	young adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C66	within_collection_reuse	8	1	1	female	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C68	within_collection_reuse	8	1	1	female	late adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+C69	within_collection_reuse	8	1	1	male	young adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+1963	within_collection_reuse	7	1	1	male	82-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+2142	within_collection_reuse	7	1	1	male	90-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+2544	within_collection_reuse	7	1	1	female	89-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+2561	within_collection_reuse	7	1	1	female	70-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+2569	within_collection_reuse	7	1	1	male	74-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+3873	within_collection_reuse	7	1	1	female	76-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+3887	within_collection_reuse	7	1	1	male	82-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+4560	within_collection_reuse	7	1	1	female	83-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+4568	within_collection_reuse	7	1	1	male	78-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+4775	within_collection_reuse	7	1	1	male	75-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+donor4	within_collection_reuse	3	1	1	female	52-year-old stage	Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+donor5	within_collection_reuse	3	1	1	male	59-year-old stage	Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+donor8	within_collection_reuse	3	1	1	female	68-year-old stage	Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+163-5	within_collection_reuse	2	1	1	male	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+164-10	within_collection_reuse	2	1	1	female	fifth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+164-3	within_collection_reuse	2	1	1	male	third decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+164-6	within_collection_reuse	2	1	1	female	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+165-9	within_collection_reuse	2	1	1	female	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+27-10039	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+27-10041	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+28-10051	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10006	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10008	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10010	within_collection_reuse	2	1	1	male	eighth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10011	within_collection_reuse	2	1	1	female	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10012	within_collection_reuse	2	1	1	female	sixth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10013	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10016	within_collection_reuse	2	1	1	female	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10280	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10380	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10400	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+29-10406	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+30-10018	within_collection_reuse	2	1	1	male	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+30-10034	within_collection_reuse	2	1	1	female	eighth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+30-10929	within_collection_reuse	2	1	1	male	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+31-10000	within_collection_reuse	2	1	1	male	sixth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+31-10001	within_collection_reuse	2	1	1	male	eighth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+31-10013	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+31-10035	within_collection_reuse	2	1	1	female	eighth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+31-10210	within_collection_reuse	2	1	1	female	eighth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+32-10003	within_collection_reuse	2	1	1	male	fourth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+32-10034	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+3298	within_collection_reuse	2	1	1	male	79-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+33-10005	within_collection_reuse	2	1	1	male	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+33-10006	within_collection_reuse	2	1	1	male	third decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+3322	within_collection_reuse	2	1	1	female	90-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+3345	within_collection_reuse	2	1	1	female	82-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+3346	within_collection_reuse	2	1	1	female	91-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+34-10050	within_collection_reuse	2	1	1	female	seventh decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+34-10184	within_collection_reuse	2	1	1	female	sixth decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+34-10187	within_collection_reuse	2	1	1	male	third decade stage	An atlas of healthy and injured cell states and niches in the human kidney (Version 1.5)
+3482	within_collection_reuse	2	1	1	female	79-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+4956	within_collection_reuse	2	1	1	female	92-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+5610	within_collection_reuse	2	1	1	female	49-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+6173	within_collection_reuse	2	1	1	male	49-year-old stage	Single-cell genomic profiling of human dopamine neurons identifies a population that selectively degenerates in Parkinson’s disease
+7	within_collection_reuse	2	1	1	male	80 year-old and over stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease
+8	within_collection_reuse	2	1	1	male	72-year-old stage	Molecular characterization of selectively vulnerable neurons in Alzheimer's Disease
+BH1864	within_collection_reuse	2	1	1	male	72-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+BH1878	within_collection_reuse	2	1	1	male	71-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+BH1928	within_collection_reuse	2	1	1	male	43-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+BN772	within_collection_reuse	2	1	1	male	55-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN773	within_collection_reuse	2	1	1	male	68-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN774	within_collection_reuse	2	1	1	male	66-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN775	within_collection_reuse	2	1	1	male	60-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN776	within_collection_reuse	2	1	1	male	79-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN788	within_collection_reuse	2	1	1	male	69-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN790	within_collection_reuse	2	1	1	male	57-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+BN791	within_collection_reuse	2	1	1	female	69-year-old stage	Dysregulation of brain and choroid plexus cell types in severe COVID-19
+CTRL-1	within_collection_reuse	2	1	1	male	61-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-2	within_collection_reuse	2	1	1	female	67-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-3	within_collection_reuse	2	1	1	male	87-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-4	within_collection_reuse	2	1	1	female	67-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-5	within_collection_reuse	2	1	1	male	72-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-6	within_collection_reuse	2	1	1	male	66-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-7	within_collection_reuse	2	1	1	female	68-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CTRL-8	within_collection_reuse	2	1	1	male	71-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+CU16	within_collection_reuse	2	1	1	male	59-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+CU25	within_collection_reuse	2	1	1	male	70-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+CU34	within_collection_reuse	2	1	1	male	73-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+CU50	within_collection_reuse	2	1	1	male	58-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+CU60	within_collection_reuse	2	1	1	female	73-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+CU62	within_collection_reuse	2	1	1	female	68-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+Emp1	within_collection_reuse	2	1	1	female	65-year-old stage	Emphysema Cell Atlas
+Emp2	within_collection_reuse	2	1	1	female	63-year-old stage	Emphysema Cell Atlas
+Emp3	within_collection_reuse	2	1	1	female	73-year-old stage	Emphysema Cell Atlas
+GBB1807	within_collection_reuse	2	1	1	female	66-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+H19.33.004	within_collection_reuse	2	1	1	female	80-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.001	within_collection_reuse	2	1	1	male	82-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.002	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.004	within_collection_reuse	2	1	1	male	86-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.005	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.008	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.011	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.012	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.013	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.014	within_collection_reuse	2	1	1	female	82-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.015	within_collection_reuse	2	1	1	male	88-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.016	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.017	within_collection_reuse	2	1	1	male	69-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.018	within_collection_reuse	2	1	1	female	81-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.019	within_collection_reuse	2	1	1	female	87-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.020	within_collection_reuse	2	1	1	male	81-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.024	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.025	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.026	within_collection_reuse	2	1	1	female	75-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.027	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.028	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.029	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.030	within_collection_reuse	2	1	1	female	86-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.031	within_collection_reuse	2	1	1	female	87-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.032	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.033	within_collection_reuse	2	1	1	male	68-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.034	within_collection_reuse	2	1	1	female	85-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.035	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.036	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.037	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.038	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.039	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.040	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.041	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.044	within_collection_reuse	2	1	1	male	81-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.045	within_collection_reuse	2	1	1	female	77-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H20.33.046	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.001	within_collection_reuse	2	1	1	male	80-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.002	within_collection_reuse	2	1	1	female	70-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.003	within_collection_reuse	2	1	1	male	78-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.004	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.005	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.006	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.007	within_collection_reuse	2	1	1	female	86-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.008	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.011	within_collection_reuse	2	1	1	female	83-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.012	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.013	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.014	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.015	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.016	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.017	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.018	within_collection_reuse	2	1	1	female	89-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.019	within_collection_reuse	2	1	1	male	75-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.020	within_collection_reuse	2	1	1	male	82-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.021	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.022	within_collection_reuse	2	1	1	female	82-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.023	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.025	within_collection_reuse	2	1	1	female	88-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.026	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.027	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.028	within_collection_reuse	2	1	1	male	72-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.029	within_collection_reuse	2	1	1	male	89-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.030	within_collection_reuse	2	1	1	male	89-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.031	within_collection_reuse	2	1	1	male	84-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.032	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.033	within_collection_reuse	2	1	1	female	83-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.034	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.035	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.036	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.037	within_collection_reuse	2	1	1	female	88-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.038	within_collection_reuse	2	1	1	female	84-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.040	within_collection_reuse	2	1	1	male	83-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.041	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.042	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.043	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.044	within_collection_reuse	2	1	1	female	88-year-old stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.045	within_collection_reuse	2	1	1	female	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.046	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+H21.33.047	within_collection_reuse	2	1	1	male	80 year-old and over stage	SEA-AD: Seattle Alzheimer’s Disease Brain Cell Atlas
+HTAPP-262	within_collection_reuse	2	1	1	female	54-year-old stage	HTAN/HTAPP Broad - Spatio-molecular dissection of the breast cancer metastatic microenvironment
+JHU101	within_collection_reuse	2	1	1	female	70-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU110	within_collection_reuse	2	1	1	male	50-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU119	within_collection_reuse	2	1	1	female	61-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU120	within_collection_reuse	2	1	1	female	68-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU22	within_collection_reuse	2	1	1	male	66-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU52	within_collection_reuse	2	1	1	male	56-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU54	within_collection_reuse	2	1	1	female	54-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU67	within_collection_reuse	2	1	1	male	47-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU95	within_collection_reuse	2	1	1	male	72-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+JHU96	within_collection_reuse	2	1	1	female	71-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+NEUBB078VEG	within_collection_reuse	2	1	1	female	51-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+NEUTP019MY9	within_collection_reuse	2	1	1	female	61-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+NL1	within_collection_reuse	2	1	1	male	63-year-old stage	Emphysema Cell Atlas
+NL2	within_collection_reuse	2	1	1	male	60-year-old stage	Emphysema Cell Atlas
+NL3	within_collection_reuse	2	1	1	female	61-year-old stage	Emphysema Cell Atlas
+PBC001	within_collection_reuse	2	1	1	female	postnatal stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+PRECISE-36	within_collection_reuse	2	1	1	female	53-year-old stage	Multimodal benchmarking dataset for renal cortex characterization (mBDRC)
+PSC005	within_collection_reuse	2	1	1	male	postnatal stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+PSC012	within_collection_reuse	2	1	1	male	postnatal stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+PSC014	within_collection_reuse	2	1	1	male	prime adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+PSC018	within_collection_reuse	2	1	1	female	late adult stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+PSC019	within_collection_reuse	2	1	1	female	postnatal stage	Single-cell and spatial transcriptomics characterisation of the immunological landscape in the healthy and PSC human liver
+QSBBP1512	within_collection_reuse	2	1	1	female	67-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP1609	within_collection_reuse	2	1	1	male	68-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP1716	within_collection_reuse	2	1	1	female	83-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP1717	within_collection_reuse	2	1	1	male	73-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP2315	within_collection_reuse	2	1	1	male	65-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP2415	within_collection_reuse	2	1	1	female	66-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP2417	within_collection_reuse	2	1	1	female	96-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP4313	within_collection_reuse	2	1	1	male	88-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP4815	within_collection_reuse	2	1	1	male	84-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP5613	within_collection_reuse	2	1	1	female	62-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP7010	within_collection_reuse	2	1	1	male	63-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP7605	within_collection_reuse	2	1	1	female	74-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+QSBBP9917	within_collection_reuse	2	1	1	male	58-year-old stage	Cortical brain samples from C9-ALS, C9-ALS/FTD, C9-FTD patients and age matched controls
+SCS_2006	within_collection_reuse	2	1	1	male	70-year-old stage	Single-cell analyses of renal cell cancers reveal insights into tumor microenvironment, cell of origin, and therapy response
+SS_2007	within_collection_reuse	2	1	1	male	69-year-old stage	Single-cell analyses of renal cell cancers reveal insights into tumor microenvironment, cell of origin, and therapy response
+SS_2017	within_collection_reuse	2	1	1	male	76-year-old stage	Single-cell analyses of renal cell cancers reveal insights into tumor microenvironment, cell of origin, and therapy response
+SS_2022	within_collection_reuse	2	1	1	male	74-year-old stage	Single-cell analyses of renal cell cancers reveal insights into tumor microenvironment, cell of origin, and therapy response
+Subject1	within_collection_reuse	2	1	1	female	80 year-old and over stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject2	within_collection_reuse	2	1	1	female	79-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject3	within_collection_reuse	2	1	1	male	81-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject4	within_collection_reuse	2	1	1	male	57-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject5	within_collection_reuse	2	1	1	female	81-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject6	within_collection_reuse	2	1	1	female	73-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject7	within_collection_reuse	2	1	1	female	89-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+Subject8	within_collection_reuse	2	1	1	male	62-year-old stage	Single-soma transcriptomics of tangle-bearing neurons in Alzheimer’s disease
+donor6	within_collection_reuse	2	1	1	male	61-year-old stage	Single-nucleus transcriptome analysis reveals cell-type-specific molecular signatures across reward circuitry in the human brain
+franjic_hsb231	within_collection_reuse	2	1	1	male	79-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+franjic_hsb237	within_collection_reuse	2	1	1	male	51-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+franjic_hsb628	within_collection_reuse	2	1	1	female	50-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H29	within_collection_reuse	2	1	1	male	2-month-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H31	within_collection_reuse	2	1	1	female	13-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H33	within_collection_reuse	2	1	1	female	2-month-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H37	within_collection_reuse	2	1	1	male	27-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H39	within_collection_reuse	2	1	1	male	3-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H46	within_collection_reuse	2	1	1	male	1-month-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H48	within_collection_reuse	2	1	1	female	2-year-old stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H70	within_collection_reuse	2	1	1	female	21st week post-fertilization stage	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
+manaab_H71	within_collection_reuse	2	1	1	male	newborn stage (0-28 days)	Protracted Neuronal Recruitment in the Temporal Lobe of Young Children
