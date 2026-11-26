@@ -544,6 +544,13 @@ to the exported metadata and assert the 90,710 count.
 | GSE152048 lesion site / primary-vs-met | ⬜ open | not in GEO metadata; needs the paper's clinical table |
 | inferCNV support status | ⚠️ **finding** | §10 — "no longer supported" notice 2025→2026-10-25, then removed; no code commits since release v3.20 (2024-11-18) |
 | Tier B bone evidence sufficiency | ⚠️ **finding** | §3.2 / §4 — effectively one donor, or 476 genes |
+| HSC donor floor | ✅ **decided** 2026-11-25 | §11 — staged: 9 atlas donors for the pilot (provisional), per-source before production |
+| GSE245108 qualified HSC donors | ✅ verified | §11, `gse245108_hsc_by_donor.tsv` — 8/8 healthy, ≥290 HSCs each |
+| Pilot inputs staged | ✅ verified | §11 — GSE152048, GSE21257, GTEx v10 (md5 vs bucket) |
+| GSE152048 clinical table | ⚠️ **finding** | §11, `config/gse152048_clinical.tsv` — all 11 patients post-chemotherapy |
+| Reference copies re-staged | ✅ verified | §11 — GSE245108 from GEO; GSE253355 tables as a recorded manual copy |
+| Test fixture | ✅ built | §11, `tests/fixtures/mini/` — synthetic, deterministic, 14 tests pass |
+| Full Phase 0b reproducibility | ✅ verified | §11, `scripts/phase0b/run_all_phase0b.sh` — extraction regenerates all objects byte-identically |
 
 Legend: ✅ verified from the data · 🟡 partially verified · ⬜ open · ⚠️ verified and adverse.
 
@@ -606,16 +613,8 @@ past its pin; the pins now record 4.5 to match the lock.
   **Consequence:** measured surface protein (ADT) covers about 4% of the surfaceome, and none of
   the five benchmarks. In practice the Tier A gate on the pediatric atlas is an **RNA gate**, so
   `protein_evidence = rna_only` will be the norm, not the exception.
-- **HSC floor options, written up 2026-11-25. Owner decision, still OPEN.** The pilot floor is 10
-  qualified people per required Tier A compartment, so HSC fails by construction on 9 atlas
-  donors. The options, each with its rule, requirements and cost, are in
-  `config/liability_tiers.yaml` (`floor_options`): pool with GSE245108 (9 + 8 = 17), ≥5 per
-  source in each of two sources, accept 9 and state the bound, or accept 9 for the pilot only
-  and per-source before production. Verified facts:
-  the atlas has 9 donors, all qualifying, with 4,826 HSCs (min 124 per donor, HD4). GSE245108
-  has 8 healthy donors whose HSC cells are not yet counted. Its local panel file
-  (`GSE245108/GSE245108_titrated_mix_human.csv`, 141 features) carries **none** of the five
-  benchmarks, so it adds people, not benchmark protein.
+- ~~HSC floor options.~~ **Decided 2026-11-25 by the owner: `staged_accept_9_then_per_source`.**
+  See §11.
 - **Independence refined 2026-11-25.** All 90,710 atlas cells are HD1–HD9, across 16 of the
   atlas's own `LX*` libraries. `predicted.disco` and `predicted.Stuart` cover 100% of cells and
   `predicted.bandy` 0.6% (the MSC subset). These are label transfers. In `Figure_scripts`,
@@ -633,3 +632,207 @@ past its pin; the pins now record 4.5 to match the lock.
   **unmaintained, pinned at v3.20**. The decision left is the alternative malignant-cell call
   that the malignant-cell sensitivity analysis already requires.
 - GSE152048 lesion site / primary-vs-metastatic from the paper's clinical table.
+
+---
+
+## 11. Session 2026-11-25 (afternoon) — HSC decision, pilot inputs, reproducibility
+
+Every number below comes from a saved script, and all of them rerun in order with
+`scripts/phase0b/run_all_phase0b.sh` (log in `logs/run_all_phase0b_*.log`).
+
+### 11.1 HSC donor floor — decided, staged
+
+- **Pilot:** the nine pediatric-atlas donors are accepted (`pilot_floor_override: 9`,
+  `status: provisional_pilot_hsc_bound`). Every pilot HSC decision carries that status, and no
+  pilot clearance carries into production unchanged. `tier_coverage.tsv` now reports the
+  applied floor (9) **and** the default (10) side by side: 0 of 15 required compartments fall
+  below the applied floor, and 1 (HSC) falls below the default.
+- **Production:** a per-source rule (both cohorts must agree; never pooled), with ≥5 qualified
+  donors per source **proposed, pending owner approval**.
+- **9 vs 10 is not a standard.** `detection_probability.py` states the sampling arithmetic,
+  (1−p)ⁿ, with its assumptions A1–A5. It is a lower bound on misses and **not** a clinical
+  safety-risk estimate. Going from 9 to 10 donors moves the bound only from 0.134 to 0.107 at
+  p = 0.2. Neither 9 nor 17 donors rules out an antigen expressed in 5–10% of people
+  (p = 0.10: 0.387 at n = 9, 0.167 at n = 17).
+- **Required HSC outputs, specified now and computed only after the benchmark freeze:**
+  donor-level summaries, leave-one-donor-out, and donor-count sensitivity (definitions in
+  `config/liability_tiers.yaml`, `required_hsc_outputs`). They are not computed yet: running
+  them means reading candidate expression, which must not happen before `benchmarks.yaml` is
+  frozen.
+
+### 11.2 GSE245108 HSC donors (metadata only) — `gse245108_hsc_donors.py`
+
+All **8/8** healthy donors qualify (≥20 HSCs under Zhang's own HSC-1/HSC-2 RNA labels), with
+290 to 1,454 HSCs each and 5,500 assigned in total. Another 137 HSCs sit in two-donor pooled TNC
+libraries and are never credited. Only four donors (BF21, BM27, WF26, WM34) carry their ID in
+the cell UID. BF32 and BM32 map through the GEO `adt:` field. **WM22 and WF32 are inferred
+from GSM order only**; a sex-gene check on the h5 matrices is a production prerequisite. The
+person count does not depend on that mapping. GEO has four AML h5 files but three AML GSM
+groups (AML-13 has no GSM), so the exclusion rule now matches names, not titles.
+
+### 11.3 Panels — `adt_gene_map.py` on both panels, `panel_benchmark_check.py`
+
+The GSE245108 panel (141 antibodies) needed 12 curated overrides. Notably, `FR.b` is folate
+receptor **beta** (FOLR2), not FOLR1, so it is **not** protein evidence for the FOLR1 benchmark.
+On either panel, no benchmark (LRRC15, ALPL, FOLR1, CD276, ERBB2) and no GD2-proxy enzyme
+is present. Of the controls, PTPRC, CD163 and CD34 are on both panels, and PECAM1 is on the
+atlas panel only. The atlas mapping output is unchanged by the new overrides.
+
+### 11.4 GSE152048 — clinical table and matrices
+
+- `config/gse152048_clinical.tsv`, transcribed from Supplementary Table 1 and checked
+  cell-by-cell against the PDF by `gse152048_clinical_check.py`. Planted-error tests in
+  `tests/` confirm the check catches errors.
+- **Finding: every patient received preoperative chemotherapy (2–6 cycles); there is no
+  treatment-naive tumor.** Lesions: 7 primary, 2 lung metastasis (BC10, BC17), 2 recurrent
+  (BC11, BC20). Histology: 7 conventional, 3 chondroblastic, 1 intraosseous, despite GEO's
+  uniform "Osteoblastic". Necrosis was ≥90% in only BC5 and BC6. A treatment-stratified
+  claim is therefore impossible in this cohort, not merely underpowered.
+- Raw matrices: **130,761 cells** (the paper's 99,668 is post-QC), 32,864 Ensembl features,
+  identical across patients. The atlas uses a different universe (36,601), so cross-dataset
+  joins must go through Ensembl IDs. Tarballs carry `._*`/`.DS_Store` members, which must be skipped.
+
+### 11.5 GSE21257 and GTEx v10
+
+- GSE21257: 53 GSMs on GPL10295. The manifest carries age, sex, histology, location, Huvos grade
+  (unknown for 6) and metastasis group.
+- GTEx v10: 19,616 samples, 54 tissues, 946 donors. The Tier A organs have 104–604 donors per
+  tissue, except **kidney medulla (11)**. There is **no bone, no marrow and no donor under 20.**
+
+### 11.6 Reproducibility
+
+- Previously unscripted outputs now have scripts: `extract_zenodo_objects.sh` (RDS/h5ad
+  extraction + Seurat metadata export) and `atlas_panels.py` (ADT and Xenium panels). A
+  reproduction run regenerated **all six** extracted objects and both metadata TSVs
+  **byte-identically**. The ADT panel was re-emitted in a deterministic sort order, with the
+  same 144 rows; the old file's order came from a locale-dependent sort.
+- `tests/fixtures/mini/` is a synthetic fixture (fictional genes `FXG*`, IDs `ENSFX*`): 2
+  tumor patients, 575 normal cells across 8 compartments, and expected outcomes covering all three
+  gate states. A rerun is byte-identical; `tests/test_mini_fixture.py` checks it.
+
+
+## 12. Session 2026-11-25 (evening): production HSC rule approved, sex check, Census extract
+
+### 12.1 HSC production rule: approved (owner, 2026-11-25)
+- `staged_accept_9_then_per_source` stands. In the pilot, the 9 atlas donors are used and every HSC decision is
+  `provisional_pilot_hsc_bound`.
+- In production, at least **5 qualified donors per independent source**, never pooled across studies.
+  A qualifying positive in either source flags the candidate. Eligibility needs qualifying
+  below-threshold evidence from both sources.
+- This is a methodological choice, not a standard. Its cost: with 5 donors, an antigen in 20% of
+  people is missed by all of them with probability 0.33 (`detection_probability.py`).
+- Recorded in `config/liability_tiers.yaml` `marrow_HSC.production_rule` (status `approved`).
+
+### 12.2 GSE245108 sex-gene check: `gse245108_sex_check.py`: PASS
+- Sex genes only (XIST and 7 chrY genes), read from the filtered h5 matrices.
+- CD34-1 and CD271-1 are **male**: chrY+ in 97% of cells, XIST+ in ≤0.2%. That agrees with WM22.
+- CD34-2 and CD271-2 are **female**: XIST+ in 92–95% of cells, chrY+ in ≤0.1%. That agrees with WF32.
+- All four control libraries with documented donors are concordant: CD34-3 = BF32, CD34-4 = BM32,
+  BF21-CD34 and WM34-CD34.
+- Limit: sex cannot separate two donors of the same sex. WM22 and WF32 differ in sex, so a swap
+  between them would have shown.
+
+### 12.3 Census expression extract: `census_expression_extract.py`
+- **plan** (metadata only) selects **1,975,511 cells** across 16 compartments.
+  - Its cell counts and qualified-person counts equal `tier_coverage.tsv` for **all 16**, from a fresh query that now
+    carries `soma_joinid`.
+  - Gene universe: 2,811 symbols; 2,779 found in Census by Ensembl id. The 32 absent are
+    ERV/KIR/OR loci, FCGR1C, MUC3B and VNN3.
+- **Feature presence: a technical finding.** Census stores a zero for every gene a dataset did
+  not measure, and such a zero is not `assayed_not_detected`.
+  - Only **1,270 / 2,779** genes are measured in every contributing dataset of every compartment.
+  - Counting persons per gene, only from datasets that measured it, **2,018 / 2,779** genes reach
+    ≥10 qualified persons in every *required* Census compartment.
+  - The losses concentrate in a few compartments:
+
+    | Compartment | Genes below 10 measured persons |
+    |---|---|
+    | brain_oligodendrocyte | 714 |
+    | brain_mural_endothelial | 718 |
+    | kidney_podocyte | 361 |
+    | each other compartment | ≤53 |
+
+  - In brain_oligodendrocyte, one dataset supplies 78 of 85 persons and lacks those 714 genes.
+  - A per-gene rule is proposed in `liability_tiers.yaml` `sources.census.feature_presence_rule`,
+    pending approval with the scoring contract.
+- **extract**: raw counts, one gzip h5ad per compartment, under `data/interim/census_extract/2025-11-08/`
+  with a sha256 MANIFEST.
+  - Census reads are slow: about 3–4 minutes even for compartments of 1–4k cells.
+  - The full run started 2026-11-25 19:30 (`logs/census_extract_extract_20261125T193013.log`). It is
+    resumable per compartment.
+- **verify** (offline, sex genes only) checks each file's cells, order and metadata against the plan, and
+  each donor record's XIST/chrY against its recorded sex. Test on the first two files:
+  join keys intact; 37 of 38 callable donor records concordant (2.6%, threshold 5%).
+- Sampling cells directly from Census for this check was tried and abandoned. The scattered reads
+  needed more than 10 minutes for 41k cells.
+
+### 12.4 Sub-label × assay coverage: `compartment_sublabel_coverage.py` (metadata only)
+
+| Compartment | scRNA (accepted) | snRNA |
+|---|---|---|
+| brain_mural_endothelial | 17 qualified persons: cortex endothelium 8, endothelium 8, **pericyte 3 (134 cells, 4% of the pool)** | **479 qualified**, of which pericyte 269 (26,256 cells) |
+| kidney_glomerular_endothelium | 7 | 8 |
+| heart_cardiomyocyte (both accepted) | 7 | 109 |
+
+## 13. Owner review round 2 (2026-11-25 night): contract, brain split, controls
+
+### 13.1 One authoritative decision table: `config/decision_contract.yaml`
+- It defines every expression state (`unmeasured`, `undetected`, `detected_below_threshold`, `above_threshold`), the
+  coverage adequacy rule, the compartment evidence states, the gate tables (required and supporting), the
+  precedence, the 4×4 HSC production table, the HSC stability rules, the tumor terms and the Tier B NA rule.
+- Thresholds are design parameters with sensitivity grids:
+  - detection fraction: 0.10 for scRNA and CITE-seq RNA, 0.05 for snRNA;
+  - ADT: above the 99th percentile of the isotype controls;
+  - tumor: patient detected at ≥ 0.10, high_malignant at a median ≥ 0.50, enrichment of 2×.
+- None was chosen by looking at expression.
+- `tests/test_decision_contract.py` checks that the contract is complete and deterministic, and that
+  `liability_tiers.yaml`, `benchmarks.yaml` and the fixture rules use its terms and values.
+- **Retired:** "conflicting negatives → insufficient_evidence". Undetected vs detected_below_threshold are
+  both below threshold. Fixture case FXG05 now tests the per-gene feature-presence rule instead: srcB never
+  measured the gene → insufficient_evidence. New cases:
+  - FXG12: below threshold in both sources → eligible.
+  - FXG13: positive in a supporting compartment that has inadequate coverage → flagged.
+
+### 13.2 Brain vascular split (owner): `brain_endothelium` + `brain_pericyte`, both required, snRNA accepted
+- Persons qualified at ≥ 20 cells; floors are checked **per assay** (`tier_coverage.py` now uses the best accepted assay,
+  never a union across assays):
+
+| Compartment | scRNA | snRNA | union (info) |
+|---|---|---|---|
+| brain_endothelium | 16 | **404** | 420 |
+| brain_pericyte | 3 | **269** | 272 |
+
+- Excluded labels, because they can't be assigned to either compartment: `mural cell`, `brain vascular cell`, smooth muscle,
+  perivascular, leptomeningeal.
+- Plan re-tabulated: 2,064,173 cells in 17 compartments. Cells and persons, per assay and as a union, equal
+  `tier_coverage.tsv` for all 17.
+
+### 13.3 Gene-specific coverage (feature presence, per assay)
+- `census_extract_feature_presence.tsv` now reports, per gene × compartment × assay: datasets, cells, persons
+  (total and measured), qualified measured persons, and the fraction of cells unmeasured.
+- **2,019 / 2,811** universe genes have ≥ 10 qualified measured persons on some accepted assay in every required
+  Census compartment. The 32 genes absent from Census count as unmeasured.
+- Most shortfalls are in brain_oligodendrocyte (746) and kidney_podocyte (393).
+
+### 13.4 Controls CACNA1C and PDGFRB: verified (membership and coverage only, no expression viewed)
+- Both are in the Bausch-Fluck surfaceome.
+- CACNA1C in heart_cardiomyocyte: snRNA 102 qualified measured persons (8 of 9 datasets measure it), scRNA 7.
+- PDGFRB in brain_pericyte: snRNA 269, scRNA 3.
+- Added as normal-tissue liability controls with `required_trigger`.
+
+### 13.5 Tier B rows added: bone_MSC and bone_osteoblast_lineage
+- bone_MSC: atlas MSC, 7 of 9 donors with ≥ 20 cells. Below the floor of 10, so its component is NA (not_assessed).
+- bone_osteoblast_lineage: not assessable; there is no pediatric osteoblast reference.
+- Every candidate carries `growth_plate_coverage: none`.
+
+### 13.6 Census extract complete (2026-11-26)
+- 17/17 compartment files, 2,064,173 cells × 2,779 genes, 760 MB, release 2025-11-08. sha256 per file in
+  `data_provenance.md` §2.1 and `MANIFEST.tsv`.
+- Brain split: brain_endothelium 65,631 cells (3,225 scRNA copied from the earlier combined file, 62,406 snRNA
+  fetched in 2 h 16 min); brain_pericyte 26,390 (134 copied, 26,256 fetched in 41 min). The obsolete
+  `brain_mural_endothelial.h5ad` was pruned. Scattered snRNA nuclei in very large brain datasets are slow to read:
+  the Census returns whole storage tiles.
+- `verify`: **PASS**. All 17 sha256 match; cells, order and dataset/donor/cell-type/person/sex columns equal the
+  plan; 3,288 donor records, 2,098 sex-callable, 2,092 concordant, 6 discordant (0.3%, threshold 5%). The six are
+  isolated metadata disagreements in single donor records (listed in `census_extract_join_check.tsv`), not a
+  systematic join error.

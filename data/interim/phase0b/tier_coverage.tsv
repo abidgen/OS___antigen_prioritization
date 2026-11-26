@@ -1,19 +1,22 @@
-id	organ	tier	role	label	cl_id	accepted_assays	persons_qualified_atlas	n_cells_accepted	source	gse245108_declared_healthy_donors	gse245108_cells	independence	persons_qualified_accepted	meets_pilot_floor_10	meets_sensitivity_floor_20	floor_decision	prenatal_persons_excluded	persons_any_cell	persons_qualified_cell	persons_any_nucleus	persons_qualified_nucleus	n_datasets_accepted
-marrow_HSC	bone_marrow	A	required	hematopoietic stem cell	CL:0000037	cite_seq_rna	9.0	4826	pediatric_atlas	8.0	not_inventoried	unverified	9	False	False	OPEN						
-marrow_early_progenitors	bone_marrow	A	supporting	early multipotent / lineage-primed progenitors		cite_seq_rna	9.0	8221	pediatric_atlas				9	False	False							
-lung_AT2	lung	A	required	pulmonary alveolar type 2 cell	CL:0002063	cell		211923	census 2025-11-08				213	True	True		26.0	265.0	213.0	28.0	28.0	16.0
-lung_AT1	lung	A	required	pulmonary alveolar type 1 cell	CL:0002062	cell		103973	census 2025-11-08				147	True	True		14.0	235.0	147.0	21.0	21.0	12.0
-lung_capillary_endothelium	lung	A	required	pulmonary capillary endothelial cell		cell		51308	census 2025-11-08				106	True	True		12.0	172.0	106.0	15.0	15.0	9.0
-lung_club	lung	A	supporting	club cell	CL:0000158	cell		32931	census 2025-11-08				68	True	True		12.0	153.0	68.0	20.0	15.0	8.0
-heart_cardiomyocyte	heart	A	required	cardiac muscle cell	CL:0000746	cell,nucleus		249189	census 2025-11-08				116	True	True		21.0	10.0	7.0	129.0	109.0	12.0
-heart_endothelium	heart	A	required	cardiac endothelial cell		cell		92672	census 2025-11-08				28	True	True		12.0	29.0	28.0	76.0	76.0	7.0
-brain_neuron	brain	A	required	neuron	CL:0000540	cell		893183	census 2025-11-08				125	True	True		119.0	126.0	125.0	674.0	658.0	23.0
-brain_astrocyte	brain	A	required	astrocyte	CL:0000127	cell		71430	census 2025-11-08				104	True	True		86.0	104.0	104.0	716.0	686.0	4.0
-brain_oligodendrocyte	brain	A	required	oligodendrocyte	CL:0000128	cell		69237	census 2025-11-08				85	True	True		62.0	85.0	85.0	715.0	690.0	3.0
-brain_mural_endothelial	brain	A	required	brain endothelial and mural cells		cell		3359	census 2025-11-08				17	True	False		43.0	68.0	17.0	596.0	479.0	4.0
-kidney_podocyte	kidney	A	required	podocyte	CL:0000653	cell		737	census 2025-11-08				14	True	False		11.0	58.0	14.0	44.0	32.0	7.0
-kidney_proximal_tubule	kidney	A	required	epithelial cell of proximal tubule	CL:0002306	cell		73412	census 2025-11-08				84	True	True		15.0	92.0	84.0	47.0	46.0	8.0
-kidney_glomerular_endothelium	kidney	A	supporting	glomerular endothelial cell		cell		985	census 2025-11-08				7	False	False		0.0	19.0	7.0	10.0	8.0	3.0
-liver_hepatocyte	liver	A	required	hepatocyte	CL:0000182	cell		90899	census 2025-11-08				51	True	True		14.0	60.0	51.0	11.0	10.0	9.0
-liver_cholangiocyte	liver	A	required	cholangiocyte	CL:1000488	cell		4270	census 2025-11-08				33	True	True		0.0	63.0	33.0	10.0	7.0	7.0
-liver_sinusoidal_endothelium	liver	A	required	endothelial cell of hepatic sinusoid		cell		26003	census 2025-11-08				45	True	True		0.0	48.0	45.0	4.0	4.0	4.0
+id	organ	tier	role	label	cl_id	accepted_assays	persons_qualified_atlas	n_cells_accepted	source	gse245108_declared_healthy_donors	gse245108_persons_qualified	gse245108_hsc_cells	gse245108_min_hsc_per_donor	gse245108_in_pilot	independence	persons_qualified_accepted	persons_qualified_best_assay	meets_pilot_floor_10	meets_sensitivity_floor_20	pilot_floor_applied	pilot_floor_source	meets_applied_pilot_floor	decision_status	floor_decision	prenatal_persons_excluded	persons_any_cell	persons_qualified_cell	persons_any_nucleus	persons_qualified_nucleus	n_datasets_accepted
+marrow_HSC	bone_marrow	A	required	hematopoietic stem cell	CL:0000037	cite_seq_rna	9.0	4826.0	pediatric_atlas	8.0	8.0	5500.0	290.0	False	no_shared_donors_expected. Atlas cells are its own donors HD1-HD9 only (atlas_hsc_donors.py); GSE245108 is not an atlas label reference. Open: whether the DISCO BM label reference contains GSE245108 cells (affects label independence only).	9	9	False	False	9	override	True	provisional_pilot_hsc_bound	staged_accept_9_then_per_source						
+marrow_early_progenitors	bone_marrow	A	supporting	early multipotent / lineage-primed progenitors		cite_seq_rna	9.0	8221.0	pediatric_atlas							9	9	False	False	10	default	False	standard							
+lung_AT2	lung	A	required	pulmonary alveolar type 2 cell	CL:0002063	cell		211923.0	census 2025-11-08							213	213	True	True	10	default	True	standard		26.0	265.0	213.0	28.0	28.0	16.0
+lung_AT1	lung	A	required	pulmonary alveolar type 1 cell	CL:0002062	cell		103973.0	census 2025-11-08							147	147	True	True	10	default	True	standard		14.0	235.0	147.0	21.0	21.0	12.0
+lung_capillary_endothelium	lung	A	required	pulmonary capillary endothelial cell		cell		51308.0	census 2025-11-08							106	106	True	True	10	default	True	standard		12.0	172.0	106.0	15.0	15.0	9.0
+lung_club	lung	A	supporting	club cell	CL:0000158	cell		32931.0	census 2025-11-08							68	68	True	True	10	default	True	standard		12.0	153.0	68.0	20.0	15.0	8.0
+heart_cardiomyocyte	heart	A	required	cardiac muscle cell	CL:0000746	cell,nucleus		249189.0	census 2025-11-08							116	109	True	True	10	default	True	standard		21.0	10.0	7.0	129.0	109.0	12.0
+heart_endothelium	heart	A	required	cardiac endothelial cell		cell		92672.0	census 2025-11-08							28	28	True	True	10	default	True	standard		12.0	29.0	28.0	76.0	76.0	7.0
+brain_neuron	brain	A	required	neuron	CL:0000540	cell		893183.0	census 2025-11-08							125	125	True	True	10	default	True	standard		119.0	126.0	125.0	674.0	658.0	23.0
+brain_astrocyte	brain	A	required	astrocyte	CL:0000127	cell		71430.0	census 2025-11-08							104	104	True	True	10	default	True	standard		86.0	104.0	104.0	716.0	686.0	4.0
+brain_oligodendrocyte	brain	A	required	oligodendrocyte	CL:0000128	cell		69237.0	census 2025-11-08							85	85	True	True	10	default	True	standard		62.0	85.0	85.0	715.0	690.0	3.0
+brain_endothelium	brain	A	required	brain endothelial cell		cell,nucleus		65631.0	census 2025-11-08							420	404	True	True	10	default	True	standard		52.0	68.0	16.0	604.0	404.0	136.0
+brain_pericyte	brain	A	required	brain pericyte	CL:0000669	cell,nucleus		26390.0	census 2025-11-08							272	269	True	True	10	default	True	standard		25.0	5.0	3.0	477.0	269.0	111.0
+kidney_podocyte	kidney	A	required	podocyte	CL:0000653	cell		737.0	census 2025-11-08							14	14	True	False	10	default	True	standard		11.0	58.0	14.0	44.0	32.0	7.0
+kidney_proximal_tubule	kidney	A	required	epithelial cell of proximal tubule	CL:0002306	cell		73412.0	census 2025-11-08							84	84	True	True	10	default	True	standard		15.0	92.0	84.0	47.0	46.0	8.0
+kidney_glomerular_endothelium	kidney	A	supporting	glomerular endothelial cell		cell		985.0	census 2025-11-08							7	7	False	False	10	default	False	standard		0.0	19.0	7.0	10.0	8.0	3.0
+liver_hepatocyte	liver	A	required	hepatocyte	CL:0000182	cell		90899.0	census 2025-11-08							51	51	True	True	10	default	True	standard		14.0	60.0	51.0	11.0	10.0	9.0
+liver_cholangiocyte	liver	A	required	cholangiocyte	CL:1000488	cell		4270.0	census 2025-11-08							33	33	True	True	10	default	True	standard		0.0	63.0	33.0	10.0	7.0	7.0
+liver_sinusoidal_endothelium	liver	A	required	endothelial cell of hepatic sinusoid		cell		26003.0	census 2025-11-08							45	45	True	True	10	default	True	standard		0.0	48.0	45.0	4.0	4.0	4.0
+bone_MSC	bone_marrow	B	penalty	mesenchymal stromal cell		cite_seq_rna	7.0	588.0	pediatric_atlas							7	7	False	False	10	default	False	standard							
+bone_osteoblast_lineage	bone	B	penalty	osteoblast lineage												0	0	False	False	10	default	False	standard							

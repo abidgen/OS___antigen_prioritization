@@ -1,0 +1,55 @@
+SMTS	SMTSD	samples	donors	donors_age_20-29	donors_age_30-39	donors_age_40-49	donors_age_50-59	donors_age_60-69	donors_age_70-79
+Adipose Tissue	Adipose - Subcutaneous	714	714	57	60	109	232	233	23
+Adipose Tissue	Adipose - Visceral (Omentum)	587	587	53	52	90	196	175	21
+Adrenal Gland	Adrenal Gland	295	295	25	22	51	103	89	5
+Bladder	Bladder	77	77	12	9	20	23	12	1
+Blood	Cells - EBV-transformed lymphocytes	327	327	37	32	58	102	90	8
+Blood	Whole Blood	803	803	70	66	116	256	269	26
+Blood Vessel	Artery - Aorta	472	472	39	42	77	161	144	9
+Blood Vessel	Artery - Coronary	268	268	16	13	42	105	86	6
+Blood Vessel	Artery - Tibial	691	691	59	60	118	224	209	21
+Brain	Brain - Amygdala	181	181	3	5	15	57	91	10
+Brain	Brain - Anterior cingulate cortex (BA24)	233	233	7	7	25	62	119	13
+Brain	Brain - Caudate (basal ganglia)	300	300	6	9	31	86	153	15
+Brain	Brain - Cerebellar Hemisphere	277	277	8	7	26	88	133	15
+Brain	Brain - Cerebellum	266	266	8	9	24	81	131	13
+Brain	Brain - Cortex	270	270	7	8	25	84	129	17
+Brain	Brain - Frontal Cortex (BA9)	269	269	5	8	23	83	138	12
+Brain	Brain - Hippocampus	255	255	4	8	25	75	128	15
+Brain	Brain - Hypothalamus	257	257	4	8	21	82	131	11
+Brain	Brain - Nucleus accumbens (basal ganglia)	285	285	8	8	24	88	141	16
+Brain	Brain - Putamen (basal ganglia)	254	254	5	8	22	82	126	11
+Brain	Brain - Spinal cord (cervical c-1)	204	204	3	5	19	61	102	14
+Brain	Brain - Substantia nigra	183	183	4	7	16	51	97	8
+Breast	Breast - Mammary Tissue	514	514	45	56	86	151	158	18
+Cervix Uteri	Cervix - Ectocervix	24	24	4	2	10	4	4	0
+Cervix Uteri	Cervix - Endocervix	23	23	4	1	8	4	6	0
+Colon	Colon - Sigmoid	419	419	40	42	63	121	139	14
+Colon	Colon - Transverse	479	479	61	53	85	156	113	11
+Esophagus	Esophagus - Gastroesophageal Junction	403	403	39	36	73	142	101	12
+Esophagus	Esophagus - Mucosa	614	614	62	56	112	197	170	17
+Esophagus	Esophagus - Muscularis	561	561	67	55	102	175	149	13
+Fallopian Tube	Fallopian Tube	29	29	7	3	7	6	6	0
+Heart	Heart - Atrial Appendage	461	461	15	17	63	166	181	19
+Heart	Heart - Left Ventricle	452	452	20	25	67	159	167	14
+Kidney	Kidney - Cortex	104	104	1	8	10	37	41	7
+Kidney	Kidney - Medulla	11	11	3	2	0	4	2	0
+Liver	Liver	262	262	8	18	38	99	93	6
+Lung	Lung	604	604	35	44	94	211	198	22
+Muscle	Muscle - Skeletal	818	818	71	64	121	261	273	28
+Nerve	Nerve - Tibial	670	670	58	59	99	204	227	23
+Ovary	Ovary	193	193	26	15	40	62	45	5
+Pancreas	Pancreas	362	362	37	36	73	126	85	5
+Pituitary	Pituitary	313	313	8	8	27	98	152	20
+Prostate	Prostate	282	282	31	32	44	81	87	7
+Salivary Gland	Minor Salivary Gland	181	181	17	16	33	56	57	2
+Skin	Cells - Cultured fibroblasts	652	652	60	53	106	202	210	21
+Skin	Skin - Not Sun Exposed (Suprapubic)	651	651	53	57	98	201	216	26
+Skin	Skin - Sun Exposed (Lower leg)	754	754	65	61	105	237	257	29
+Small Intestine	Small Intestine - Terminal Ileum	207	207	33	24	44	61	41	4
+Spleen	Spleen	277	277	28	35	53	93	64	4
+Stomach	Stomach	407	407	56	42	72	138	92	7
+Testis	Testis	414	414	41	35	59	139	130	10
+Thyroid	Thyroid	684	684	51	51	111	225	224	22
+Uterus	Uterus	153	153	21	17	36	47	30	2
+Vagina	Vagina	170	170	17	13	39	53	43	5

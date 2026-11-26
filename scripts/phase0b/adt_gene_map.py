@@ -71,6 +71,20 @@ OVERRIDES = {
     "CD64": (["FCGR1A"], "exact", "FCGR1A; FCGR1B transcript exists but CD64 = FcgRIa"),
     "CD328": (["SIGLEC7"], "exact", ""),
     "CD352": (["SLAMF6"], "exact", ""),
+    # GSE245108 (Zhang 2024) panel names, added 2026-11-25
+    "C5L2": (["C5AR2"], "exact", "C5a receptor 2 (C5L2)"),
+    "CD325": (["CDH2"], "exact", "N-cadherin"),
+    "CD354": (["TREM1"], "exact", ""),
+    "CD366": (["HAVCR2"], "exact", "TIM-3"),
+    "CD45RB": (["PTPRC"], "isoform_specific", "CD45RB isoform of PTPRC"),
+    "Cadherin.11": (["CDH11"], "exact", "OB-cadherin"),
+    "FR.b": (["FOLR2"], "exact", "folate receptor BETA (FOLR2); NOT FOLR1, the FOLR1 benchmark"),
+    "GARP": (["LRRC32"], "exact", ""),
+    "GPR56": (["ADGRG1"], "exact", ""),
+    "HLA.DR.DP.DQ": (["HLA-DRA", "HLA-DRB1", "HLA-DPA1", "HLA-DPB1", "HLA-DQA1", "HLA-DQB1"],
+                     "multi_gene", "pan class II"),
+    "TIM.4": (["TIMD4"], "exact", ""),
+    "IgG.Fc": ([], "complex", "anti-IgG Fc; binds bound immunoglobulin, not a cell gene product"),
 }
 
 

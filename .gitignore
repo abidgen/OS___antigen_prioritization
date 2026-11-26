@@ -12,6 +12,8 @@ data/interim/extract_spatial/
 data/interim/phase0b/census_cells.parquet
 data/interim/phase0b/cite_9donor_metadata.tsv
 data/interim/phase0b/cite_annotated_metadata.tsv
+data/interim/phase0b/census_extract_plan_cells.parquet
+data/interim/census_extract/
 
 # Publisher PDFs / supplementary files kept locally for reading — not ours to redistribute
 GSE245108/
@@ -30,3 +32,6 @@ work/
 CLAUDE.md
 PROJECT_OUTLINE.md
 PROJECT_PLAN_REVIEW.md
+
+# Throwaway reproduction checks (regenerated outputs compared against the originals)
+data/interim/_regen_check/

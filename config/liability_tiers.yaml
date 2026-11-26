@@ -9,9 +9,13 @@
 #   Tier A is a GATE evaluated before ranking, never a term in the score.
 #   role: required    -> must be assayed with >= floor qualified persons, else the candidate
 #                        is `insufficient_evidence` and this compartment is named as the cause.
-#   role: supporting  -> reported and used as evidence; a shortfall never blocks the gate.
+#   role: supporting  -> a qualifying POSITIVE flags the candidate; missing or inadequate
+#                        coverage never blocks eligibility; a supporting negative is reported,
+#                        never described as clearance (owner, 2026-11-25).
 #   A supporting compartment can NEVER stand in for a required one. In particular, abundant
 #   downstream progenitors (LMPP, MEP, ...) do not provide HSC coverage.
+#   Every evidence state, threshold and gate rule is defined in config/decision_contract.yaml
+#   (the one authoritative decision table); this file says WHAT is assessed and WHERE.
 #   organ_baseline and indication_weight are SEPARATE fields: a reader may accept one and
 #   reject the other.
 
@@ -26,7 +30,13 @@ floors:
   # A person qualifies for a compartment only with at least this many cells of it under an
   # accepted assay. Provisional; below ~20 cells a per-donor detection fraction is noise.
   min_cells_per_person: 20
-  pilot_min_persons: 10        # provisional pilot floor
+  # Provisional pilot floor. A DESIGN PARAMETER of this project, not an established scientific
+  # standard: no published rule fixes a donor floor at 9, 10 or any other number. Its cost is
+  # stated, not assumed: see scripts/phase0b/detection_probability.py (going from 9 to 10
+  # donors moves the illustrative miss bound only from 0.134 to 0.107 at p = 0.2).
+  # A compartment may carry `pilot_floor_override` (value + status + justification); the
+  # default is still reported beside it.
+  pilot_min_persons: 10
   sensitivity_min_persons: 20  # reported alongside; never used to relax the pilot floor
   # Prenatal donors are excluded from liability counts: fetal tissue is not the tissue a
   # pediatric/AYA patient carries. Excluded counts are reported, not dropped silently.
@@ -42,6 +52,14 @@ sources:
     kind: cellxgene_census
     release: "2025-11-08"
     filter: "is_primary_data == True and disease == 'normal'"
+    # Census stores a zero for every gene a dataset did not measure. Such a zero is NOT
+    # assayed_not_detected. Found 2026-11-25 (census_expression_extract.py plan): only 1,270 of
+    # 2,779 extracted genes are measured in every contributing dataset of every compartment;
+    # e.g. 714 genes are absent from the dataset that supplies 78 of 85 oligodendrocyte persons.
+    # APPROVED (owner, 2026-11-25): persons are counted toward a compartment's floor PER GENE,
+    # only from datasets whose feature set includes that gene. Definition:
+    # decision_contract.yaml feature_presence_rule. Source: census_extract_feature_presence.tsv.
+    feature_presence_rule: per_gene_measuring_datasets_only   # approved 2026-11-25
   pediatric_atlas:
     kind: zenodo
     doi: "10.5281/zenodo.14168864"
@@ -51,10 +69,26 @@ sources:
   gse245108:
     kind: geo
     accession: GSE245108
-    # From GEO sample titles, 2026-11-24. Cells NOT yet inventoried.
+    in_pilot: false            # second HSC source for PRODUCTION (staged decision); not a pilot input
     healthy_donors: [BF21, BF32, BM27, BM32, WF26, WF32, WM22, WM34]
-    excluded_rule: "sample title starts with 'AML_' (AML_7, AML_12, AML_14) -> excluded from all normal-liability computation"
-    independence_with_pediatric_atlas: unverified   # atlas inputs: GSE253355, DISCO BM, GSE128639, GSE189161; DISCO is itself an aggregate
+    # HSC donors counted 2026-11-25 from cell metadata only (no expression):
+    # scripts/phase0b/gse245108_hsc_donors.py -> data/interim/phase0b/gse245108_hsc_by_donor.tsv
+    hsc_label: "Zhang Level 3 cluster HSC-1 or HSC-2 (RNA annotation, Level3R file)"
+    library_donor_note: >-
+      CD34-3/CD271-3 = BF32 and CD34-4/CD271-4 = BM32 via the GEO adt: field; CD34-1/2 and
+      CD271-1/2 = WM22/WF32 by GSM order, CONFIRMED by sex genes 2026-11-25
+      (gse245108_sex_check.py: -1 libraries male, -2 libraries female, 4 control libraries
+      concordant). Sex cannot separate two same-sex donors; WM22 and WF32 differ, so a swap
+      would have been detected.
+      TNC-1-2-* and TNC-3-4-* pool two donors each and are never credited to a person.
+    excluded_rule: >-
+      Any library, file or UID containing "AML" is excluded from all normal-liability
+      computation: GSM titles AML_7 / AML_12 / AML_14 and GEO files GSE245108_AML-* (four h5
+      files: AML-7_2, AML-12_2, AML-13, AML-14 — AML-13 has an h5 but no GSM group).
+    independence_with_pediatric_atlas: >-
+      no_shared_donors_expected. Atlas cells are its own donors HD1-HD9 only (atlas_hsc_donors.py);
+      GSE245108 is not an atlas label reference. Open: whether the DISCO BM label reference
+      contains GSE245108 cells (affects label independence only).
 
 compartments:
 
@@ -69,44 +103,75 @@ compartments:
     pediatric_atlas_labels: [HSC]
     accepted_assays: [cite_seq_rna]
     organ_baseline: >-
-      HSC loss is irreversible marrow failure; no tumor benefit offsets it, which is why HSC is a gate, not a penalty.
+      HSC loss is irreversible marrow failure; no tumor benefit offsets it, which is why HSC
+      is a gate, not a penalty.
     indication_weight: >-
       Elevated: osteosarcoma arises adjacent to marrow and the osteoblastic niche supports
       HSCs; the ALPL-1 CAR-T work made this argument explicitly.
-    floor_decision: OPEN   # owner sets one of: pool | per_source | accept_9 | staged_accept_9_then_per_source
-    floor_note: >-
-      The pediatric atlas has 9 donors, so pilot_min_persons=10 fails HSC BY CONSTRUCTION
-      from that source alone. Left as is, every candidate would be insufficient_evidence on
-      HSC before any data is looked at, and the pilot could not produce an eligible candidate.
-      Do not let this default silently, and do not resolve it by relaxing the expression
-      threshold (a separate parameter). The floor governs only the path to eligible; a
-      measured positive in any donor flags at any donor count. Facts and costed options
-      below; evidence in data/interim/phase0b/INVENTORY.md §10.
-    floor_facts:   # verified 2026-11-25
-      pediatric_atlas: {persons: 9, qualified_at_20_cells: 9, hsc_cells: 4826, min_cells_per_donor: 124, ages: "2.1-31.3"}
-      gse245108: {persons_healthy: 8, ages: "21-34", hsc_cells: not_yet_counted, ingested: false}
-      benchmarks_on_either_adt_panel: none
-      person_overlap_atlas_vs_gse245108: implausible   # atlas cells are HD1-HD9 only; external sets are label-transfer refs
-      open_check: "does the DISCO BM label reference contain GSE245108 cells? (label independence only)"
-    floor_options:
-      pool:
-        rule: "atlas + GSE245108 healthy donors counted together: 9 + 8 = 17 >= 10"
-        requires: [GSE245108 in pilot, written atlas<->Zhang HSC label map before expression is viewed]
-        cost: "one pooled detection estimate across two protocols"
-      per_source:
-        rule: ">= 5 qualified donors in EACH source; positive in either -> flagged; clear needs assayed_not_detected in both; conflicting negatives -> insufficient_evidence"
-        requires: [GSE245108 in pilot, written atlas<->Zhang HSC label map, justification for 5]
-        cost: "more insufficient_evidence via source disagreement"
-      accept_9:
-        rule: "HSC floor = 9; bound stated in limitations and coverage census"
-        requires: [per-compartment override with justification]
-        cost: "floor equals one source's donor count; single cohort carries the HSC call"
-      staged_accept_9_then_per_source:
-        rule: "accept_9 for the Phase 1b pilot only (pilot HSC decisions marked provisional); per_source required before the production freeze"
-        requires: [both of the above, at different phases]
-        cost: "two rule states to track"
-    floor_decision_date: null
-    floor_decision_rationale: null
+    # ---- HSC donor floor: DECIDED 2026-11-25 (owner), staged ----
+    floor_decision: staged_accept_9_then_per_source
+    floor_decision_date: "2026-11-25"
+    floor_decision_rationale: >-
+      The pilot asks whether the normal assays support interpretable Tier A decisions at all;
+      nine atlas donors with 4,826 HSCs (>= 124 per donor) answer that as well as 17 would,
+      and keep the pilot narrow. A single nine-donor cohort is not adequate for a production
+      HSC clearance, so the per-source rule (two cohorts must agree) is required before the
+      production freeze. GSE245108 HSC depth was counted before finalizing that rule.
+    pilot_floor_override:
+      value: 9
+      status: provisional_pilot_hsc_bound
+      justification: >-
+        Equals the pediatric atlas donor count. Accepted as a stated BOUND for the pilot, not
+        as a justified threshold, and not as a scientific standard. Every pilot HSC decision
+        carries decision_status provisional_pilot_hsc_bound in every output, and no pilot HSC
+        clearance carries into production unchanged.
+    production_rule:
+      kind: per_source
+      status: approved
+      approved_on: "2026-11-25"
+      approved_by: owner
+      sources: [pediatric_atlas, gse245108]
+      min_qualified_persons_per_source: 5   # approved; both sources exceed it (9 and 8)
+      min_qualified_persons_note: >-
+        A methodological choice of this project, not an established scientific standard. Its
+        cost is stated by detection_probability.py: with 5 donors an antigen present in 20% of
+        people is missed by every donor with probability 0.33. The per-source minimum is a floor
+        for each source to count at all; it is not a claim that 5 donors clear an antigen.
+      logic: >-
+        A qualifying positive in EITHER source -> flagged. HSC eligibility needs qualifying
+        below-threshold evidence (negative_adequate) from BOTH sources. Donors are never pooled
+        across studies. The full 4 x 4 table is decision_contract.yaml hsc.production.table;
+        undetected vs detected_below_threshold across sources is not a conflict (both below).
+      prerequisites:
+        - item: written atlas ann_l3 HSC <-> Zhang HSC-1/HSC-2 label map, fixed before any HSC expression is viewed
+          status: open
+        - item: GSE245108 healthy CD34+/CD271+ h5 matrices staged (fetch_geo.sh) with the AML rule applied
+          status: partial   # CD34-1..4, CD271-1/2, BF21-CD34, WM34-CD34 staged 2026-11-25; rest open
+        - item: sex-gene check confirming CD34-1 = WM22 and CD34-2 = WF32
+          status: done      # 2026-11-25, gse245108_sex_check.py: 8/8 libraries concordant incl. 4 controls
+        - item: justification for the per-source minimum of 5
+          status: done      # approved 2026-11-25; cost stated in min_qualified_persons_note
+    required_hsc_outputs:   # pilot AND production; specified now, computed only after the benchmark freeze
+      donor_level_summaries: >-
+        Per candidate x HSC donor x assay (RNA, and ADT when qualified): n HSC cells
+        (denominator), detection fraction, mean normalized expression, and the unit's state.
+        Every gate decision cites these rows; no HSC call is reported without its donor table.
+      leave_one_donor_out: >-
+        decision_contract.yaml hsc.stability.leave_one_donor_out: recomputed WITHOUT re-applying
+        the donor floor, so a coverage artefact (8 < 9) is never reported as instability.
+      donor_count_sensitivity: >-
+        decision_contract.yaml hsc.stability.donor_count_sensitivity: floor not applied;
+        coverage_limited kept separate from biological instability.
+      detection_probability_statement: >-
+        Report the sampling bound from detection_probability.py next to every HSC clearance:
+        with n donors, an antigen expressed in a fraction p of people is missed by all n with
+        probability (1-p)^n, under assumptions A1-A5 stated in that script. This is sampling
+        arithmetic, a LOWER bound on misses; it is NOT a clinical safety-risk estimate.
+    floor_facts:   # verified 2026-11-25; every number has a script
+      pediatric_atlas: {persons: 9, qualified_at_20_cells: 9, hsc_cells: 4826, min_cells_per_donor: 124, ages: "2.1-31.3", script: atlas_hsc_donors.py}
+      gse245108: {persons_healthy: 8, qualified_at_20_cells: 8, hsc_cells_assigned: 5500, min_cells_per_donor: 290, hsc_cells_in_pooled_unassignable_libraries: 137, ages: "21-34", ingested: metadata_only, script: gse245108_hsc_donors.py}
+      benchmarks_on_either_adt_panel: none   # panel_benchmark_check.py
+    options_considered: [pool, per_source, accept_9, staged_accept_9_then_per_source]
 
   - id: marrow_early_progenitors
     organ: bone_marrow
@@ -186,8 +251,13 @@ compartments:
     assay_note: >-
       snRNA admitted for THIS compartment only, and reported separately from scRNA.
       Reason: adult cardiomyocytes are too large for most droplet scRNA, so scRNA
-      under-samples them systematically (9 qualified persons scRNA vs 118 snRNA before the
-      cell floor). This is an assay-scope argument, not a floor relaxation.
+      under-samples them systematically: 7 qualified persons on scRNA vs 109 on snRNA
+      (tier_coverage.tsv, prenatal excluded, >= 20 cells). This is an assay-scope argument,
+      not a floor relaxation. Limits: nuclear RNA under-represents some cytoplasmic
+      transcripts, and snRNA detection rates differ from scRNA, so a snRNA negative is not
+      interchangeable with a scRNA negative; the two are reported and thresholded separately
+      (decision_contract.yaml thresholds.detection_fraction, compartment_evidence.assays).
+      Approved by the owner 2026-11-25.
     organ_baseline: Contractile tissue; no regenerative reserve.
     indication_weight: >-
       Elevated: anthracycline (doxorubicin, MAP) exposure in osteosarcoma leaves a heart
@@ -250,22 +320,47 @@ compartments:
     organ_baseline: Myelination; loss is demyelinating injury.
     indication_weight: None beyond organ baseline.
 
-  - id: brain_mural_endothelial
+  # brain_mural_endothelial was split 2026-11-25 (owner): pooling diluted a pericyte-restricted
+  # antigen ~25-fold (134 of 3,359 scRNA cells). Two REQUIRED compartments, evaluated
+  # independently; a positive in either flags; neither substitutes for the other. snRNA is
+  # accepted for both, with assay-specific thresholds and reporting, as for cardiomyocytes.
+  - id: brain_endothelium
     organ: brain
     tier: A
     role: required
-    label: brain endothelial and mural cells
+    label: brain endothelial cell
     census_labels: [cerebral cortex endothelial cell, endothelial cell,
-                    blood vessel endothelial cell, pericyte]
-    accepted_assays: [cell]
+                    blood vessel endothelial cell, capillary endothelial cell,
+                    endothelial cell of artery, vein endothelial cell,
+                    endothelial cell of arteriole, endothelial cell of vascular tree]
+    excluded_labels_note: >-
+      Not included: brain vascular cell, mural cell (mixed endothelial/mural or pericyte/SMC,
+      cannot be assigned), embryonic blood vessel endothelial progenitor cell (prenatal).
+    accepted_assays: [cell, nucleus]
     organ_baseline: >-
-      Blood-brain barrier. Precedent: CD19 expression on brain mural cells was proposed as a
-      cause of CD19 CAR-T neurotoxicity (Parker et al. 2020, Cell), which is exactly the
-      rare-population liability bulk GTEx averages away.
+      Blood-brain barrier endothelium; endothelial injury breaches the barrier (edema,
+      neurotoxicity).
+    indication_weight: None beyond organ baseline.
+
+  - id: brain_pericyte
+    organ: brain
+    tier: A
+    role: required
+    label: brain pericyte
+    cl_id: "CL:0000669"
+    census_labels: [pericyte]
+    excluded_labels_note: >-
+      Not included: mural cell (pericytes and smooth muscle not separable), smooth muscle
+      cell, perivascular cell, vascular leptomeningeal cell (different cell types).
+    accepted_assays: [cell, nucleus]
+    organ_baseline: >-
+      Blood-brain barrier mural cells. Precedent: CD19 expression on brain mural cells was
+      proposed as a cause of CD19 CAR-T neurotoxicity (Parker et al. 2020, Cell), exactly the
+      rare-population liability that bulk GTEx averages away.
     indication_weight: None beyond organ baseline.
     note: >-
-      Pericytes alone have ~10 persons on scRNA; they are pooled here with endothelium as
-      one barrier compartment. Splitting them would likely fail the floor; owner to decide.
+      scRNA alone: 134 cells, 3 qualified persons; snRNA: 269 qualified persons (pre-split
+      count, compartment_sublabel_coverage.tsv). Coverage is therefore carried by snRNA.
 
   # ---------------- kidney ----------------
   - id: kidney_podocyte
@@ -303,7 +398,12 @@ compartments:
     accepted_assays: [cell]
     organ_baseline: Glomerular filtration barrier.
     indication_weight: As podocyte.
-    note: Supporting, not required, in this draft because it has ~10 persons on scRNA.
+    note: >-
+      Supporting for the pilot (owner, 2026-11-25): 7 qualified persons on scRNA (8 on snRNA),
+      below the pilot floor of 10, and no extracted gene reaches 10 measured qualified persons.
+      Required would put every candidate in insufficient_evidence. A qualifying positive here
+      still FLAGS (supporting semantics); a negative is never clearance. Glomerular injury is
+      also gated through kidney_podocyte (14 qualified persons).
 
   # ---------------- liver ----------------
   - id: liver_hepatocyte
@@ -343,3 +443,39 @@ compartments:
     accepted_assays: [cell]
     organ_baseline: Sinusoidal injury causes sinusoidal obstruction syndrome.
     indication_weight: None beyond organ baseline.
+
+  # ================= Tier B: bone / osteoblast / MSC (penalty, NEVER a gate) =================
+  # Planned analysis (owner, 2026-11-25). States and the NA-not-zero rule for missing evidence:
+  # decision_contract.yaml tier_b. No dataset covers the growing metaphysis or growth plate,
+  # the site of origin; a Tier B negative is never described as bone safety.
+  - id: bone_MSC
+    organ: bone_marrow
+    tier: B
+    role: penalty
+    label: mesenchymal stromal cell
+    source: [pediatric_atlas]
+    pediatric_atlas_labels: [MSC]
+    accepted_assays: [cite_seq_rna]
+    organ_baseline: Osteogenic and HSC-niche stromal progenitor of the marrow.
+    indication_weight: >-
+      Elevated: osteosarcoma is mesenchymal; antigens shared with MSC are likely, and MSC
+      loss could impair the marrow niche and bone repair.
+    note: >-
+      588 cells, 7 of 9 donors with >= 20 (tier_coverage.tsv). Below the floor of 10, so a
+      Tier B negative here is negative_inadequate -> component NA, reported not_assessed.
+
+  - id: bone_osteoblast_lineage
+    organ: bone
+    tier: B
+    role: penalty
+    label: osteoblast lineage
+    source: []
+    accepted_assays: []
+    organ_baseline: Bone-forming cells; the lineage osteosarcoma resembles.
+    indication_weight: Elevated, as bone_MSC.
+    note: >-
+      NOT ASSESSABLE in the pilot. The atlas ann_l3 has no osteoblast label; its Osteoblast /
+      Osteo-MSC calls exist only as label transfer from GSE253355 (20 and 31 cells), and
+      GSE253355 (elderly osteoarthritic femoral heads, ages 52-74) is the wrong biological
+      state and is not a pilot input. Every candidate carries this component as NA with
+      reason no_osteoblast_reference, plus growth_plate_coverage: none.

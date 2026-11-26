@@ -1,0 +1,11 @@
+sample	tissue	donor
+NLUN1	Lung	G1
+NLUN2	Lung	G2
+NHEA1	Heart - Left Ventricle	G1
+NHEA2	Heart - Left Ventricle	G2
+NBRA1	Brain - Cortex	G1
+NBRA2	Brain - Cortex	G2
+NKID1	Kidney - Cortex	G1
+NKID2	Kidney - Cortex	G2
+NLIV1	Liver	G1
+NLIV2	Liver	G2

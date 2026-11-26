@@ -1,0 +1,28 @@
+check	value
+total_cells	90710
+donors	HD1,HD2,HD3,HD4,HD5,HD6,HD7,HD8,HD9
+n_libraries	16
+libraries	LX227,LX229,LX265,LX267,LX283,LX285,LX385,LX387,LX389,LX391,LX398,LX400,LX406,LX408,LX532,LX534
+fraction_cells_with_predicted.disco	1.0
+fraction_cells_with_predicted.bandy	0.00648
+fraction_cells_with_predicted.Stuart	1.0
+figure_script_line	"Figure_scripts/20251219_Figure2d_Extended_Data_Figure_3.ipynb:899		""       'Disease status', 'sex',  'resolvi_leiden_res4.5','lt_bandy_resolvi', 'lt_bandy_resolvi_score',\n"","
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:156		srat$predicted.Stuart <- factor(srat$predicted.Stuart, levels = c("
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:190		ct_percentage <- prop.table(table(srat$ann_l3, srat$predicted.Stuart), margin = 1) * 100"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:201		labs(title = ""Percentage of predicted celltypes in unsupervised clusters | Stuart"", fill = ""Percentage"") +"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:211		srat$predicted.disco <- factor(srat$predicted.disco, levels = c("
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:270		ct_percentage <- prop.table(table(srat$ann_l3, srat$predicted.disco), margin = 1) * 100"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:281		labs(title = ""Percentage of predicted celltypes in unsupervised clusters | DISCO"", fill = ""Percentage"") +"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1331		## DISCO"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1339		srat_meta_fil <- srat_meta %>% select(barcode, predicted.disco)"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1349		ct_percentage <- prop.table(table(LyP$LyP_subcluster, LyP$predicted.disco), margin = 1) * 100"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1361		#labs(title = ""Percentage of predicted celltypes in unsupervised clusters | DISCO"", fill = ""Percentage"") +"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1439		healthy_msc$predicted.celltype <- factor(healthy_msc$predicted.bandy,"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1442		healthy_msc$rev_predicted.celltype<- factor(healthy_msc$predicted.bandy,"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1514		# https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189161"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1522		mtx_fp   <- paste0(data_dir, ""GSE189161_matrix.mtx.gz"")"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1523		feat_fp  <- paste0(data_dir, ""GSE189161_features.txt.gz"")"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1524		cells_fp <- paste0(data_dir, ""GSE189161_cells.txt.gz"")"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1525		meta_fp <- paste0(data_dir, ""GSE189161_metadata.csv.gz"")"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1577		#https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189161"
+figure_script_line	"Figure_scripts/20251221_Extended_Data_Figures_and_Supplemental_Figures.Rmd:1607	op=merge(	obj <- merge(x = objs[[1]], y = objs[-1])"

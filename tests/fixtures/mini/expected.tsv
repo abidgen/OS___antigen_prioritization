@@ -1,0 +1,22 @@
+gene	gene_id	expected	why
+FXG01	ENSFX00000000001	eligible_for_exploratory_ranking	malignant-restricted, every Tier A compartment assayed and negative
+FXG02	ENSFX00000000002	flagged	one HSC donor positive; precedence 1 - never averaged against negatives
+FXG03	ENSFX00000000003	flagged	lung AT2 positive
+FXG04	ENSFX00000000004	insufficient_evidence	gene outside the normal assay universe -> coverage outside_panel
+FXG05	ENSFX00000000005	insufficient_evidence	srcA HSC negative_adequate; srcB never measured FXG05 (its zeros are missing) -> HSC production table: insufficient_evidence
+FXG06	ENSFX00000000006	fails_localization	expression is in macrophages/endothelium, not malignant cells
+FXG07	ENSFX00000000007	eligible_for_exploratory_ranking	prevalence 1 of 2 patients; tests prevalence reported separately from magnitude
+FXG08	ENSFX00000000008	eligible_for_exploratory_ranking	antigen-negative malignant fraction 0.6 in both patients
+FXG09	ENSFX00000000009	fails_surface_filter	not in surfaceome
+FXG10	ENSFX00000000010	fails_tumor_signal	bulk high but single-cell malignant detection below threshold
+FXG11	ENSFX00000000011	eligible_for_exploratory_ranking	Tier B bone positive only: a penalty, never a gate
+FXG12	ENSFX00000000012	eligible_for_exploratory_ranking	srcA HSC undetected, srcB detected_below_threshold: both below threshold, not a conflict
+FXG13	ENSFX00000000013	flagged	supporting compartment positive flags, though lung_club coverage is inadequate (2 < 3)
+FXG14	ENSFX00000000014	fails_tumor_signal	background gene, not detected in tumor
+FXG15	ENSFX00000000015	fails_tumor_signal	background gene, not detected in tumor
+FXG16	ENSFX00000000016	fails_tumor_signal	background gene, not detected in tumor
+FXG17	ENSFX00000000017	fails_tumor_signal	background gene, not detected in tumor
+FXG18	ENSFX00000000018	fails_tumor_signal	background gene, not detected in tumor
+FXG19	ENSFX00000000019	fails_tumor_signal	background gene, not detected in tumor
+FXG20	ENSFX00000000020	fails_tumor_signal	background gene, not detected in tumor
+FXHK1	ENSFX00000000021	flagged	housekeeping-like: positive in every compartment

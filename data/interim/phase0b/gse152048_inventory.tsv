@@ -1,0 +1,12 @@
+patient	cells	genes	nonzeros	feature_cols	feature_id_example	junk_members	pathological_type	lesion_type	preop_chemo_cycles
+BC2	5962	32864	4588551	3	ENSG00000243485	4	Conventional	Primary	4
+BC3	8812	32864	6325598	3	ENSG00000243485	5	Conventional	Primary	6
+BC5	22106	32864	32744086	3	ENSG00000243485	0	Conventional	Primary	3
+BC6	21802	32864	37297655	3	ENSG00000243485	0	Conventional	Primary	3
+BC10	17481	32864	23966003	3	ENSG00000243485	4	Conventional	Metastasis_lung	2
+BC11	13444	32864	19558382	3	ENSG00000243485	4	Conventional	Recurrent	3
+BC16	10210	32864	28398018	3	ENSG00000243485	0	Conventional	Primary	4
+BC17	4032	32864	18686411	3	ENSG00000243485	8	Chondroblastic	Metastasis_lung	3
+BC20	11096	32864	31714210	3	ENSG00000243485	4	Chondroblastic	Recurrent	4
+BC21	6580	32864	15047117	3	ENSG00000243485	4	Intraosseous osteosarcoma	Primary	4
+BC22	9236	32864	23200135	3	ENSG00000243485	4	Chondroblastic	Primary	4

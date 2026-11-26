@@ -1,0 +1,22 @@
+# GSE152048 per-patient clinical table, transcribed from Supplementary Table 1 of Zhou et al. 2020
+# Nat Commun 11:6322, doi:10.1038/s41467-020-20059-6, PMC7730477 (staged: data/raw/GSE152048_paper/).
+# Transcribed 2026-11-25. Verified cell-by-cell against the PDF text by
+# scripts/phase0b/gse152048_clinical_check.py. Do not edit by hand without rerunning the check.
+# lesion_type: the lesion SAMPLED. location: the bone of the primary tumor (lung metastases BC10/BC17
+#   list the primary's bone, not the sampled site).
+# preop_chemo_cycles: every patient received preoperative chemotherapy; there is NO treatment-naive
+#   sample in this cohort. Regimen abbreviations as in the source (MTX methotrexate; AP doxorubicin +
+#   cisplatin; IFO ifosfamide; IE IFO + etoposide; GT gemcitabine + docetaxel).
+# necrosis_rate: source reports only the binary < 90% / >= 90% (Huvos-style response cut).
+patient	pathological_type	lesion_type	location	preop_chemo_cycles	preop_chemo_regimen	size_cm	necrosis_rate	ki67_pct
+BC2	Conventional	Primary	Femur	4	MTX,AP,IFO,MTX	5.5*5*3	<90%	50
+BC3	Conventional	Primary	Tibia	6	MTX,AP,MTX,AP,MTX,MTX	8*6*6	<90%	70
+BC5	Conventional	Primary	Femur	3	MTX,IFO,AP	8*7.5*6	>=90%	80
+BC6	Conventional	Primary	Ulna	3	MTX,IFO,AP	7*7*4	>=90%	15
+BC10	Conventional	Metastasis_lung	Femur	2	GT,GT	3.5*3*2	<90%	8
+BC11	Conventional	Recurrent	Femur	3	GT,GT,GT	20*11*10	<90%	30
+BC16	Conventional	Primary	Tibia	4	IFO,AP,MTX,MTX	6*4*2.5	<90%	40
+BC17	Chondroblastic	Metastasis_lung	Tibia	3	GT,GT,GT	2*2*1.5	<90%	40
+BC20	Chondroblastic	Recurrent	Femur	4	AP,IE,AP,IE	10*8*5	<90%	50
+BC21	Intraosseous osteosarcoma	Primary	Femur	4	MTX,AP,IFO,AP	5*4*1	<90%	10
+BC22	Chondroblastic	Primary	Femur	4	MTX,AP,IFO,MTX	18*15*12	<90%	20

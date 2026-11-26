@@ -1,0 +1,21 @@
+note: Fixture-scale floors; every state, threshold and rule otherwise as config/decision_contract.yaml.
+contract: config/decision_contract.yaml
+detect_fraction: 0.1
+min_cells_per_donor: 20
+min_persons_required: 3
+hsc_rule:
+  kind: per_source
+  min_persons_per_source: 2
+  sources:
+  - srcA
+  - srcB
+enrichment_ratio: 2.0
+tumor_detect_fraction: 0.1
+feature_presence_rule: per_gene_measuring_datasets_only
+supporting_compartments:
+- lung_club
+precedence:
+- '1: any Tier A compartment (required or supporting) positive -> flagged'
+- '2: any required compartment insufficient_evidence -> insufficient_evidence (names
+  the compartments)'
+- '3: else -> eligible_for_exploratory_ranking'

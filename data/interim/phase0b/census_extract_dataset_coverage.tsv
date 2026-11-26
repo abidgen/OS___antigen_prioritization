@@ -1,0 +1,380 @@
+compartment	dataset_id	n_cells	n_donor_records	n_persons	n_persons_qualified_in_dataset	assays	suspension_types	cell_types	sexes
+brain_astrocyte	d7f5d8d0-6150-48d7-b094-c34286ad11a1	51318	19	19	19	10x 3' v2;10x 3' v3;Drop-seq;Smart-seq2	cell	astrocyte;mature astrocyte	male:7;female:7;unknown:5
+brain_astrocyte	ea95cdd5-cf7e-4d5d-a0bd-032776d32ae5	16319	78	78	78	10x 3' v3	cell	astrocyte of the cerebral cortex	male:46;female:32
+brain_astrocyte	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	3339	2	2	2	microwell-seq	cell	astrocyte	female:2
+brain_astrocyte	dc30c3ec-46d6-4cd8-8ec1-b544a3d0f503	454	5	5	5	10x 3' v2	cell	astrocyte	male:4;female:1
+brain_endothelium	5c97eeeb-7e52-44b3-b010-b832b1f5424c	16567	146	146	130	10x 3' v3	nucleus	endothelial cell	male:94;female:52
+brain_endothelium	203025fe-fa99-4d57-81da-458ed8f0c334	7841	10	10	9	10x multiome	nucleus	capillary endothelial cell;endothelial cell of artery;vein endothelial cell	female:6;male:4
+brain_endothelium	3c361813-5d5e-4868-bfe5-e7591e7b5381	6866	4	4	4	10x 3' v3	nucleus	endothelial cell	male:3;female:1
+brain_endothelium	37a17b78-4864-4a42-b67b-31c00962795a	5582	249	249	106	10x 3' v3	nucleus	endothelial cell	male:138;female:111
+brain_endothelium	74014ef8-d2d0-4cbc-8ba2-037f30753ffd	3211	7	7	6	10x 3' v3	nucleus	endothelial cell	male:5;female:2
+brain_endothelium	d3cb449b-c2b1-4b50-a7f1-21203535fe61	2486	24	24	21	10x 3' v3	nucleus	endothelial cell	male:15;female:9
+brain_endothelium	56a4bc14-9407-45fd-8786-f7f6fc87c9dd	2476	10	10	10	10x multiome	nucleus	endothelial cell	male:5;female:5
+brain_endothelium	d7f5d8d0-6150-48d7-b094-c34286ad11a1	2372	4	4	4	10x 3' v2	cell	endothelial cell	male:3;female:1
+brain_endothelium	5e57cd50-8e42-42d6-940d-5c1660d06864	2087	26	26	16	10x 3' v3	nucleus	endothelial cell	female:17;male:9
+brain_endothelium	ac0c6561-7a48-4185-af6f-af799f699172	1644	10	10	10	10x 3' v2;10x 3' v3	nucleus	endothelial cell of vascular tree	male:5;female:5
+brain_endothelium	a2c833f7-b7f1-4f4d-ad31-cae478b601b7	1323	8	8	5	10x 3' v3	nucleus	endothelial cell	female:5;male:3
+brain_endothelium	6f7fd0f1-a2ed-4ff1-80d3-33dde731cbc3	1318	44	44	30	10x 3' v3;10x multiome	nucleus	cerebral cortex endothelial cell	female:24;male:20
+brain_endothelium	3b8b5de4-3aa1-4ac6-8890-8d03c8219981	1129	7	7	6	10x 3' v3	nucleus	endothelial cell	female:5;male:2
+brain_endothelium	c2876b1b-06d8-4d96-a56b-5304f815b99a	1059	46	46	18	10x 3' v3;10x multiome	nucleus	cerebral cortex endothelial cell	female:26;male:20
+brain_endothelium	c05e6940-729c-47bd-a2a6-6ce3730c4919	769	15	15	14	10x 3' v3	nucleus	capillary endothelial cell;endothelial cell of artery	female:8;male:7
+brain_endothelium	53ce2631-3646-4172-bbd9-38b0a44d8214	742	7	7	6	10x multiome	nucleus	endothelial cell	male:4;female:3
+brain_endothelium	4859642c-d155-437b-adf5-83ca6c1bef67	582	57	57	8	10x 3' v3	cell	cerebral cortex endothelial cell	male:32;female:25
+brain_endothelium	8039c63d-08b0-4fc9-af0f-5b57f08ca0da	544	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	e6361237-ac4e-4c5d-ad8f-f16aca0c0a8f	418	5	5	5	10x 3' v3	nucleus	endothelial cell	female:3;male:2
+brain_endothelium	0a2d7e87-c3c0-4ed2-86df-ae18811fcc16	380	5	5	5	10x 3' v3	nucleus	endothelial cell	male:3;female:2
+brain_endothelium	c893ddc3-f25b-45e2-8c9e-155918b4261c	297	6	6	4	10x 3' v3	nucleus	endothelial cell	female:3;male:3
+brain_endothelium	4976b234-9028-4b4b-8a2f-8ac59d636219	278	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	acae7679-d077-461c-b857-ee6ccfeb267f	271	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	98f5d518-1e60-4307-b732-ab045cd3cbc2	189	5	5	3	10x 3' v3	nucleus	endothelial cell	male:4;female:1
+brain_endothelium	9f499d32-400d-4c42-ac9a-fb1481844fee	174	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	0bc7235a-ae5a-479d-a487-510435377e55	170	5	5	5	10x 3' v3	nucleus	endothelial cell	male:4;female:1
+brain_endothelium	be401db3-d732-408a-b0c4-71af0458b8ab	165	5	5	3	10x 3' v3	nucleus	cerebral cortex endothelial cell	male:3;female:2
+brain_endothelium	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	155	2	2	2	microwell-seq	cell	endothelial cell	female:2
+brain_endothelium	ecd9230d-c571-4dab-abd3-8b54c74833f0	144	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	70e4f35b-c98c-45a1-9aa9-2053b07315dd	142	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	93cb76aa-a84b-4a92-8e6c-66a914e26d4c	141	5	5	3	10x 3' v3	nucleus	cerebral cortex endothelial cell	male:3;female:2
+brain_endothelium	6c600df6-ddca-4628-a8bb-1d6de1e3f9b4	137	3	3	3	10x 3' v2	nucleus	endothelial cell	male:3
+brain_endothelium	900fdf13-150d-4695-9f8c-4c09105ba2eb	136	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	1a018108-b4b6-457b-ba15-046d5e98c169	134	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	e1f595f6-ba2c-495e-9bee-7056f116b1e4	131	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	19b21f40-db42-4a71-a0d6-913e83b17784	125	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	07b1d7c8-5c2e-42f7-9246-26f746cd6013	120	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	7c1c3d47-3166-43e5-9a95-65ceb2d45f78	118	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	dc30c3ec-46d6-4cd8-8ec1-b544a3d0f503	116	5	5	2	10x 3' v2	cell	endothelial cell	male:4;female:1
+brain_endothelium	381aa407-317a-40ef-8048-7ce0eacc4266	110	2	2	2	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	64f4ad90-a422-400a-944d-4ce0f39594a7	109	2	2	1	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	d2514440-d747-4d8d-b2c7-b58ef8b71fbe	103	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	8d1dd010-5cbc-43fb-83f8-e0de8e8517da	102	5	5	3	10x 3' v3	nucleus	cerebral cortex endothelial cell	male:3;female:2
+brain_endothelium	f5b0810c-1664-4a62-ad06-be1d9964aa8b	97	3	3	2	10x 3' v3	nucleus	cerebral cortex endothelial cell	male:3
+brain_endothelium	5bc23cb2-8cfc-4960-bab1-c3027fbeefc4	96	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	52f18bc3-52d9-487b-bf8f-f0b7aa684b09	94	3	3	3	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	e2808a6e-e2ea-41b9-b38c-4a08f1677f02	94	5	5	3	10x 3' v3	nucleus	cerebral cortex endothelial cell	male:3;female:2
+brain_endothelium	715327a6-7978-4896-ba91-69d6b04dbbfb	88	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	9ec34295-ab16-47e2-af33-b884143e520b	84	2	2	2	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	18500fcd-9960-49cb-8a8e-7d868dc14efe	78	3	3	2	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	a5d5c529-8a1f-40b5-bda3-35208970070d	70	3	3	2	Smart-seq v4	nucleus	endothelial cell	male:2;female:1
+brain_endothelium	0ee5ae70-c3f5-473f-bd1c-287f4690ffc5	66	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	2727d83a-0af0-443a-bff8-58dc7028289a	62	3	3	1	10x 3' v2	nucleus	endothelial cell	male:3
+brain_endothelium	095940cb-7422-4510-96e2-cbafd961eb88	60	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	1185a7d3-a9c1-4280-9ba5-d61895b15cac	60	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	367b55f4-d543-49aa-90e8-4765fcb8c687	59	2	2	1	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	7cd3c321-e487-4b51-a8af-9bf671b59fe5	57	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	77044335-0ac5-4406-9b3f-8cdd3656d67b	55	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb	55	4	4	2	10x 3' v3	nucleus	endothelial cell	male:3;female:1
+brain_endothelium	f9034091-2e8f-4ac6-9874-e7b7eb566824	54	2	2	2	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	a7b4f565-691d-43ea-bf4a-d2d1d52bb4b4	52	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	e8681d74-ac9e-4be5-be14-1cf1bbd54dd7	51	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	d5452b83-7c3d-4d7c-ab7a-c7fece7196c5	49	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	4724c395-0c46-46d2-81f7-60fd271fb488	46	2	2	1	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	4593c820-512d-4805-a10f-c0b864a7cc8c	44	2	2	1	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	d02287f3-408b-438d-9131-999e460cbd0e	43	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	421e5f54-5de7-425f-b399-34ead0651ce1	40	2	2	1	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	cff99df2-4904-44f7-9173-ff837f95606e	40	8	8	0	10x 3' v2;10x 3' v3;Drop-seq	nucleus	blood vessel endothelial cell	male:7;female:1
+brain_endothelium	fe1a73ab-a203-45fd-84e9-0f7fd19efcbd	40	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	ca20e2ac-5676-4158-b5d0-0c2b15898b19	37	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	a59ba9fa-1407-4f15-8c56-d3637421570d	34	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	40569510-2282-461b-84df-6218ef208e0e	33	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	f3565fda-499a-4d20-bd92-563c09954c42	32	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	a19b218b-1c0a-4618-b41f-7c216c623ec6	31	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	ed33c203-233a-476a-a56b-28da945fdd32	31	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	f3c49918-4707-4d92-bb6d-2b5b4eb9d1b4	31	3	3	1	10x 3' v3	nucleus	endothelial cell	female:2;male:1
+brain_endothelium	182f6a56-7360-4924-a74e-1772e07b3031	30	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	5e5ab909-f73f-4b57-98a0-6d2c5662f6a4	30	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	9372df2d-13d6-4fac-980b-919a5b7eb483	30	2	2	1	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	d2b5efc1-14c6-4b5f-bd98-40f9084872d7	30	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	5a73f63f-18a2-49b5-b431-2c469c41a41b	29	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	22658f4f-9268-41ad-8828-cc53f4baa9fa	28	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	6ed0bb6c-a9e3-4ba6-9436-7c8fd4e206f0	28	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	7b316f62-7fa0-4b95-bac9-e90866038a85	28	3	3	1	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	88a01d4a-5197-45be-b5ae-e019aef43376	26	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	b8681124-aabf-4904-b9c9-66d834bf5bba	22	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	f5a04dff-d394-4023-8811-65494e8bb11d	22	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	7db0c178-b0a4-442f-ba54-e9e1633a84bb	21	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	949ec7fc-ac54-47c9-bb6f-ee9e67688cce	20	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	f6d9f2ad-5ec7-4d53-b7f0-ceb0e7bcd181	20	1	1	1	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	2a8ca8f3-5599-4cda-b973-3a2dfc3c1fe6	19	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	c4dd26a8-d956-4bee-a233-44b573f2ce27	19	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	31f04740-c712-4c4b-a3f8-55c0506b3034	18	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	3f31f8ce-bbf6-4df8-8203-aa240ed03026	17	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	43b7e156-65b3-4a7b-8c7a-08528e4b21d0	17	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	a5b5d1f3-dd8b-44f6-a685-15f0f741c062	17	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	ff7d15fa-f4b6-4a0e-992e-fd0c9d088ded	17	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	00476f9f-ebc1-4b72-b541-32f912ce36ea	16	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	a4116666-d295-4443-a174-0acc283f92c4	16	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	93131426-0124-4ab4-a013-9dfbcd99d467	15	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	c5cfa2b7-abb1-4a50-908f-707b54ca606b	14	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	1cf24082-59de-4029-ac81-6e398768af3a	13	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	ed11cc3e-2947-407c-883c-c53b043917c3	12	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	3f56901c-dd4a-47d6-b60b-7b0c0111cfb2	11	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	639ffc23-14db-4060-9027-3c90314200f8	11	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	77c1c785-809f-4065-8c54-6a0170783256	11	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	7d3ab174-e433-40fc-a352-6fe71b1a19f9	11	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	f20f44ef-a0d4-4d94-87de-037fd47141f0	11	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	fbf173f9-f809-4d84-9b65-ae205d35b523	11	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	470565f2-5afc-456a-b617-18e4496c04fd	10	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	be884a28-0eac-4eca-9c23-1294a93cf56e	10	2	2	0	10x 3' v3	nucleus	endothelial cell	female:2
+brain_endothelium	dd03ce70-3243-4c96-9561-330cc461e4d7	10	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	1b767f95-d0a0-4a3d-b394-cc665d86c3dc	9	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	27d91086-cfe3-4e33-9282-bd1246e5ce8e	9	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	e5b1115b-a486-49bb-bda3-8261822836e0	9	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	f8dda921-5fb4-4c94-a654-c6fc346bfd6d	9	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	529bb209-9d7b-44da-bfa4-f6e4745c46c2	8	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	52ea546e-9229-40ef-b048-a2e694dd73e8	8	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	d582f63a-3c88-4e38-8cd3-8682dbe40f64	8	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	bac09168-940b-4b11-8d55-b4955f80b98d	7	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	d6a5b240-cc8f-45c1-ad36-2fc291e15e8e	7	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	4d43082e-59cd-43ac-b77d-54d55519c881	6	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	d288b10a-643e-44bd-b451-96e9588b2ee5	6	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	db1d2c1b-2ee1-45d5-9d53-69a327cd77e6	6	3	3	0	10x 3' v3	nucleus	endothelial cell	male:3
+brain_endothelium	364348b4-bc34-4fe1-a851-60d99e36cafa	5	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	fa554686-fc07-44dd-b2de-b726d82d26ec	5	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	03d38670-1444-4001-bc53-9936e61d9b20	4	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	46ff9dc2-3d87-4b36-91aa-ffa8aa13c52e	4	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	a84face4-eb30-4f43-994f-c6a13a097808	4	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	adda0684-f8ea-4403-b393-2a25607077c4	4	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	c2aad8fc-b63b-4f9b-9cfd-baf7bc9c1771	4	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	f502c312-05dc-4fd4-a762-92a63e92b539	4	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	716a4acc-919e-4326-9672-ebe06ede84e6	3	2	2	0	10x 3' v3	nucleus	cerebral cortex endothelial cell	female:1;male:1
+brain_endothelium	c7856243-c59a-4b70-8ce7-25b94c2d9da1	3	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_endothelium	40318d39-3d8f-49f4-8455-a2e1365c5c5b	2	2	2	0	10x 3' v3	nucleus	endothelial cell	male:2
+brain_endothelium	64767efb-49b0-4562-a1bd-e619a5d9db41	1	1	1	0	10x 3' v3	nucleus	endothelial cell	male:1
+brain_neuron	d7f5d8d0-6150-48d7-b094-c34286ad11a1	545083	33	33	33	10x 3' v2;10x 3' v3;Drop-seq;Smart-seq2	cell	GABAergic neuron;L6b glutamatergic cortical neuron;caudal ganglionic eminence derived cortical interneuron;cerebral cortex GABAergic interneuron;cerebral cortex neuron;cerebral cortex pyramidal neuron;glutamatergic neuron;interneuron;neuron;pyramidal neuron;sst GABAergic cortical interneuron	female:16;male:11;unknown:6
+brain_neuron	1fc48734-35ee-4372-885c-95fd2674c75a	79631	78	78	78	10x 3' v3	cell	L2/3-6 intratelencephalic projecting glutamatergic neuron	male:46;female:32
+brain_neuron	85c60876-7f35-40c5-a256-7808d84c6ba5	46070	8	8	8	10x 3' v2;10x 3' v3	cell	neuron	male:5;female:3
+brain_neuron	9ea52f85-a35e-4b5b-9207-e2f1de7dbbcd	35171	78	78	78	10x 3' v3	cell	L2/3-6 intratelencephalic projecting glutamatergic neuron	male:46;female:32
+brain_neuron	34229bdc-a895-4394-8820-574e4028d8c6	31924	78	78	78	10x 3' v3	cell	L2/3-6 intratelencephalic projecting glutamatergic neuron	male:46;female:32
+brain_neuron	3079e9b0-c6db-45c8-b998-a4555a73968e	28943	78	78	77	10x 3' v3	cell	sst GABAergic cortical interneuron	male:46;female:32
+brain_neuron	93091496-be48-4122-b945-9af9c22a7535	28718	78	78	78	10x 3' v3	cell	VIP GABAergic cortical interneuron	male:46;female:32
+brain_neuron	4e374783-0152-423e-bcb6-b87cc232f64d	19711	78	78	78	10x 3' v3	cell	pvalb GABAergic cortical interneuron	male:46;female:32
+brain_neuron	1a974af7-8b4b-4abb-8aba-23e2979d9518	16668	78	78	75	10x 3' v3	cell	L2/3-6 intratelencephalic projecting glutamatergic neuron	male:46;female:32
+brain_neuron	9813a1d4-d107-459e-9b2e-7687be935f69	11464	8	8	8	10x 3' v2;10x 3' v3	cell	inhibitory interneuron	male:5;female:3
+brain_neuron	a30db232-08a6-48f0-ab9f-ad6977b8a6b1	8213	77	77	71	10x 3' v3	cell	L6b glutamatergic cortical neuron	male:45;female:32
+brain_neuron	d5a2d011-3765-4dad-ac36-3fff087589fe	8093	78	78	75	10x 3' v3	cell	lamp5 GABAergic cortical interneuron	male:46;female:32
+brain_neuron	171b03c9-516b-499c-a434-fa4f70191988	7156	78	78	71	10x 3' v3	cell	corticothalamic-projecting glutamatergic cortical neuron	male:46;female:32
+brain_neuron	0de831e0-a525-4ec5-b717-df56f2de2bf0	6133	78	78	76	10x 3' v3	cell	near-projecting glutamatergic cortical neuron	male:46;female:32
+brain_neuron	0087cde2-967d-4f7c-8e6e-40e4c9ad1891	5399	78	78	67	10x 3' v3	cell	L2/3-6 intratelencephalic projecting glutamatergic neuron	male:46;female:32
+brain_neuron	e2a325e2-5633-4950-ae46-ebff70979e3b	4683	78	78	72	10x 3' v3	cell	lamp5 GABAergic cortical interneuron	male:46;female:32
+brain_neuron	390b376d-8857-4b4b-991f-0d7326938172	4112	77	77	68	10x 3' v3	cell	sncg GABAergic cortical interneuron	male:46;female:31
+brain_neuron	6929d6d1-6f81-44d7-bd35-5a580259af81	1875	78	78	37	10x 3' v3	cell	chandelier pvalb GABAergic cortical interneuron	male:46;female:32
+brain_neuron	dc30c3ec-46d6-4cd8-8ec1-b544a3d0f503	1768	5	5	5	10x 3' v2	cell	neuron	male:4;female:1
+brain_neuron	78f40dd6-ed22-470d-8547-6fb5746c25da	1465	77	77	30	10x 3' v3	cell	caudal ganglionic eminence derived cortical interneuron	male:46;female:31
+brain_neuron	5e7fff82-b8eb-4220-bf65-c6feb6765ea1	563	71	71	7	10x 3' v3	cell	L5 extratelencephalic projecting glutamatergic cortical neuron	male:42;female:29
+brain_neuron	149b2c3f-ee11-47a7-984b-923570280bd7	301	72	72	0	10x 3' v3	cell	sst GABAergic cortical interneuron	male:43;female:29
+brain_neuron	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	39	2	2	1	microwell-seq	cell	neuron	female:2
+brain_oligodendrocyte	e34f3f89-3a48-4173-a06a-9e9803f2e2b9	57855	78	78	78	10x 3' v3	cell	oligodendrocyte	male:46;female:32
+brain_oligodendrocyte	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	7771	2	2	2	microwell-seq	cell	oligodendrocyte	female:2
+brain_oligodendrocyte	dc30c3ec-46d6-4cd8-8ec1-b544a3d0f503	3611	5	5	5	10x 3' v2	cell	oligodendrocyte	male:4;female:1
+brain_pericyte	5c97eeeb-7e52-44b3-b010-b832b1f5424c	7799	145	145	112	10x 3' v3	nucleus	pericyte	male:94;female:51
+brain_pericyte	37a17b78-4864-4a42-b67b-31c00962795a	4700	253	253	98	10x 3' v3	nucleus	pericyte	male:141;female:112
+brain_pericyte	3c361813-5d5e-4868-bfe5-e7591e7b5381	4030	4	4	4	10x 3' v3	nucleus	pericyte	male:3;female:1
+brain_pericyte	56a4bc14-9407-45fd-8786-f7f6fc87c9dd	1930	10	10	10	10x multiome	nucleus	pericyte	male:5;female:5
+brain_pericyte	203025fe-fa99-4d57-81da-458ed8f0c334	1304	9	9	8	10x multiome	nucleus	pericyte	female:5;male:4
+brain_pericyte	5e57cd50-8e42-42d6-940d-5c1660d06864	1057	26	26	15	10x 3' v3	nucleus	pericyte	female:17;male:9
+brain_pericyte	74014ef8-d2d0-4cbc-8ba2-037f30753ffd	687	6	6	6	10x 3' v3	nucleus	pericyte	male:4;female:2
+brain_pericyte	53ce2631-3646-4172-bbd9-38b0a44d8214	664	8	8	6	10x multiome	nucleus	pericyte	male:4;female:4
+brain_pericyte	ac0c6561-7a48-4185-af6f-af799f699172	468	10	10	8	10x 3' v2;10x 3' v3	nucleus	pericyte	male:5;female:5
+brain_pericyte	ecd9230d-c571-4dab-abd3-8b54c74833f0	231	3	3	3	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	d2514440-d747-4d8d-b2c7-b58ef8b71fbe	201	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	4976b234-9028-4b4b-8a2f-8ac59d636219	176	3	3	2	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	900fdf13-150d-4695-9f8c-4c09105ba2eb	172	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	ca20e2ac-5676-4158-b5d0-0c2b15898b19	172	3	3	2	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	381aa407-317a-40ef-8048-7ce0eacc4266	170	2	2	2	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	dc30c3ec-46d6-4cd8-8ec1-b544a3d0f503	134	5	5	3	10x 3' v2	cell	pericyte	male:4;female:1
+brain_pericyte	364348b4-bc34-4fe1-a851-60d99e36cafa	129	1	1	1	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	7c1c3d47-3166-43e5-9a95-65ceb2d45f78	100	3	3	2	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	18500fcd-9960-49cb-8a8e-7d868dc14efe	92	3	3	2	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	52f18bc3-52d9-487b-bf8f-f0b7aa684b09	87	3	3	2	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	e1f595f6-ba2c-495e-9bee-7056f116b1e4	76	3	3	2	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	9ec34295-ab16-47e2-af33-b884143e520b	74	2	2	2	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	64f4ad90-a422-400a-944d-4ce0f39594a7	72	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	acae7679-d077-461c-b857-ee6ccfeb267f	69	1	1	1	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	8039c63d-08b0-4fc9-af0f-5b57f08ca0da	68	1	1	1	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	095940cb-7422-4510-96e2-cbafd961eb88	67	2	2	2	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	fbf173f9-f809-4d84-9b65-ae205d35b523	67	1	1	1	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	a7b4f565-691d-43ea-bf4a-d2d1d52bb4b4	64	3	3	3	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	07b1d7c8-5c2e-42f7-9246-26f746cd6013	57	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	e8681d74-ac9e-4be5-be14-1cf1bbd54dd7	57	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	7cd3c321-e487-4b51-a8af-9bf671b59fe5	54	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	b8681124-aabf-4904-b9c9-66d834bf5bba	54	1	1	1	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	1a018108-b4b6-457b-ba15-046d5e98c169	51	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	70e4f35b-c98c-45a1-9aa9-2053b07315dd	49	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	367b55f4-d543-49aa-90e8-4765fcb8c687	45	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	a5b5d1f3-dd8b-44f6-a685-15f0f741c062	45	2	2	2	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	f9034091-2e8f-4ac6-9874-e7b7eb566824	45	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	0ee5ae70-c3f5-473f-bd1c-287f4690ffc5	39	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	9f499d32-400d-4c42-ac9a-fb1481844fee	39	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	5a73f63f-18a2-49b5-b431-2c469c41a41b	36	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	77044335-0ac5-4406-9b3f-8cdd3656d67b	36	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	715327a6-7978-4896-ba91-69d6b04dbbfb	35	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	f3565fda-499a-4d20-bd92-563c09954c42	35	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	88a01d4a-5197-45be-b5ae-e019aef43376	34	3	3	1	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb	33	4	4	0	10x 3' v3	nucleus	pericyte	male:3;female:1
+brain_pericyte	a5d5c529-8a1f-40b5-bda3-35208970070d	32	3	3	0	Smart-seq v4	nucleus	pericyte	male:2;female:1
+brain_pericyte	5bc23cb2-8cfc-4960-bab1-c3027fbeefc4	28	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	19b21f40-db42-4a71-a0d6-913e83b17784	26	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	a59ba9fa-1407-4f15-8c56-d3637421570d	25	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	93131426-0124-4ab4-a013-9dfbcd99d467	24	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	182f6a56-7360-4924-a74e-1772e07b3031	23	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	9372df2d-13d6-4fac-980b-919a5b7eb483	23	2	2	1	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	7b316f62-7fa0-4b95-bac9-e90866038a85	22	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	f6d9f2ad-5ec7-4d53-b7f0-ceb0e7bcd181	22	1	1	1	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	a4116666-d295-4443-a174-0acc283f92c4	20	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	f5a04dff-d394-4023-8811-65494e8bb11d	20	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	fe1a73ab-a203-45fd-84e9-0f7fd19efcbd	19	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	7db0c178-b0a4-442f-ba54-e9e1633a84bb	18	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	c5cfa2b7-abb1-4a50-908f-707b54ca606b	18	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	421e5f54-5de7-425f-b399-34ead0651ce1	17	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	4724c395-0c46-46d2-81f7-60fd271fb488	17	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	adda0684-f8ea-4403-b393-2a25607077c4	15	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	470565f2-5afc-456a-b617-18e4496c04fd	14	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	5e5ab909-f73f-4b57-98a0-6d2c5662f6a4	14	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	6ed0bb6c-a9e3-4ba6-9436-7c8fd4e206f0	14	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	3f56901c-dd4a-47d6-b60b-7b0c0111cfb2	12	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	4593c820-512d-4805-a10f-c0b864a7cc8c	12	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	ed33c203-233a-476a-a56b-28da945fdd32	12	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	1b767f95-d0a0-4a3d-b394-cc665d86c3dc	11	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	22658f4f-9268-41ad-8828-cc53f4baa9fa	11	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	2a8ca8f3-5599-4cda-b973-3a2dfc3c1fe6	11	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	31f04740-c712-4c4b-a3f8-55c0506b3034	11	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	43b7e156-65b3-4a7b-8c7a-08528e4b21d0	11	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	949ec7fc-ac54-47c9-bb6f-ee9e67688cce	11	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	d02287f3-408b-438d-9131-999e460cbd0e	11	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	d5452b83-7c3d-4d7c-ab7a-c7fece7196c5	11	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	ed11cc3e-2947-407c-883c-c53b043917c3	11	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	1cf24082-59de-4029-ac81-6e398768af3a	10	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	40569510-2282-461b-84df-6218ef208e0e	10	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	a19b218b-1c0a-4618-b41f-7c216c623ec6	10	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	d288b10a-643e-44bd-b451-96e9588b2ee5	10	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	db1d2c1b-2ee1-45d5-9d53-69a327cd77e6	10	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	f20f44ef-a0d4-4d94-87de-037fd47141f0	10	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	fa554686-fc07-44dd-b2de-b726d82d26ec	10	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	00476f9f-ebc1-4b72-b541-32f912ce36ea	9	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	46ff9dc2-3d87-4b36-91aa-ffa8aa13c52e	9	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	529bb209-9d7b-44da-bfa4-f6e4745c46c2	9	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	77c1c785-809f-4065-8c54-6a0170783256	9	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	d582f63a-3c88-4e38-8cd3-8682dbe40f64	9	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	1185a7d3-a9c1-4280-9ba5-d61895b15cac	8	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	52ea546e-9229-40ef-b048-a2e694dd73e8	8	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	f8dda921-5fb4-4c94-a654-c6fc346bfd6d	8	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	64767efb-49b0-4562-a1bd-e619a5d9db41	7	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	7d3ab174-e433-40fc-a352-6fe71b1a19f9	7	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	a84face4-eb30-4f43-994f-c6a13a097808	7	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	d2b5efc1-14c6-4b5f-bd98-40f9084872d7	7	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	ff7d15fa-f4b6-4a0e-992e-fd0c9d088ded	7	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	27d91086-cfe3-4e33-9282-bd1246e5ce8e	6	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	40318d39-3d8f-49f4-8455-a2e1365c5c5b	6	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	639ffc23-14db-4060-9027-3c90314200f8	6	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	bac09168-940b-4b11-8d55-b4955f80b98d	6	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	d6a5b240-cc8f-45c1-ad36-2fc291e15e8e	6	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	e5b1115b-a486-49bb-bda3-8261822836e0	6	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	c2aad8fc-b63b-4f9b-9cfd-baf7bc9c1771	5	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	f502c312-05dc-4fd4-a762-92a63e92b539	5	3	3	0	10x 3' v3	nucleus	pericyte	male:3
+brain_pericyte	4d43082e-59cd-43ac-b77d-54d55519c881	4	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	c4dd26a8-d956-4bee-a233-44b573f2ce27	4	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	dd03ce70-3243-4c96-9561-330cc461e4d7	4	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	03d38670-1444-4001-bc53-9936e61d9b20	3	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+brain_pericyte	3f31f8ce-bbf6-4df8-8203-aa240ed03026	3	2	2	0	10x 3' v3	nucleus	pericyte	male:2
+brain_pericyte	c7856243-c59a-4b70-8ce7-25b94c2d9da1	2	1	1	0	10x 3' v3	nucleus	pericyte	male:1
+heart_cardiomyocyte	364bd0c7-f7fd-48ed-99c1-ae26872b1042	63545	27	27	7	10x 3' v2;10x 5' v1	nucleus	cardiac muscle cell;regular atrial cardiac myocyte	female:14;male:13
+heart_cardiomyocyte	f1606894-59df-4794-a37f-baa7c6fb6de1	47959	29	29	29	10x 3' v3	nucleus	cardiac muscle cell	male:28;female:1
+heart_cardiomyocyte	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	30464	32	32	32	10x 3' v3	nucleus	cardiac muscle cell	male:28;female:4
+heart_cardiomyocyte	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	27728	6	6	6	10x 3' v3	nucleus	cardiac muscle cell	male:5;female:1
+heart_cardiomyocyte	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	23483	14	14	14	10x 3' v2;10x 3' v3	nucleus	regular atrial cardiac myocyte	female:7;male:7
+heart_cardiomyocyte	d567b692-c374-4628-a508-8008f6778f22	19509	9	9	9	10x multiome	nucleus	regular atrial cardiac myocyte	male:5;female:4
+heart_cardiomyocyte	4ed927e9-c099-49af-b8ce-a2652d069333	9619	3	3	3	10x 3' v2	nucleus	cardiac muscle cell	female:2;male:1
+heart_cardiomyocyte	99e317c0-1fab-4f73-b511-859e752fd1c3	9514	6	6	6	10x 3' v3	nucleus	cardiac muscle cell	male:4;female:2
+heart_cardiomyocyte	53d208b0-2cfd-4366-9866-c3c6114081bc	8415	6	6	5	10x 3' v3;Smart-seq2	cell	regular atrial cardiac myocyte;ventricular cardiac muscle cell	male:3;female:3
+heart_cardiomyocyte	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	8132	3	3	3	10x 3' v3	nucleus	cardiac muscle cell	male:3
+heart_cardiomyocyte	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	813	2	2	2	modified STRT-seq	cell	cardiac muscle cell	male:2
+heart_cardiomyocyte	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	8	2	2	0	microwell-seq	cell	ventricular cardiac muscle cell	female:1;male:1
+heart_endothelium	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	71902	7	7	7	10x 3' v2;10x 3' v3	cell	capillary endothelial cell;endothelial cell;endothelial cell of artery;vein endothelial cell	female:4;male:3
+heart_endothelium	53d208b0-2cfd-4366-9866-c3c6114081bc	12548	6	6	6	10x 3' v3;Smart-seq2	cell	capillary endothelial cell;cardiac endothelial cell;endothelial cell;endothelial cell of artery;vein endothelial cell	male:3;female:3
+heart_endothelium	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3173	2	2	2	10x 5' v1	cell	capillary endothelial cell;endothelial cell;endothelial cell of artery;vein endothelial cell	female:1;male:1
+heart_endothelium	43245158-5ae1-4e71-a9a6-67eef49c26bc	2471	6	6	6	10x 3' v3	cell	endothelial cell of artery	female:3;male:3
+heart_endothelium	87a06a2a-16c6-42f7-af1b-529fad431051	2390	5	5	5	10x 3' v3	cell	endothelial cell	male:5
+heart_endothelium	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	187	2	2	2	microwell-seq	cell	endothelial cell	female:1;male:1
+heart_endothelium	d567b692-c374-4628-a508-8008f6778f22	1	1	1	0	10x 3' v3	cell	endothelial cell	female:1
+kidney_glomerular_endothelium	9ea768a2-87ab-46b6-a73d-c4e915f25af3	622	10	10	3	10x 3' v2	cell	glomerular endothelial cell	male:6;female:4
+kidney_glomerular_endothelium	f801b7a9-80a6-4d09-9161-71474deb58ae	235	5	5	2	10x 3' v2	cell	glomerular capillary endothelial cell	male:4;female:1
+kidney_glomerular_endothelium	60a29d0b-1a37-4447-ac32-00d701580b47	128	4	4	2	10x 5' v1	cell	glomerular capillary endothelial cell	male:2;female:2
+kidney_podocyte	0b4a15a7-4e9e-4555-9733-2423e5c66469	275	15	15	4	10x 3' v3	cell	podocyte	male:12;female:3
+kidney_podocyte	dea717d4-7bc0-4e46-950f-fd7e1cc8df7d	201	17	17	5	10x 3' v3	cell	podocyte	female:11;male:6
+kidney_podocyte	9ea768a2-87ab-46b6-a73d-c4e915f25af3	126	11	11	3	10x 3' v2	cell	podocyte	female:7;male:4
+kidney_podocyte	5af90777-6760-4003-9dba-8f945fec6fdf	61	5	5	1	10x 5' transcription profiling	cell	podocyte	male:4;female:1
+kidney_podocyte	60a29d0b-1a37-4447-ac32-00d701580b47	52	4	4	0	10x 5' v1	cell	podocyte	male:2;female:2
+kidney_podocyte	0bae7ebf-eb54-46a6-be9a-3461cecefa4c	16	6	6	0	10x 3' v3	cell	podocyte	female:3;male:3
+kidney_podocyte	f801b7a9-80a6-4d09-9161-71474deb58ae	6	2	2	0	10x 3' v2	cell	podocyte	male:2
+kidney_proximal_tubule	9ea768a2-87ab-46b6-a73d-c4e915f25af3	28061	13	13	13	10x 3' v2	cell	epithelial cell of proximal tubule	female:7;male:6
+kidney_proximal_tubule	0bae7ebf-eb54-46a6-be9a-3461cecefa4c	20983	19	19	19	10x 3' v3	cell	epithelial cell of proximal tubule	female:10;male:9
+kidney_proximal_tubule	dea717d4-7bc0-4e46-950f-fd7e1cc8df7d	9965	24	24	22	10x 3' v3	cell	epithelial cell of proximal tubule	female:14;male:10
+kidney_proximal_tubule	0b4a15a7-4e9e-4555-9733-2423e5c66469	8319	18	18	17	10x 3' v3	cell	epithelial cell of proximal tubule	male:13;female:5
+kidney_proximal_tubule	60a29d0b-1a37-4447-ac32-00d701580b47	2422	4	4	4	10x 5' v1	cell	epithelial cell of proximal tubule;epithelial cell of proximal tubule segment 3;kidney proximal convoluted tubule epithelial cell	male:2;female:2
+kidney_proximal_tubule	f801b7a9-80a6-4d09-9161-71474deb58ae	2127	5	5	5	10x 3' v2	cell	epithelial cell of proximal tubule	male:4;female:1
+kidney_proximal_tubule	5af90777-6760-4003-9dba-8f945fec6fdf	1528	8	8	6	10x 5' transcription profiling	cell	epithelial cell of proximal tubule;epithelial cell of proximal tubule segment 1;epithelial cell of proximal tubule segment 3	male:5;female:3
+kidney_proximal_tubule	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	7	3	3	0	microwell-seq	cell	epithelial cell of proximal tubule	male:3
+liver_cholangiocyte	84cfa5aa-a0d1-415e-ac47-eb66c9cf8170	1356	12	12	7	10x 3' v2;10x 3' v3;10x 5' v2	cell	cholangiocyte	female:6;male:6
+liver_cholangiocyte	1d89d081-f43d-401a-be76-bd6ef9259f4e	1096	9	9	7	CEL-seq2	cell	cholangiocyte	male:5;female:4
+liver_cholangiocyte	53d208b0-2cfd-4366-9866-c3c6114081bc	665	4	4	4	10x 3' v3;Smart-seq2	cell	intrahepatic cholangiocyte	male:3;female:1
+liver_cholangiocyte	0c9a8cfb-6649-4d52-b418-6d8e56bd7afe	474	22	22	9	10x 3' v2;10x 5' v1	cell	intrahepatic cholangiocyte	male:12;female:10
+liver_cholangiocyte	ddb22b3d-a75c-4dd1-9730-dff7fc8ca530	463	4	4	3	10x 3' v2	cell	cholangiocyte	female:3;male:1
+liver_cholangiocyte	e84f2780-51e8-4cfa-8aa0-13bbfef677c7	155	6	6	2	10x 3' v2;10x 3' v3	cell	cholangiocyte	female:5;male:1
+liver_cholangiocyte	e3ed2ba4-edf5-40ac-8750-8a417ad1eefe	61	6	6	1	BD Rhapsody Whole Transcriptome Analysis	cell	cholangiocyte	female:3;male:3
+liver_hepatocyte	234c23d0-d6cd-4612-a40d-e5811727564b	45186	23	23	23	10x 3' v2;10x 5' v1	cell	centrilobular region hepatocyte;midzonal region hepatocyte;periportal region hepatocyte	male:12;female:11
+liver_hepatocyte	ddb22b3d-a75c-4dd1-9730-dff7fc8ca530	19811	4	4	4	10x 3' v2	cell	centrilobular region hepatocyte;midzonal region hepatocyte;periportal region hepatocyte	female:3;male:1
+liver_hepatocyte	76af615b-12fe-4ebb-b8c6-239ad29e26e3	10983	23	23	19	10x 3' v2;10x 5' v1	cell	centrilobular region hepatocyte;hepatocyte;midzonal region hepatocyte;periportal region hepatocyte	male:12;female:11
+liver_hepatocyte	53d208b0-2cfd-4366-9866-c3c6114081bc	7414	4	4	4	10x 3' v3;Smart-seq2	cell	hepatocyte	male:3;female:1
+liver_hepatocyte	84cfa5aa-a0d1-415e-ac47-eb66c9cf8170	4126	12	12	10	10x 3' v2;10x 3' v3;10x 5' v2	cell	hepatocyte	female:6;male:6
+liver_hepatocyte	1d89d081-f43d-401a-be76-bd6ef9259f4e	2802	9	9	8	CEL-seq2	cell	centrilobular region hepatocyte;midzonal region hepatocyte;periportal region hepatocyte	male:5;female:4
+liver_hepatocyte	4ce8d8ec-b94c-4b79-afcb-b094336d8a78	489	21	21	5	10x 3' v2;10x 5' v1	cell	hepatocyte	male:11;female:10
+liver_hepatocyte	e3ed2ba4-edf5-40ac-8750-8a417ad1eefe	83	6	6	2	BD Rhapsody Whole Transcriptome Analysis	cell	hepatocyte	female:3;male:3
+liver_hepatocyte	e84f2780-51e8-4cfa-8aa0-13bbfef677c7	5	2	2	0	10x 3' v2;10x 3' v3	cell	hepatocyte	male:1;female:1
+liver_sinusoidal_endothelium	84cfa5aa-a0d1-415e-ac47-eb66c9cf8170	15181	12	12	12	10x 3' v2;10x 3' v3;10x 5' v2	cell	endothelial cell of hepatic sinusoid	female:6;male:6
+liver_sinusoidal_endothelium	4ce8d8ec-b94c-4b79-afcb-b094336d8a78	6838	23	23	22	10x 3' v2;10x 5' v1	cell	endothelial cell of hepatic sinusoid;endothelial cell of pericentral hepatic sinusoid;endothelial cell of periportal hepatic sinusoid	male:12;female:11
+liver_sinusoidal_endothelium	ddb22b3d-a75c-4dd1-9730-dff7fc8ca530	2044	4	4	4	10x 3' v2	cell	endothelial cell of pericentral hepatic sinusoid	female:3;male:1
+liver_sinusoidal_endothelium	1d89d081-f43d-401a-be76-bd6ef9259f4e	1940	9	9	7	CEL-seq2	cell	endothelial cell of pericentral hepatic sinusoid;endothelial cell of periportal hepatic sinusoid	male:5;female:4
+lung_AT1	429d21fd-bb9a-4abf-922b-c15138524bdd	54607	8	8	6	10x 3' v3	cell	pulmonary alveolar type 1 cell	male:7;female:1
+lung_AT1	6725ee8e-ef5b-4e68-8901-61bd14a1fe73	18707	34	34	17	10x 3' v2;10x 3' v3	cell	pulmonary alveolar type 1 cell	unknown:34
+lung_AT1	9f222629-9e39-47d0-b83f-e08d610c7479	9082	106	106	56	10x 3' v1;10x 3' v2;10x 3' v3;10x 5' v1;10x 5' v2;Drop-seq;Seq-Well	cell	pulmonary alveolar type 1 cell	male:51;unknown:32;female:23
+lung_AT1	2f132ec9-24b5-422f-9be0-ccef03b4fe28	6759	12	12	12	10x 3' v2	cell	pulmonary alveolar type 1 cell	female:9;male:3
+lung_AT1	eb499fd8-7000-419f-8854-926b9b61b11f	4693	16	16	15	10x 3' v2;10x 3' v3	cell	pulmonary alveolar type 1 cell	female:9;male:7
+lung_AT1	f14bc322-1322-4184-8d16-409557525ea5	3529	35	35	17	10x 5' v2	cell	pulmonary alveolar type 1 cell	male:22;female:9;unknown:4
+lung_AT1	53d208b0-2cfd-4366-9866-c3c6114081bc	3116	4	4	4	10x 3' v3;Smart-seq2	cell	pulmonary alveolar type 1 cell	female:2;male:2
+lung_AT1	093d3bfe-6f0f-4ac0-a7a1-829f94d0a49f	1453	7	7	7	10x 3' v2;10x 5' transcription profiling	cell	pulmonary alveolar type 1 cell	male:4;female:3
+lung_AT1	8c42cfd0-0b0a-46d5-910c-fc833d83c45e	972	3	3	3	10x 3' v2	cell	pulmonary alveolar type 1 cell	male:2;female:1
+lung_AT1	e04daea4-4412-45b5-989e-76a9be070a89	421	3	3	3	Smart-seq2	cell	pulmonary alveolar type 1 cell	male:2;female:1
+lung_AT1	8fbed309-d3d4-441b-b3ff-e2dcbcec2d35	335	7	7	7	10x 3' v3	cell	pulmonary alveolar type 1 cell	male:4;female:3
+lung_AT1	4b6af54a-4a21-46e0-bc8d-673c0561a836	299	3	3	3	10x 3' v3	cell	pulmonary alveolar type 1 cell	male:2;female:1
+lung_AT2	9f222629-9e39-47d0-b83f-e08d610c7479	68112	117	117	90	10x 3' v1;10x 3' v2;10x 3' v3;10x 5' v1;10x 5' v2;Drop-seq;Seq-Well	cell	pulmonary alveolar type 2 cell	male:58;unknown:35;female:24
+lung_AT2	6725ee8e-ef5b-4e68-8901-61bd14a1fe73	44636	31	31	23	10x 3' v2;10x 3' v3	cell	pulmonary alveolar type 2 cell	unknown:31
+lung_AT2	eb499fd8-7000-419f-8854-926b9b61b11f	23424	19	19	16	10x 3' v2;10x 3' v3	cell	pulmonary alveolar type 2 cell	male:10;female:9
+lung_AT2	f14bc322-1322-4184-8d16-409557525ea5	22049	42	42	36	10x 5' v2	cell	pulmonary alveolar type 2 cell	male:27;female:10;unknown:5
+lung_AT2	2f132ec9-24b5-422f-9be0-ccef03b4fe28	15158	12	12	12	10x 3' v2	cell	pulmonary alveolar type 2 cell	female:9;male:3
+lung_AT2	53d208b0-2cfd-4366-9866-c3c6114081bc	11594	4	4	4	10x 3' v3;Smart-seq2	cell	pulmonary alveolar type 2 cell	female:2;male:2
+lung_AT2	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	7401	3	3	3	microwell-seq	cell	pulmonary alveolar type 2 cell	female:2;male:1
+lung_AT2	781cc817-3fd0-487c-a55a-b47b2786a05d	5996	5	5	5	10x 5' v1	cell	pulmonary alveolar type 2 cell	unknown:5
+lung_AT2	093d3bfe-6f0f-4ac0-a7a1-829f94d0a49f	5544	7	7	7	10x 3' v2;10x 5' transcription profiling	cell	pulmonary alveolar type 2 cell	male:4;female:3
+lung_AT2	8c42cfd0-0b0a-46d5-910c-fc833d83c45e	3814	3	3	3	10x 3' v2	cell	pulmonary alveolar type 2 cell	male:2;female:1
+lung_AT2	4b6af54a-4a21-46e0-bc8d-673c0561a836	1945	3	3	3	10x 3' v3	cell	pulmonary alveolar type 2 cell	male:2;female:1
+lung_AT2	8fbed309-d3d4-441b-b3ff-e2dcbcec2d35	1296	7	7	7	10x 3' v3	cell	pulmonary alveolar type 2 cell	male:4;female:3
+lung_AT2	e04daea4-4412-45b5-989e-76a9be070a89	760	3	3	3	Smart-seq2	cell	pulmonary alveolar type 2 cell	male:2;female:1
+lung_AT2	4023a2bc-6325-47db-bfdf-9639e91042c2	139	9	9	3	10x 5' v1	cell	pulmonary alveolar type 2 cell	unknown:9
+lung_AT2	8dc858b0-b076-4326-94bb-7c2d1cd721a3	53	1	1	1	10x 5' transcription profiling	cell	pulmonary alveolar type 2 cell	unknown:1
+lung_AT2	b61a921b-7fa3-4b42-b455-aaaf32447920	2	2	2	0	10x 3' v3	cell	pulmonary alveolar type 2 cell	male:1;female:1
+lung_capillary_endothelium	9f222629-9e39-47d0-b83f-e08d610c7479	14613	97	97	51	10x 3' v1;10x 3' v2;10x 3' v3;10x 5' v1;10x 5' v2;Drop-seq	cell	capillary endothelial cell	male:51;unknown:27;female:19
+lung_capillary_endothelium	eb499fd8-7000-419f-8854-926b9b61b11f	7838	16	16	16	10x 3' v2;10x 3' v3	cell	alveolar capillary type 1 endothelial cell;alveolar capillary type 2 endothelial cell	female:9;male:7
+lung_capillary_endothelium	8c42cfd0-0b0a-46d5-910c-fc833d83c45e	7391	3	3	3	10x 3' v2	cell	capillary endothelial cell	male:2;female:1
+lung_capillary_endothelium	53d208b0-2cfd-4366-9866-c3c6114081bc	7243	4	4	4	10x 3' v3;Smart-seq2	cell	capillary endothelial cell	female:2;male:2
+lung_capillary_endothelium	429d21fd-bb9a-4abf-922b-c15138524bdd	6989	7	7	6	10x 3' v3	cell	pulmonary capillary endothelial cell	male:7
+lung_capillary_endothelium	8fbed309-d3d4-441b-b3ff-e2dcbcec2d35	4401	7	7	7	10x 3' v3	cell	capillary endothelial cell	male:4;female:3
+lung_capillary_endothelium	f14bc322-1322-4184-8d16-409557525ea5	1960	37	37	19	10x 5' v2	cell	pulmonary capillary endothelial cell	male:23;female:9;unknown:5
+lung_capillary_endothelium	e04daea4-4412-45b5-989e-76a9be070a89	872	3	3	3	Smart-seq2	cell	capillary endothelial cell	male:2;female:1
+lung_capillary_endothelium	b61a921b-7fa3-4b42-b455-aaaf32447920	1	1	1	0	10x 3' v3	cell	pulmonary capillary endothelial cell	male:1
+lung_club	6725ee8e-ef5b-4e68-8901-61bd14a1fe73	23725	26	26	20	10x 3' v2;10x 3' v3	cell	club cell	unknown:26
+lung_club	9f222629-9e39-47d0-b83f-e08d610c7479	3670	94	94	24	10x 3' v1;10x 3' v2;10x 3' v3;10x 5' v1;Drop-seq;Seq-Well	cell	club cell	male:44;unknown:29;female:21
+lung_club	53d208b0-2cfd-4366-9866-c3c6114081bc	1747	4	4	4	10x 3' v3;Smart-seq2	cell	club cell	female:2;male:2
+lung_club	2f132ec9-24b5-422f-9be0-ccef03b4fe28	1374	12	12	10	10x 3' v2	cell	club cell	female:9;male:3
+lung_club	8c42cfd0-0b0a-46d5-910c-fc833d83c45e	926	3	3	3	10x 3' v2	cell	club cell	male:2;female:1
+lung_club	e04daea4-4412-45b5-989e-76a9be070a89	898	3	3	3	Smart-seq2	cell	club cell	male:2;female:1
+lung_club	093d3bfe-6f0f-4ac0-a7a1-829f94d0a49f	457	7	7	5	10x 3' v2;10x 5' transcription profiling	cell	club cell	male:4;female:3
+lung_club	8fbed309-d3d4-441b-b3ff-e2dcbcec2d35	134	7	7	2	10x 3' v3	cell	club cell	male:4;female:3

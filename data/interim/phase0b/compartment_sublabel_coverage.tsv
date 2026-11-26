@@ -1,0 +1,169 @@
+compartment	role	accepted_assays	suspension_type	assay_accepted	label	n_cells	n_persons	n_persons_qualified	n_datasets
+lung_AT2	required	cell	cell	True	pulmonary alveolar type 2 cell	211923	265	213	16
+lung_AT2	required	cell	cell	True	cycling pulmonary alveolar type 2 cell	0	0	0	0
+lung_AT2	required	cell	cell	True	__ALL_LABELS__	211923	265	213	16
+lung_AT2	required	cell	nucleus	False	pulmonary alveolar type 2 cell	69749	28	28	5
+lung_AT2	required	cell	nucleus	False	cycling pulmonary alveolar type 2 cell	0	0	0	0
+lung_AT2	required	cell	nucleus	False	__ALL_LABELS__	69749	28	28	5
+lung_AT1	required	cell	cell	True	pulmonary alveolar type 1 cell	103973	235	147	12
+lung_AT1	required	cell	cell	True	__ALL_LABELS__	103973	235	147	12
+lung_AT1	required	cell	nucleus	False	pulmonary alveolar type 1 cell	29331	21	21	4
+lung_AT1	required	cell	nucleus	False	__ALL_LABELS__	29331	21	21	4
+lung_capillary_endothelium	required	cell	cell	True	capillary endothelial cell	34520	111	65	5
+lung_capillary_endothelium	required	cell	cell	True	pulmonary capillary endothelial cell	8950	45	25	3
+lung_capillary_endothelium	required	cell	cell	True	alveolar capillary type 1 endothelial cell	6368	16	15	1
+lung_capillary_endothelium	required	cell	cell	True	alveolar capillary type 2 endothelial cell	1470	16	12	1
+lung_capillary_endothelium	required	cell	cell	True	__ALL_LABELS__	51308	172	106	9
+lung_capillary_endothelium	required	cell	nucleus	False	capillary endothelial cell	4799	7	7	2
+lung_capillary_endothelium	required	cell	nucleus	False	pulmonary capillary endothelial cell	0	0	0	0
+lung_capillary_endothelium	required	cell	nucleus	False	alveolar capillary type 1 endothelial cell	2928	8	8	1
+lung_capillary_endothelium	required	cell	nucleus	False	alveolar capillary type 2 endothelial cell	1806	8	8	1
+lung_capillary_endothelium	required	cell	nucleus	False	__ALL_LABELS__	9533	15	15	3
+lung_club	supporting	cell	cell	True	club cell	32931	153	68	8
+lung_club	supporting	cell	cell	True	__ALL_LABELS__	32931	153	68	8
+lung_club	supporting	cell	nucleus	False	club cell	2343	20	15	4
+lung_club	supporting	cell	nucleus	False	__ALL_LABELS__	2343	20	15	4
+heart_cardiomyocyte	required	cell,nucleus	cell	True	cardiac muscle cell	813	2	2	1
+heart_cardiomyocyte	required	cell,nucleus	cell	True	ventricular cardiac muscle cell	2607	7	4	2
+heart_cardiomyocyte	required	cell,nucleus	cell	True	regular atrial cardiac myocyte	5816	5	4	1
+heart_cardiomyocyte	required	cell,nucleus	cell	True	fetal cardiomyocyte	0	0	0	0
+heart_cardiomyocyte	required	cell,nucleus	cell	True	__ALL_LABELS__	9236	10	7	3
+heart_cardiomyocyte	required	cell,nucleus	nucleus	True	cardiac muscle cell	162321	106	86	7
+heart_cardiomyocyte	required	cell,nucleus	nucleus	True	ventricular cardiac muscle cell	0	0	0	0
+heart_cardiomyocyte	required	cell,nucleus	nucleus	True	regular atrial cardiac myocyte	77632	30	30	3
+heart_cardiomyocyte	required	cell,nucleus	nucleus	True	fetal cardiomyocyte	0	0	0	0
+heart_cardiomyocyte	required	cell,nucleus	nucleus	True	__ALL_LABELS__	239953	129	109	9
+heart_endothelium	required	cell	cell	True	endothelial cell	9271	21	16	6
+heart_endothelium	required	cell	cell	True	endothelial cell of artery	20428	19	18	4
+heart_endothelium	required	cell	cell	True	vein endothelial cell	6157	13	11	3
+heart_endothelium	required	cell	cell	True	capillary endothelial cell	46724	12	11	3
+heart_endothelium	required	cell	cell	True	cardiac endothelial cell	10092	6	6	1
+heart_endothelium	required	cell	cell	True	__ALL_LABELS__	92672	29	28	7
+heart_endothelium	required	cell	nucleus	False	endothelial cell	65157	66	66	5
+heart_endothelium	required	cell	nucleus	False	endothelial cell of artery	9936	44	44	2
+heart_endothelium	required	cell	nucleus	False	vein endothelial cell	10570	44	44	2
+heart_endothelium	required	cell	nucleus	False	capillary endothelial cell	37139	44	44	2
+heart_endothelium	required	cell	nucleus	False	cardiac endothelial cell	21776	10	10	3
+heart_endothelium	required	cell	nucleus	False	__ALL_LABELS__	144578	76	76	8
+brain_neuron	required	cell	cell	True	neuron	83707	34	33	4
+brain_neuron	required	cell	cell	True	glutamatergic neuron	73126	11	11	1
+brain_neuron	required	cell	cell	True	GABAergic neuron	7847	8	7	1
+brain_neuron	required	cell	cell	True	interneuron	32639	18	11	1
+brain_neuron	required	cell	cell	True	inhibitory interneuron	11464	8	8	1
+brain_neuron	required	cell	cell	True	pyramidal neuron	112685	8	8	1
+brain_neuron	required	cell	cell	True	cerebral cortex neuron	85869	13	13	1
+brain_neuron	required	cell	cell	True	cerebral cortex pyramidal neuron	156367	10	10	1
+brain_neuron	required	cell	cell	True	cerebral cortex GABAergic interneuron	4364	1	1	1
+brain_neuron	required	cell	cell	True	L6b glutamatergic cortical neuron	24566	81	75	2
+brain_neuron	required	cell	cell	True	sst GABAergic cortical interneuron	32627	81	79	3
+brain_neuron	required	cell	cell	True	L2/3-6 intratelencephalic projecting glutamatergic neuron	168793	78	78	5
+brain_neuron	required	cell	cell	True	VIP GABAergic cortical interneuron	28718	78	78	1
+brain_neuron	required	cell	cell	True	chandelier pvalb GABAergic cortical interneuron	1875	78	37	1
+brain_neuron	required	cell	cell	True	corticothalamic-projecting glutamatergic cortical neuron	7156	78	71	1
+brain_neuron	required	cell	cell	True	lamp5 GABAergic cortical interneuron	12776	78	76	2
+brain_neuron	required	cell	cell	True	near-projecting glutamatergic cortical neuron	6133	78	76	1
+brain_neuron	required	cell	cell	True	pvalb GABAergic cortical interneuron	19711	78	78	1
+brain_neuron	required	cell	cell	True	sncg GABAergic cortical interneuron	4112	77	68	1
+brain_neuron	required	cell	cell	True	L5 extratelencephalic projecting glutamatergic cortical neuron	563	71	7	1
+brain_neuron	required	cell	cell	True	caudal ganglionic eminence derived cortical interneuron	18085	85	38	2
+brain_neuron	required	cell	cell	True	__ALL_LABELS__	893183	126	125	23
+brain_neuron	required	cell	nucleus	False	neuron	2669590	41	34	111
+brain_neuron	required	cell	nucleus	False	glutamatergic neuron	309644	131	126	18
+brain_neuron	required	cell	nucleus	False	GABAergic neuron	122402	505	400	12
+brain_neuron	required	cell	nucleus	False	interneuron	11513	12	8	3
+brain_neuron	required	cell	nucleus	False	inhibitory interneuron	12996	38	23	6
+brain_neuron	required	cell	nucleus	False	pyramidal neuron	0	0	0	0
+brain_neuron	required	cell	nucleus	False	cerebral cortex neuron	0	0	0	0
+brain_neuron	required	cell	nucleus	False	cerebral cortex pyramidal neuron	9133	2	2	1
+brain_neuron	required	cell	nucleus	False	cerebral cortex GABAergic interneuron	0	0	0	0
+brain_neuron	required	cell	nucleus	False	L6b glutamatergic cortical neuron	40979	74	70	12
+brain_neuron	required	cell	nucleus	False	sst GABAergic cortical interneuron	250169	514	464	17
+brain_neuron	required	cell	nucleus	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	1327883	479	443	12
+brain_neuron	required	cell	nucleus	False	VIP GABAergic cortical interneuron	269189	519	492	17
+brain_neuron	required	cell	nucleus	False	chandelier pvalb GABAergic cortical interneuron	22510	52	52	9
+brain_neuron	required	cell	nucleus	False	corticothalamic-projecting glutamatergic cortical neuron	58491	57	56	9
+brain_neuron	required	cell	nucleus	False	lamp5 GABAergic cortical interneuron	150069	509	465	16
+brain_neuron	required	cell	nucleus	False	near-projecting glutamatergic cortical neuron	38785	70	67	11
+brain_neuron	required	cell	nucleus	False	pvalb GABAergic cortical interneuron	265838	519	483	21
+brain_neuron	required	cell	nucleus	False	sncg GABAergic cortical interneuron	36871	68	66	10
+brain_neuron	required	cell	nucleus	False	L5 extratelencephalic projecting glutamatergic cortical neuron	11152	270	55	15
+brain_neuron	required	cell	nucleus	False	caudal ganglionic eminence derived cortical interneuron	17068	78	74	12
+brain_neuron	required	cell	nucleus	False	__ALL_LABELS__	5624282	674	658	145
+brain_astrocyte	required	cell	cell	True	astrocyte	53802	21	21	3
+brain_astrocyte	required	cell	cell	True	astrocyte of the cerebral cortex	16319	78	78	1
+brain_astrocyte	required	cell	cell	True	mature astrocyte	1309	5	5	1
+brain_astrocyte	required	cell	cell	True	__ALL_LABELS__	71430	104	104	4
+brain_astrocyte	required	cell	nucleus	False	astrocyte	659582	670	640	131
+brain_astrocyte	required	cell	nucleus	False	astrocyte of the cerebral cortex	96271	48	48	8
+brain_astrocyte	required	cell	nucleus	False	mature astrocyte	2847	3	3	2
+brain_astrocyte	required	cell	nucleus	False	__ALL_LABELS__	758700	716	686	141
+brain_oligodendrocyte	required	cell	cell	True	oligodendrocyte	69237	85	85	3
+brain_oligodendrocyte	required	cell	cell	True	__ALL_LABELS__	69237	85	85	3
+brain_oligodendrocyte	required	cell	nucleus	False	oligodendrocyte	2101350	715	690	142
+brain_oligodendrocyte	required	cell	nucleus	False	__ALL_LABELS__	2101350	715	690	142
+brain_endothelium	required	cell,nucleus	cell	True	cerebral cortex endothelial cell	582	57	8	1
+brain_endothelium	required	cell,nucleus	cell	True	endothelial cell	2643	11	8	3
+brain_endothelium	required	cell,nucleus	cell	True	blood vessel endothelial cell	0	0	0	0
+brain_endothelium	required	cell,nucleus	cell	True	capillary endothelial cell	0	0	0	0
+brain_endothelium	required	cell,nucleus	cell	True	endothelial cell of artery	0	0	0	0
+brain_endothelium	required	cell,nucleus	cell	True	vein endothelial cell	0	0	0	0
+brain_endothelium	required	cell,nucleus	cell	True	endothelial cell of arteriole	0	0	0	0
+brain_endothelium	required	cell,nucleus	cell	True	endothelial cell of vascular tree	0	0	0	0
+brain_endothelium	required	cell,nucleus	cell	True	__ALL_LABELS__	3225	68	16	4
+brain_endothelium	required	cell,nucleus	nucleus	True	cerebral cortex endothelial cell	2979	48	42	8
+brain_endothelium	required	cell,nucleus	nucleus	True	endothelial cell	49133	518	334	120
+brain_endothelium	required	cell,nucleus	nucleus	True	blood vessel endothelial cell	40	8	0	1
+brain_endothelium	required	cell,nucleus	nucleus	True	capillary endothelial cell	3936	25	19	2
+brain_endothelium	required	cell,nucleus	nucleus	True	endothelial cell of artery	2930	25	13	2
+brain_endothelium	required	cell,nucleus	nucleus	True	vein endothelial cell	1744	9	8	1
+brain_endothelium	required	cell,nucleus	nucleus	True	endothelial cell of arteriole	0	0	0	0
+brain_endothelium	required	cell,nucleus	nucleus	True	endothelial cell of vascular tree	1644	10	10	1
+brain_endothelium	required	cell,nucleus	nucleus	True	__ALL_LABELS__	62406	604	404	132
+brain_pericyte	required	cell,nucleus	cell	True	pericyte	134	5	3	1
+brain_pericyte	required	cell,nucleus	cell	True	__ALL_LABELS__	134	5	3	1
+brain_pericyte	required	cell,nucleus	nucleus	True	pericyte	26256	477	269	110
+brain_pericyte	required	cell,nucleus	nucleus	True	__ALL_LABELS__	26256	477	269	110
+kidney_podocyte	required	cell	cell	True	podocyte	737	58	14	7
+kidney_podocyte	required	cell	cell	True	__ALL_LABELS__	737	58	14	7
+kidney_podocyte	required	cell	nucleus	False	podocyte	4217	44	32	5
+kidney_podocyte	required	cell	nucleus	False	__ALL_LABELS__	4217	44	32	5
+kidney_proximal_tubule	required	cell	cell	True	epithelial cell of proximal tubule	70571	87	78	8
+kidney_proximal_tubule	required	cell	cell	True	epithelial cell of proximal tubule segment 1	635	8	5	1
+kidney_proximal_tubule	required	cell	cell	True	epithelial cell of proximal tubule segment 3	967	12	5	2
+kidney_proximal_tubule	required	cell	cell	True	kidney proximal convoluted tubule epithelial cell	1239	4	4	1
+kidney_proximal_tubule	required	cell	cell	True	__ALL_LABELS__	73412	92	84	8
+kidney_proximal_tubule	required	cell	nucleus	False	epithelial cell of proximal tubule	45835	40	39	4
+kidney_proximal_tubule	required	cell	nucleus	False	epithelial cell of proximal tubule segment 1	0	0	0	0
+kidney_proximal_tubule	required	cell	nucleus	False	epithelial cell of proximal tubule segment 3	2583	10	8	1
+kidney_proximal_tubule	required	cell	nucleus	False	kidney proximal convoluted tubule epithelial cell	16069	17	17	2
+kidney_proximal_tubule	required	cell	nucleus	False	__ALL_LABELS__	64487	47	46	5
+kidney_glomerular_endothelium	supporting	cell	cell	True	glomerular endothelial cell	622	10	3	1
+kidney_glomerular_endothelium	supporting	cell	cell	True	glomerular capillary endothelial cell	363	9	4	2
+kidney_glomerular_endothelium	supporting	cell	cell	True	__ALL_LABELS__	985	19	7	3
+kidney_glomerular_endothelium	supporting	cell	nucleus	False	glomerular endothelial cell	0	0	0	0
+kidney_glomerular_endothelium	supporting	cell	nucleus	False	glomerular capillary endothelial cell	557	10	8	1
+kidney_glomerular_endothelium	supporting	cell	nucleus	False	__ALL_LABELS__	557	10	8	1
+liver_hepatocyte	required	cell	cell	True	hepatocyte	14337	47	35	6
+liver_hepatocyte	required	cell	cell	True	periportal region hepatocyte	45530	36	33	4
+liver_hepatocyte	required	cell	cell	True	midzonal region hepatocyte	13228	36	32	4
+liver_hepatocyte	required	cell	cell	True	centrilobular region hepatocyte	17804	36	34	4
+liver_hepatocyte	required	cell	cell	True	__ALL_LABELS__	90899	60	51	9
+liver_hepatocyte	required	cell	nucleus	False	hepatocyte	17711	7	6	2
+liver_hepatocyte	required	cell	nucleus	False	periportal region hepatocyte	12226	4	4	1
+liver_hepatocyte	required	cell	nucleus	False	midzonal region hepatocyte	6940	4	4	1
+liver_hepatocyte	required	cell	nucleus	False	centrilobular region hepatocyte	11410	4	4	1
+liver_hepatocyte	required	cell	nucleus	False	__ALL_LABELS__	48287	11	10	3
+liver_cholangiocyte	required	cell	cell	True	cholangiocyte	3131	37	20	5
+liver_cholangiocyte	required	cell	cell	True	intrahepatic cholangiocyte	1139	26	13	2
+liver_cholangiocyte	required	cell	cell	True	__ALL_LABELS__	4270	63	33	7
+liver_cholangiocyte	required	cell	nucleus	False	cholangiocyte	2115	10	7	3
+liver_cholangiocyte	required	cell	nucleus	False	intrahepatic cholangiocyte	0	0	0	0
+liver_cholangiocyte	required	cell	nucleus	False	__ALL_LABELS__	2115	10	7	3
+liver_sinusoidal_endothelium	required	cell	cell	True	endothelial cell of hepatic sinusoid	15732	31	21	2
+liver_sinusoidal_endothelium	required	cell	cell	True	endothelial cell of pericentral hepatic sinusoid	8174	36	31	3
+liver_sinusoidal_endothelium	required	cell	cell	True	endothelial cell of periportal hepatic sinusoid	2097	31	22	2
+liver_sinusoidal_endothelium	required	cell	cell	True	__ALL_LABELS__	26003	48	45	4
+liver_sinusoidal_endothelium	required	cell	nucleus	False	endothelial cell of hepatic sinusoid	0	0	0	0
+liver_sinusoidal_endothelium	required	cell	nucleus	False	endothelial cell of pericentral hepatic sinusoid	4332	4	4	1
+liver_sinusoidal_endothelium	required	cell	nucleus	False	endothelial cell of periportal hepatic sinusoid	0	0	0	0
+liver_sinusoidal_endothelium	required	cell	nucleus	False	__ALL_LABELS__	4332	4	4	1
