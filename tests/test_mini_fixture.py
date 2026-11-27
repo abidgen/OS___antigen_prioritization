@@ -123,6 +123,34 @@ def test_tumor_cases():
         assert abs(out[p]["FXG08"][0] - 0.4) < 0.05                    # antigen-negative 0.6
 
 
+def test_normal_bulk_exercises_the_organ_level_half_of_the_gate():
+    """The GTEx-like bulk fixture must actually separate above- from below-threshold at the
+    contract's bulk threshold, and must carry the organs the gate requires."""
+    import yaml
+    rules = yaml.safe_load(open(FX / "fixture_rules.yaml"))
+    tau = rules["bulk_expressed_tpm"]
+    tpm = pd.read_csv(FX / "normal_bulk" / "tpm.tsv", sep="\t").set_index("symbol")
+    samples = pd.read_csv(FX / "normal_bulk" / "samples.tsv", sep="\t")
+    by_tissue = samples.groupby("tissue")["sample"].apply(list).to_dict()
+    med = {t: tpm[cols].median(axis=1) for t, cols in by_tissue.items()}
+    # every Tier A organ with GTEx coverage is represented
+    organs = {t.split(" - ")[0] for t in by_tissue}
+    assert organs == {"Lung", "Heart", "Brain", "Kidney", "Liver"}
+    # donor count per tissue reaches the fixture-scale clearance minimum
+    assert samples.groupby("tissue")["donor"].nunique().min() >= \
+        rules["bulk_min_donors_for_clearance"]
+    # FXG03: lung-restricted, above threshold in lung only -> organ bulk flags, as does lung_AT2
+    assert med["Lung"]["FXG03"] >= tau
+    assert all(med[t]["FXG03"] < tau for t in by_tissue if t != "Lung")
+    # FXHK1: above threshold in every organ
+    assert all(med[t]["FXHK1"] >= tau for t in by_tissue)
+    # the eligible cases must be below threshold in every organ, or bulk alone would flag them
+    for g in ("FXG01", "FXG07", "FXG08", "FXG11", "FXG12"):
+        assert all(med[t][g] < tau for t in by_tissue), g
+    # FXG11 is bone-only: bone has no bulk tissue, which must not block it (absent != blocking)
+    assert "bone" in rules["bulk_organs_without_tissue"]
+
+
 def test_expected_covers_every_gene_and_gate_state():
     e = pd.read_csv(FX / "expected.tsv", sep="\t")
     feats = pd.read_csv(FX / "tumor_sc" / "P1" / "features.tsv.gz", sep="\t", header=None)[1]

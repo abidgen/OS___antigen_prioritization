@@ -4,15 +4,31 @@
 # implements this file and tests/test_decision_contract.py checks that it is complete and
 # deterministic.
 #
-# Status: DRAFT for owner approval (2026-11-25). Thresholds are DESIGN PARAMETERS with a stated
-# rationale, not established standards; every one has a prespecified sensitivity grid. None was
-# chosen by looking at benchmark or candidate expression: none had been computed when this file
-# was written. When config/benchmarks.yaml is frozen, the sha256 of THIS file is recorded with
-# it, so the benchmark expectations are pinned to the definitions they were written against.
+# Status: APPROVED_PROVISIONAL for the Phase 1b pilot (owner, 2026-11-27). Approved means the
+# pilot is run under these rules unchanged; the SCORING contract freezes at the end of 1b, so
+# these definitions may still be revised once the pilot has shown what the data supports.
+# When config/benchmarks.yaml is frozen, the sha256 of THIS file and of
+# config/liability_tiers.yaml are recorded with it, so the benchmark expectations are pinned to
+# the exact rules they were written against.
+#
+# THRESHOLD INTERPRETATION — read before using any number in this file.
+#   Every threshold here is a PROJECT-SPECIFIC HEURISTIC chosen for an exploratory ranking.
+#   None is a validated CAR-T safety threshold, and none should be read as one: no published
+#   rule establishes a normal-tissue expression level at which a CAR-T target is safe, and
+#   this project does not derive one. They are design parameters with a stated rationale and a
+#   prespecified sensitivity grid, retained for the pilot so that the pilot is reproducible.
+#   None was chosen by looking at benchmark or candidate expression: none had been computed
+#   when this file was written. A candidate that clears every gate here is a candidate for
+#   experimental follow-up, never a candidate established as safe.
+#   Sensitivity analysis is mandatory, not optional: every `sensitivity` grid below is run and
+#   reported, and the stability (or instability) of the top of the ranking is published with it.
 
-schema_version: "0.1"
-status: draft
+schema_version: "0.2"
+status: approved_provisional
 drafted: "2026-11-25"
+approved_provisional_on: "2026-11-27"
+approved_by: owner
+scoring_contract_freezes: end_of_phase_1b
 
 # ------------------------------------------------------------------ 1. measurement units
 units:
@@ -26,6 +42,30 @@ units:
     f = (cells with count >= 1) / (cells in the qualified unit). Computed per unit, never
     pooled across persons, assays or sources.
   min_cells_per_person: 20   # also floors.min_cells_per_person in liability_tiers.yaml; must agree (tested)
+  unit_disqualification: >-
+    A unit is DISQUALIFIED, and contributes nothing to any state, when any of these holds:
+    (a) fewer than min_cells_per_person cells of the compartment under that assay;
+    (b) the gene is not in the feature set of the dataset supplying the unit
+    (feature_presence_rule); (c) the unit fails assay QC (qc.unit_qc). A disqualified unit is
+    NEVER negative evidence and never counts toward a floor. Disqualified units are reported
+    with their reason (too_few_cells, gene_unmeasured, qc_failed) so the loss is visible.
+  organ_bulk_unit: >-
+    One tissue (GTEx SMTSD) x one gene. Organ-LEVEL, not cell-type-level: it can satisfy only
+    the organ-level half of the Tier A requirement (bulk_normal), never a cell-type
+    compartment. See bulk_normal.
+
+qc:
+  unit_qc: >-
+    A single-cell unit fails QC when its source's own published QC excluded it, or when the
+    compartment label it rests on is flagged ambiguous in liability_tiers.yaml
+    (excluded_labels_note). RNA units are otherwise accepted as the source published them:
+    this project does not re-run upstream cell QC, and that is stated as a limitation.
+  adt_qc: thresholds.adt.qualified_antibody
+  never_a_negative: >-
+    qc_failed is NOT a measurement of absence. A gene, compartment, assay or source whose
+    only evidence is qc_failed is unassessable, exactly like unmeasured, and a required
+    compartment in that state yields insufficient_evidence. No gate is ever cleared by a
+    failed or unverified assay.
 
 feature_presence_rule:
   name: per_gene_measuring_datasets_only
@@ -54,8 +94,43 @@ thresholds:
     cell_positive: count > the 99th percentile of the per-cell maximum over the panel's isotype controls, same library
     sensitivity_percentiles: [95, 99.9]
     donor_positive: fraction of the unit's cells ADT-positive >= the cite_seq_rna detection_fraction
-    qualified_antibody: adt_gene_map.tsv mapping == exact, and >= 1 isotype control in the panel
-    note: Both normal panels carry isotype controls (atlas 6, GSE245108 7). No benchmark gene is on either panel.
+    qualified_antibody:          # ALL THREE are required; any shortfall -> qc_failed, never a negative
+      - exact_gene_mapping: adt_gene_map.tsv mapping == exact (a glycan or multi-gene epitope is never exact)
+      - isotype_control: ">= 1 isotype control in the same panel and library"
+      - positive_control_passed: >-
+          The antibody separates its expected-positive population in the SAME library: a
+          prespecified population in which the protein is established, with the positive
+          population's median ADT above the isotype threshold and above the prespecified
+          negative population. The population pair is registered per antibody in
+          config/liability_tiers.yaml adt_positive_controls BEFORE any candidate ADT value is
+          read, so the control cannot be chosen to suit a result.
+    failed_or_unverified: >-
+      An antibody failing or lacking ANY of the three requirements yields result qc_failed for
+      every unit it would have supplied. qc_failed is never negative evidence and never clears
+      a gate (qc.never_a_negative). RNA evidence for that gene remains available and is used.
+    note: >-
+      Both normal panels carry isotype controls (atlas 6, GSE245108 7). No BENCHMARK gene is on
+      either panel (panel_benchmark_check.py), while 114 of 2,801 surfaceome genes DO have an
+      exact ADT mapping (surfaceome_overlap.py): some candidates are on a panel, and none is
+      excluded from the candidate universe for that reason. Because no positive-control
+      population pair is registered (liability_tiers.yaml adt_positive_controls, empty), every
+      ADT unit is qc_failed and the PILOT IS RNA-ONLY: ADT contributes no pilot gate decision in
+      either direction. Measured ADT is still reported as protein evidence per candidate
+      (protein_evidence: measured_ADT); qualified ADT gating is production work. The requirement
+      is specified now so that it cannot be added after a result is seen.
+  bulk_normal:                   # GTEx v10, organ level; see the bulk_normal section below
+    expressed: {primary: 1.0, sensitivity: [0.5, 5.0]}   # median TPM in the tissue
+    min_donors_for_clearance: 20
+    rationale: >-
+      Median TPM >= 1 is the conventional floor for calling a gene expressed in bulk RNA-seq.
+      It is a convention, not a standard, and it carries no absolute interpretation: TPM is a
+      RELATIVE measure (transcripts per million of the sample's own library), so 1 TPM does not
+      correspond to any particular number of transcripts per cell and is not comparable across
+      tissues of differing library composition. The sensitivity grid brackets it by half an
+      order of magnitude each way, and the per-tissue distributions are reported, not only the
+      threshold call. The 20-donor
+      minimum for a bulk CLEARANCE mirrors floors.sensitivity_min_persons: a tissue with fewer
+      donors may still FLAG, but may not be the basis of a negative.
   tumor:
     patient_detected: malignant-cell detection fraction >= 0.10 in a patient with >= 20 malignant cells
     high_malignant_median: 0.50   # median over evaluable patients of the malignant detection fraction
@@ -71,7 +146,29 @@ thresholds:
 
 # ------------------------------------------------------------------ 3. expression states
 expression_state:   # per (gene, compartment, assay, source), computed over QUALIFIED units only
-  unmeasured: no dataset contributing qualified units measured the gene (coverage = outside_panel)
+  # unmeasured and no_qualified_units are MUTUALLY EXCLUSIVE and jointly cover every
+  # unassessable case; the discriminator is whether ANY relevant dataset measured the gene.
+  # "Relevant dataset" = a dataset contributing cells of this compartment under this assay from
+  # this source, before any unit qualification is applied.
+  unmeasured: >-
+    NO relevant dataset measured the gene: it is outside the feature set (or antibody panel) of
+    every dataset that could have contributed. Nothing was ever assayed, so unit qualification
+    does not arise. (coverage = outside_panel)
+  no_qualified_units: >-
+    At least one relevant dataset DID measure the gene, but no unit qualified: every candidate
+    unit was disqualified by units.unit_disqualification (too_few_cells, or qc_failed; a unit
+    from a non-measuring dataset is not a candidate unit at all, by feature_presence_rule).
+    This is the state for zero qualified donors and for a compartment whose only assay failed
+    QC, and for a compartment with no accepted assay (reason no_accepted_assay). Reported with
+    the disqualification reasons and counts.
+  unassessable_pair: >-
+    unmeasured and no_qualified_units are MUTUALLY EXCLUSIVE and jointly exhaustive over the
+    unassessable cases. Both are unassessable and neither is ever read as absence of
+    expression; they are
+    distinguished so that "never measured here" and "measured, but no donor qualified" are not
+    reported as the same thing. The predicate separating them is exclusive by construction:
+    n_relevant_datasets_measuring == 0 -> unmeasured; > 0 with zero qualified units ->
+    no_qualified_units. Tested.
   undetected: measured, qualified units exist, and every cell in them has count 0
   detected_below_threshold: some cell has count >= 1, but no qualified unit has f >= tau
   above_threshold: at least one qualified unit has f >= tau
@@ -79,14 +176,87 @@ expression_state:   # per (gene, compartment, assay, source), computed over QUAL
   #   coverage outside_panel        == unmeasured
   #   coverage assayed_not_detected == undetected OR detected_below_threshold  (= "below_threshold")
   #   coverage detected             == above_threshold
+  #   coverage qc_failed / too_few_cells (unit level) roll up to no_qualified_units
   below_threshold: [undetected, detected_below_threshold]   # descriptive split, same gate meaning
 
 coverage_adequacy:
   adequate: n_persons_qualified_measured >= the compartment's applied floor (per assay, never summed across assays)
   inadequate: 0 < n_persons_qualified_measured < floor
+  none: n_persons_qualified_measured == 0 -> expression_state no_qualified_units or unmeasured, never a negative
   floors: >-
     Census and atlas Tier A compartments: floors.pilot_min_persons (10). marrow_HSC: pilot 9
     (provisional_pilot_hsc_bound); production 5 per source. Tier B: floors.pilot_min_persons.
+
+# ------------------------------------------------------------------ 3b. organ-level bulk (GTEx)
+# How normal BULK expression enters the Tier A gate. Organ-level and cell-type-level evidence
+# are different measurements answering different questions, and the project requires BOTH:
+# bulk covers whole organs at donor scale but averages rare cell types away; single-cell
+# resolves the cell type but at nine-to-a-few-hundred donors. Neither substitutes for the other.
+bulk_normal:
+  source: gtex_v10
+  level: organ        # NEVER satisfies a cell-type compartment requirement
+  measure: >-
+    Gene-level median TPM per tissue (SMTSD) from
+    GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz (medians as published by GTEx, not
+    recomputed). The per-sample gene_tpm matrix supplies the donor-level distribution and the
+    donor/sample counts that coverage is judged on; both are reported, the median is what the
+    threshold is applied to.
+  gene_identity: Ensembl gene ID, version-stripped, matched to the candidate's Ensembl ID; a candidate absent from the GTEx gene model is `unmeasured`, never zero
+  threshold: thresholds.bulk_normal.expressed
+  tissue_mapping: >-
+    config/liability_tiers.yaml organ_bulk — per organ, the explicit list of GTEx SMTSD
+    tissues. The mapping is fixed in config, never inferred at runtime.
+  subregion_rule: >-
+    An organ is above_threshold if ANY mapped SMTSD is above threshold (the maximum over
+    subregions). This errs toward flagging, the safe direction, and matters most for brain
+    (13 SMTSD). Every subregion's median and donor count is reported, never only the maximum.
+  organ_state:
+    above_threshold: some mapped tissue has median TPM >= threshold
+    below_threshold_adequate: every mapped tissue below threshold, and at least one mapped tissue has >= min_donors_for_clearance donors
+    below_threshold_inadequate: every mapped tissue below threshold, but none has enough donors to clear
+    unmeasured: the gene is not in the GTEx gene model
+    absent: the organ has no GTEx tissue at all (bone, bone_marrow) — see no_bulk_organs
+  precedence_vs_single_cell:   # evaluated inside gate.precedence, not after it
+    - "A bulk organ above_threshold is a Tier A POSITIVE and flags (gate.precedence rule 1)."
+    - >-
+      A bulk organ negative NEVER clears a cell-type compartment. Bulk cannot see a rare
+      population: clearance of a cell-type compartment comes only from compartment_evidence.
+    - >-
+      A cell-type negative NEVER overrides a bulk positive. The candidate stays flagged and the
+      discordance is reported (bulk_positive_celltype_negative), because the expression may sit
+      in a cell type the single-cell reference does not sample.
+    - >-
+      Eligibility requires BOTH halves for every Tier A required organ that has GTEx coverage:
+      organ_state == below_threshold_adequate AND every required cell-type compartment of that
+      organ == negative_adequate. A missing or inadequate bulk half yields
+      insufficient_evidence, naming the organ, exactly as a missing cell-type half does.
+  no_bulk_organs: [bone, bone_marrow]
+  no_bulk_rule: >-
+    For an organ in no_bulk_organs the bulk half does not exist and therefore cannot be
+    required: organ_state `absent` does NOT produce insufficient_evidence, and the cell-type
+    compartments (marrow_HSC, and Tier B bone) stand alone. This is recorded per candidate as
+    bulk_coverage: absent, with the reason, and is the GTEx-has-no-bone gap stated as a gap
+    rather than silently passed. Absent bulk is never reported as bulk safety.
+  limits:
+    age: >-
+      GTEx has no donor under 20 (public ages are 10-year brackets from 20-29). For a
+      pediatric/AYA indication every GTEx negative carries an age mismatch, recorded per
+      candidate as bulk_age_mismatch: true. It is a limitation, never a reason to relax the
+      threshold.
+    postmortem: >-
+      GTEx is postmortem tissue with variable ischemic time. The effect on measured expression
+      is GENE-DEPENDENT, not a uniform reduction: some transcripts degrade, others are
+      stress-induced and rise, and TPM normalization means a change in one gene shifts the
+      others. So the direction of bias cannot be assumed per gene, and this project does not
+      claim it. Consequence for the gate: a GTEx negative may understate OR overstate normal
+      expression for a given gene, which is a limitation recorded per candidate
+      (bulk_postmortem: true) and a reason the cell-type half is required alongside it — not a
+      reason to move the threshold in either direction.
+    low_donor_tissues: >-
+      Kidney - Medulla has 11 donors (gtex_v10_inventory.tsv) and so may flag but cannot
+      clear; Kidney - Cortex (104) carries kidney clearance. Any mapped tissue below
+      min_donors_for_clearance is listed in the candidate's record.
+    bulk_is_rna: A bulk negative is RNA evidence and never reported as absent surface protein.
 
 # ------------------------------------------------------------------ 4. compartment evidence
 compartment_evidence:   # per (gene, compartment, source); assays combined as below
@@ -94,6 +264,12 @@ compartment_evidence:   # per (gene, compartment, source); assays combined as be
   negative_adequate: no accepted assay positive, and at least one accepted assay is below_threshold AND adequate
   negative_inadequate: no assay positive, some assay below_threshold, none adequate
   unmeasured: every accepted assay unmeasured
+  no_qualified_units: >-
+    No accepted assay yields a below_threshold or positive state, and at least one is
+    no_qualified_units (zero qualified donors, or every unit disqualified by QC or cell count).
+    Unassessable, reported with the per-assay disqualification reasons; never a negative.
+    A compartment with NO accepted assay at all (liability_tiers accepted_assays: []) is also
+    this state, with reason no_accepted_assay.
   positive_qualification: >-
     A positive needs ONE qualified unit (>= 20 cells, gene measured) with f >= tau. It does NOT
     need the donor floor: the floor governs clearance only. n_positive_units / n_qualified_units
@@ -113,19 +289,34 @@ gate:
     negative_adequate: cleared
     negative_inadequate: insufficient_evidence
     unmeasured: insufficient_evidence
+    no_qualified_units: insufficient_evidence
   supporting_compartment:
     positive: flagged             # a supporting positive flags (owner, 2026-11-25)
     negative_adequate: reported_below_threshold
     negative_inadequate: reported_below_threshold_inadequate   # never described as clearance
     unmeasured: reported_unmeasured
+    no_qualified_units: reported_no_qualified_units
+  organ_bulk:    # bulk_normal.organ_state -> contribution, for a Tier A required organ
+    above_threshold: flagged
+    below_threshold_adequate: cleared
+    below_threshold_inadequate: insufficient_evidence
+    unmeasured: insufficient_evidence
+    absent: not_applicable        # organ has no GTEx tissue; see bulk_normal.no_bulk_rule
   supporting_rules:
     - missing or inadequate supporting coverage never blocks eligibility
     - a supporting compartment never substitutes for a required one
     - supporting negatives are reported, never described as clearance
-  precedence:   # evaluated per candidate over every Tier A compartment; first match wins
-    - "1: any Tier A compartment (required or supporting) positive -> flagged"
-    - "2: any required compartment insufficient_evidence -> insufficient_evidence (names the compartments)"
+  precedence:   # evaluated per candidate over every Tier A compartment AND organ bulk; first match wins
+    - "1: any Tier A positive -> flagged: a compartment (required or supporting) positive, or a required organ's bulk above_threshold"
+    - "2: any required compartment or required organ bulk insufficient_evidence -> insufficient_evidence (names them)"
     - "3: else -> eligible_for_exploratory_ranking"
+  totality: >-
+    The precedence rules are TOTAL over the product of states. Every compartment state maps
+    through required_compartment / supporting_compartment, every organ bulk state through
+    organ_bulk, and the three rules partition the results: a positive anywhere, else any
+    insufficient_evidence, else eligible. not_applicable (absent bulk) and the supporting
+    report_* values match no rule and so fall through to 3 by construction, which is the
+    intended behaviour and is tested.
   conflicting_negatives: >-
     Retired as a separate rule (2026-11-25). Within Tier A the only conflict that matters
     is one reference above threshold and another below, which rule 1 already flags. Undetected
@@ -143,17 +334,22 @@ hsc:
   pilot:
     sources: [pediatric_atlas]
     floor: 9
-    table: {positive: flagged, negative_adequate: cleared_provisional, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence}
+    table: {positive: flagged, negative_adequate: cleared_provisional, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence, no_qualified_units: insufficient_evidence}
     status: provisional_pilot_hsc_bound
+    zero_qualified_donors: >-
+      If no atlas donor reaches min_cells_per_person for the gene (feature_presence_rule
+      applied), the pilot HSC state is no_qualified_units -> insufficient_evidence. The pilot
+      is never cleared on an HSC compartment with zero qualified donors.
   production:
     sources: [pediatric_atlas, gse245108]
     floor_per_source: 5
     # every combination of (atlas_state, gse245108_state); rows = atlas, columns = gse245108
     table:
-      positive:            {positive: flagged, negative_adequate: flagged, negative_inadequate: flagged, unmeasured: flagged}
-      negative_adequate:   {positive: flagged, negative_adequate: cleared, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence}
-      negative_inadequate: {positive: flagged, negative_adequate: insufficient_evidence, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence}
-      unmeasured:          {positive: flagged, negative_adequate: insufficient_evidence, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence}
+      positive:            {positive: flagged, negative_adequate: flagged, negative_inadequate: flagged, unmeasured: flagged, no_qualified_units: flagged}
+      negative_adequate:   {positive: flagged, negative_adequate: cleared, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence, no_qualified_units: insufficient_evidence}
+      negative_inadequate: {positive: flagged, negative_adequate: insufficient_evidence, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence, no_qualified_units: insufficient_evidence}
+      unmeasured:          {positive: flagged, negative_adequate: insufficient_evidence, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence, no_qualified_units: insufficient_evidence}
+      no_qualified_units:  {positive: flagged, negative_adequate: insufficient_evidence, negative_inadequate: insufficient_evidence, unmeasured: insufficient_evidence, no_qualified_units: insufficient_evidence}
   stability:   # reported beside every HSC call; neither changes the primary decision
     leave_one_donor_out: >-
       Recompute the expression_state dropping each donor in turn, WITHOUT re-applying the
@@ -171,18 +367,48 @@ hsc:
 # ------------------------------------------------------------------ 7. tumor axis (benchmarks.yaml uses these)
 tumor_terms:
   evaluable_patient: ">= 20 inferCNV-called malignant cells"
+  not_evaluable: >-
+    ZERO evaluable patients (no patient reaches 20 called malignant cells, or the gene is
+    unmeasured in the tumor assay). tumor_signal is `not_evaluable`: the candidate is NOT
+    ranked and is NOT reported as absent from the tumor. It is absence of evidence, reported
+    with the per-patient malignant-cell counts that produced it.
   majority_detected: majority (thresholds.tumor.majority) of evaluable patients patient_detected; bulk, per cohort, majority of samples bulk_detected. Reported per cohort with denominators, never pooled
+  # Magnitude categories are a TOTAL function of the median over evaluable patients; prevalence
+  # (majority_detected) is a SEPARATE field and is never folded into the magnitude label.
   high_malignant: median malignant detection fraction >= 0.50 AND majority_detected (single-cell)
+  high_median_low_prevalence: >-
+    median >= 0.50 but NOT majority_detected — high where present, and detected in at most half
+    of the evaluable patients. NOT a strict minority: majority is defined as STRICTLY more than
+    half (thresholds.tumor.majority), so with an even number of evaluable patients exactly half
+    detected lands here too (e.g. 5 of 10). That boundary is the common case in an 11-patient
+    cohort and is tested explicitly. A real and previously uncovered combination: it is its own
+    label, reported with both components and the exact detected/evaluable counts, and is never
+    silently read as high_malignant or as moderate.
   moderate: median malignant detection fraction in [0.10, 0.50) AND at least one patient detected
   low: median < 0.10 with at least one patient detected
-  not_detected: no evaluable patient detected
+  not_detected: no evaluable patient detected (but at least one evaluable patient exists)
+  totality: >-
+    Over the cases {no evaluable patient} and {median bucket} x {majority_detected}, the labels
+    above are exhaustive and mutually exclusive: not_evaluable; not_detected; low; moderate;
+    high_malignant; high_median_low_prevalence. Any input combination must land on exactly one,
+    and both the median and majority_detected are always reported beside the label. Tested.
   localization:   # per patient, against each non-malignant class with >= 20 cells in that patient
     malignant_restricted: f_malignant >= 0.10, f_malignant >= enrichment_ratio x max f_nonmalignant, AND max f_nonmalignant < 0.10
     malignant_enriched: f_malignant >= 0.10 and f_malignant >= enrichment_ratio x max f_nonmalignant, but some non-malignant class >= 0.10
     shared: f_malignant >= 0.10 and not enriched
     nonmalignant_dominant: f_malignant < 0.10 and some non-malignant class >= 0.10
     not_detected: all classes < 0.10
+    nonmalignant_reference_required: >-
+      A non-malignant class counts only with >= 20 cells in THAT patient. If a patient has no
+      qualifying non-malignant class, localization for that patient is `not_assessable`: with
+      nothing to compare against, malignant_restricted cannot be established and is never the
+      default. The qualifying classes and their cell counts are reported per patient.
     cohort_call: the label held by a majority of evaluable patients; else mixed (all patient labels reported)
+    cohort_not_assessable: >-
+      If no evaluable patient is assessable (no qualifying non-malignant reference anywhere, or
+      tumor_signal is not_evaluable), the cohort localization call is `not_assessable`. The
+      malignant-restriction gate is then NOT satisfied: the candidate is reported as
+      localization-unassessable rather than passed through.
   antigen_negative_fraction: 1 - f_malignant, per patient, with its malignant-cell denominator
 
 # ------------------------------------------------------------------ 8. Tier B (penalty, never a gate)
@@ -190,7 +416,8 @@ tier_b:
   states: same compartment_evidence states as Tier A
   effect: >-
     positive -> penalty component present; negative_adequate -> component 0;
-    negative_inadequate or unmeasured -> component NA (not 0) and reported as not_assessed.
+    negative_inadequate, unmeasured or no_qualified_units -> component NA (not 0) and reported
+    as not_assessed, with the reason (bone_osteoblast_lineage is no_accepted_assay).
     A missing Tier B component is never imputed and never read as safety.
   growth_bone_gap: >-
     No dataset covers the growing metaphysis or growth plate. Every candidate's Tier B record

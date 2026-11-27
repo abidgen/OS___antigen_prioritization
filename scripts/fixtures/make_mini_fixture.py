@@ -68,10 +68,17 @@ RULES = {
     "hsc_rule": {"kind": "per_source", "min_persons_per_source": 2, "sources": ["srcA", "srcB"]},
     "enrichment_ratio": 2.0,        # decision_contract thresholds.tumor.enrichment_ratio.primary
     "tumor_detect_fraction": 0.10,
+    # organ-level bulk half of the Tier A requirement (decision_contract bulk_normal). The
+    # threshold is the real one; the donor minimum is shrunk to fixture scale (real: 20).
+    "bulk_expressed_tpm": 1.0,
+    "bulk_min_donors_for_clearance": 2,
+    "bulk_organs_without_tissue": ["bone", "bone_marrow"],
     "feature_presence_rule": "per_gene_measuring_datasets_only",
     "supporting_compartments": sorted(SUPPORTING),
-    "precedence": ["1: any Tier A compartment (required or supporting) positive -> flagged",
-                   "2: any required compartment insufficient_evidence -> insufficient_evidence (names the compartments)",
+    "precedence": ["1: any Tier A positive -> flagged: a compartment (required or supporting) "
+                   "positive, or a required organ's bulk above_threshold",
+                   "2: any required compartment or required organ bulk insufficient_evidence -> "
+                   "insufficient_evidence (names them)",
                    "3: else -> eligible_for_exploratory_ranking"],
 }
 

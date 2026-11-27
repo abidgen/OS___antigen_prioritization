@@ -1,9 +1,8 @@
-# Liability tier table — DRAFT, PROVISIONAL. Not frozen.
-#
-# Freeze point: after the owner reviews the observed coverage
-# (data/interim/phase0b/tier_coverage.tsv, built from this file by
-# scripts/phase0b/run_tier_coverage.sh) and BEFORE any benchmark score is computed.
-# Every `justification` below is a draft argument for the owner to accept, edit or reject.
+# Liability tier table — APPROVED_PROVISIONAL for the Phase 1b pilot (owner, 2026-11-27).
+# Compartment assignments, tier roles and the HSC donor rules are approved; the file's sha256 is
+# recorded with the benchmark freeze (data_provenance.md section 6) so the pilot's rules can be
+# reconstructed exactly. Observed coverage behind these choices:
+# data/interim/phase0b/tier_coverage.tsv (scripts/phase0b/run_tier_coverage.sh).
 #
 # Semantics (liability is a hard constraint, not a soft penalty):
 #   Tier A is a GATE evaluated before ranking, never a term in the score.
@@ -16,12 +15,17 @@
 #   downstream progenitors (LMPP, MEP, ...) do not provide HSC coverage.
 #   Every evidence state, threshold and gate rule is defined in config/decision_contract.yaml
 #   (the one authoritative decision table); this file says WHAT is assessed and WHERE.
+#   Tier A has TWO halves per organ: organ-level bulk (organ_bulk below, GTEx) and the
+#   cell-type compartments. Both are required where both exist; neither substitutes for the
+#   other, and a bulk negative never clears a cell-type compartment.
 #   organ_baseline and indication_weight are SEPARATE fields: a reader may accept one and
 #   reject the other.
 
-schema_version: "0.1"
-status: provisional
+schema_version: "0.2"
+status: approved_provisional
 drafted: "2026-11-24"
+approved_provisional_on: "2026-11-27"
+approved_by: owner
 
 floors:
   # Persons are counted as n_persons_conservative (census_donor_overlap.py, rules R1-R3):
@@ -90,6 +94,89 @@ sources:
       GSE245108 is not an atlas label reference. Open: whether the DISCO BM label reference
       contains GSE245108 cells (affects label independence only).
 
+# ---- organ-level bulk half of the Tier A requirement (GTEx v10) ----
+# Rules, thresholds and precedence: decision_contract.yaml bulk_normal. This block says only
+# WHICH GTEx tissues map to which organ. Donor counts are from
+# data/interim/phase0b/gtex_v10_inventory.tsv (gtex_inventory.py, header + annotations only;
+# no expression was read). `clears` is false where donors < min_donors_for_clearance (20):
+# such a tissue may FLAG but may not be the basis of a negative.
+organ_bulk:
+  source: gtex_v10
+  level_note: organ level only; never satisfies a cell-type compartment
+  organs:
+    lung:
+      tissues: [{smtsd: "Lung", donors: 604, clears: true}]
+    heart:
+      tissues:
+        - {smtsd: "Heart - Left Ventricle", donors: 452, clears: true}
+        - {smtsd: "Heart - Atrial Appendage", donors: 461, clears: true}
+    kidney:
+      tissues:
+        - {smtsd: "Kidney - Cortex", donors: 104, clears: true}
+        - {smtsd: "Kidney - Medulla", donors: 11, clears: false}
+      note: Medulla is below the 20-donor clearance minimum; it can flag, and Cortex carries clearance.
+    liver:
+      tissues: [{smtsd: "Liver", donors: 262, clears: true}]
+    brain:
+      # All 13 GTEx brain SMTSD, so no region is silently dropped. The organ is above threshold
+      # if ANY region is (decision_contract.yaml bulk_normal.subregion_rule); every region's
+      # median is reported. Spinal cord (cervical c-1) is included: it is CNS tissue under the
+      # same organ-criticality argument, and excluding it would hide a liability.
+      tissues:
+        - {smtsd: "Brain - Amygdala", donors: 181, clears: true}
+        - {smtsd: "Brain - Anterior cingulate cortex (BA24)", donors: 233, clears: true}
+        - {smtsd: "Brain - Caudate (basal ganglia)", donors: 300, clears: true}
+        - {smtsd: "Brain - Cerebellar Hemisphere", donors: 277, clears: true}
+        - {smtsd: "Brain - Cerebellum", donors: 266, clears: true}
+        - {smtsd: "Brain - Cortex", donors: 270, clears: true}
+        - {smtsd: "Brain - Frontal Cortex (BA9)", donors: 269, clears: true}
+        - {smtsd: "Brain - Hippocampus", donors: 255, clears: true}
+        - {smtsd: "Brain - Hypothalamus", donors: 257, clears: true}
+        - {smtsd: "Brain - Nucleus accumbens (basal ganglia)", donors: 285, clears: true}
+        - {smtsd: "Brain - Putamen (basal ganglia)", donors: 254, clears: true}
+        - {smtsd: "Brain - Spinal cord (cervical c-1)", donors: 204, clears: true}
+        - {smtsd: "Brain - Substantia nigra", donors: 183, clears: true}
+    bone_marrow:
+      tissues: []
+      absent_reason: >-
+        GTEx has no bone marrow tissue. The bulk half does not exist and is not required
+        (decision_contract.yaml bulk_normal.no_bulk_rule); marrow_HSC is assessed on
+        single-cell evidence alone and the gap is recorded per candidate.
+    bone:
+      tissues: []
+      absent_reason: >-
+        GTEx has no bone, osteoblast or growth-plate tissue — the tissue of origin. This is the
+        project's central liability gap (CLAUDE.md 5.1). Tier B bone is assessed from the
+        pediatric atlas MSC compartment only, and no bone negative is reported as bone safety.
+
+# ---- ADT positive-control registry (decision_contract.yaml thresholds.adt.qualified_antibody) ----
+# One entry per antibody that any gate decision would rest on, fixed BEFORE any candidate ADT
+# value is read: the expected-positive population and the expected-negative population, both as
+# labels in the source's own annotation. An antibody with no entry is qc_failed, never negative.
+adt_positive_controls:
+  status: empty_for_pilot
+  pilot_evidence_tier: rna_only
+  reason: >-
+    Corrected 2026-11-27 (pre-analysis). An earlier wording said no CANDIDATE antigen is on
+    either panel; that is false and contradicted the measured coverage. The verified facts are:
+    no BENCHMARK gene is on either panel (panel_benchmark_check.py), while 114 of 2,801
+    surfaceome genes DO have an exact ADT mapping (surfaceome_overlap.py) — so some candidates
+    are on a panel. Those genes are NOT excluded from the candidate universe.
+    The pilot is therefore declared RNA-ONLY: no positive-control population pair has been
+    registered for any antibody, so every ADT unit is qc_failed by
+    decision_contract.yaml thresholds.adt.failed_or_unverified, and no ADT measurement
+    contributes to a pilot gate decision in either direction.
+  protein_evidence_preserved: >-
+    The ADT data is not discarded. For the 114 exactly-mapped genes the measured values are
+    reported beside the RNA evidence and the candidate records protein_evidence: measured_ADT,
+    so the RNA-protein objection is visible per candidate rather than only as a global caveat.
+    It is reported evidence, never gating evidence, in the pilot.
+  deferred_to_production: >-
+    Qualified ADT integration — registering a positive/negative population pair per antibody
+    and letting a qualified ADT positive flag — is production work, done before any ADT value
+    is read. The requirement is specified now so a control cannot be chosen to suit a result.
+  entries: []
+
 compartments:
 
   # ---------------- marrow ----------------
@@ -140,7 +227,8 @@ compartments:
       logic: >-
         A qualifying positive in EITHER source -> flagged. HSC eligibility needs qualifying
         below-threshold evidence (negative_adequate) from BOTH sources. Donors are never pooled
-        across studies. The full 4 x 4 table is decision_contract.yaml hsc.production.table;
+        across studies. The full 5 x 5 table is decision_contract.yaml hsc.production.table (five
+        compartment_evidence states per source);
         undetected vs detected_below_threshold across sources is not a conflict (both below).
       prerequisites:
         - item: written atlas ann_l3 HSC <-> Zhang HSC-1/HSC-2 label map, fixed before any HSC expression is viewed
@@ -249,7 +337,9 @@ compartments:
                     regular atrial cardiac myocyte, fetal cardiomyocyte]
     accepted_assays: [cell, nucleus]
     assay_note: >-
-      snRNA admitted for THIS compartment only, and reported separately from scRNA.
+      snRNA accepted for this compartment, and reported separately from scRNA. It is also
+      accepted for brain_pericyte and brain_endothelium (the 2026-11-25 brain split), each
+      on its own assay-scope argument; it is not accepted for any other compartment.
       Reason: adult cardiomyocytes are too large for most droplet scRNA, so scRNA
       under-samples them systematically: 7 qualified persons on scRNA vs 109 on snRNA
       (tier_coverage.tsv, prenatal excluded, >= 20 cells). This is an assay-scope argument,

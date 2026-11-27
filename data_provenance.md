@@ -315,15 +315,59 @@ The pin now records 4.5.
 
 ## 6. Frozen configuration
 
-| Artifact | State | sha256 | Commit |
-|---|---|---|---|
-| `config/benchmarks.yaml` | **DRAFT, not frozen** | *(record at freeze)* | *(record at freeze)* |
-| `config/liability_tiers.yaml` | PROVISIONAL; owner decisions of 2026-11-25 applied (HSC rule, feature-presence rule, brain split, supporting semantics, heart snRNA) | n/a until frozen | — |
-| `config/decision_contract.yaml` | DRAFT; the one authoritative decision table. Its sha256 is recorded in `benchmarks.yaml` at the freeze | *(record at freeze)* | — |
+Frozen **2026-11-27** on the owner's written approval, after six required corrections (GTEx
+integration into the Tier A gate, ADT positive-control qualification, decision-state
+completeness, threshold interpretation, configuration hashes, documentation consistency). The
+three hashes below are the complete rule set the Phase 1b pilot runs under: with them, any pilot
+result can be reconstructed exactly.
 
-At freeze: `sha256sum config/benchmarks.yaml`, fill in the row, and commit both files together in
-a commit containing nothing else. The file must be frozen before any benchmark score is
-computed.
+| Artifact | State | sha256 |
+|---|---|---|
+| `config/benchmarks.yaml` | **FROZEN** 2026-11-27, schema 0.2 | `9bf420e8af39acb7605159a3f443b2ca97d94651e756e0747a198d71c1057d92` |
+| `config/decision_contract.yaml` | **APPROVED_PROVISIONAL** 2026-11-27, schema 0.2 — approved for the pilot; the scoring contract freezes at the end of Phase 1b | `79be435ac83a3eedd5c615843fc76b4f9bdfa4b96a3394db14358d596d712a80` |
+| `config/liability_tiers.yaml` | **APPROVED_PROVISIONAL** 2026-11-27, schema 0.2 | `7e601d23ef9e287406a3ffdcc3634a7c876eb6dab375cc6f306eef569b808dff` |
+
+Both rule-file hashes are also recorded inside `config/benchmarks.yaml` (`rule_files`), so the
+frozen expectations are pinned to the exact definitions they were written against;
+`tests/test_decision_contract.py::test_freeze_pins_both_rule_files` recomputes them and fails if
+either file is edited without a re-freeze. Verify with:
+
+```bash
+sha256sum config/benchmarks.yaml config/decision_contract.yaml config/liability_tiers.yaml
+```
+
+**Pre-analysis correction, 2026-11-27 (same day, before the freeze commit).** The owner
+reviewed the three files, verified the hashes, and required five targeted corrections, all
+applied before any score was computed: (1) the ADT coverage contradiction — no *benchmark* gene
+is on either panel, but 114 of 2,801 surfaceome genes do map exactly, so the pilot is now
+declared **RNA-only** with measured ADT reported as protein evidence and qualified ADT gating
+deferred to production; (2) removal of the claim that 1 TPM is approximately one transcript per
+cell (TPM is relative); (3) `unmeasured` and `no_qualified_units` made mutually exclusive by an
+explicit predicate; (4) four documentation fixes — the HSC table is 5x5, snRNA is accepted for
+three compartments, benchmark reporting is three axes plus a descriptive rank, and
+`high_median_low_prevalence` includes the exact-half boundary rather than a strict minority;
+(5) the postmortem caveat no longer claims a uniform direction of bias. **No threshold, donor
+requirement, benchmark target, control gene or project scope changed.**
+
+Superseded hashes, kept so the change record is auditable:
+
+| Artifact | Hash before the correction |
+|---|---|
+| `config/benchmarks.yaml` | `f8d51b908d04037075196f716aa8b046cefb679b96ca5daf6800217e157256b1` |
+| `config/decision_contract.yaml` | `dd4b9f0bae0f3eb52ea1c4b0e5e959a6bc962f7687f959b36e0ff2a03da10566` |
+| `config/liability_tiers.yaml` | `6c306201bf898b5bbe307ec17f49695b38c474ae213aedaf102a16f457bc0aea` |
+
+**What freezing commits to.** `benchmarks.yaml` is never edited again; the one permitted revision
+is a new file (`benchmarks.rev1.yaml`) citing the original published failures, and it may not be
+informed by the holdout cohort. No benchmark score had been computed when these files were
+frozen. **GSE16091 remains an untouched holdout:** not ingested, not normalized, thresholded or
+batch-corrected with any pilot cohort, and it substantiates bulk expression replication only.
+
+**What it does not commit to.** The thresholds in `decision_contract.yaml` are project-specific
+heuristics for an exploratory ranking, not validated CAR-T safety thresholds; each carries a
+prespecified sensitivity grid that is run and reported. The scoring contract — composite
+weighting, Tier B aggregation — is deliberately *not* frozen here and freezes at the end of
+Phase 1b.
 
 ---
 
