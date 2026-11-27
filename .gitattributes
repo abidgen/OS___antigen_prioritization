@@ -1,0 +1,3 @@
+
+# Preserve valid empty trailing fields in generated TSV tables
+data/interim/phase1b/gse152048_ingest_check.tsv whitespace=-blank-at-eol

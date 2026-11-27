@@ -1,0 +1,2 @@
+platform	n_probes	n_samples	value_min	value_max	value_median	any_negative	all_finite	n_missing_values	scale_guess
+GPL10295	48701	53	6.605195226	16.21697163	7.301240768	False	True	0	log2-like

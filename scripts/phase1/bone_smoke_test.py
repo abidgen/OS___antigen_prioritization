@@ -31,6 +31,7 @@ from pathlib import Path
 import pandas as pd
 
 TABLE = "data/raw/GSE253355_paper/2026-11-25/mmc2.xlsx"
+PCT1_DENOMINATOR = 1000   # pct.1 has <= 3 decimals, so this represents every value exactly
 BONE_CLUSTERS = ["Osteoblast", "Adipo-MSC", "THY1+ MSC"]   # the bone/MSC lineages of interest
 
 
@@ -68,13 +69,23 @@ def main() -> None:
             if gene in sub.index:
                 pct1 = float(sub.loc[gene, "pct.1"]) if not isinstance(
                     sub.loc[gene, "pct.1"], pd.Series) else float(sub.loc[gene, "pct.1"].iloc[0])
-                # Table S2 gives a POOLED fraction, so the "unit" is the cluster, not a donor.
-                # n_cells is unknown from the table; we set it to the cell floor so the unit
-                # qualifies on cell count alone and record that donor coverage is absent.
-                n_cells = C.min_cells_per_person
+                # Table S2 gives a POOLED fraction, so the "unit" is the cluster, not a donor,
+                # and the true cell count is not in the table. The engine needs integer counts,
+                # so the published fraction is represented EXACTLY on a fixed denominator:
+                # pct.1 carries at most 3 decimals (verified against the file), so
+                # PCT1_DENOMINATOR = 1000 reproduces every value without rounding. An earlier
+                # version used the 20-cell floor as the denominator, which quantized the
+                # fraction to steps of 0.05 and silently promoted 21 observations in
+                # [0.076, 0.099] to 2/20 = 0.10, i.e. above threshold. The denominator is a
+                # REPRESENTATION of the published fraction, never a claim about cell counts:
+                # n_cells_is_representation is recorded on every row, and because the unit is
+                # pooled it can still never satisfy the donor floor.
+                n_cells = PCT1_DENOMINATOR
+                n_detected = round(pct1 * n_cells)
+                assert abs(n_detected / n_cells - pct1) < 1e-9, (gene, cluster, pct1)
                 unit = Unit(gene=gene, compartment="bone_osteoblast_lineage", source="GSE253355",
                             assay="cell", person=f"POOLED:{cluster}", n_cells=n_cells,
-                            n_detected=int(round(pct1 * n_cells)), gene_measured=True)
+                            n_detected=n_detected, gene_measured=True)
                 units, measured = [unit], True
             else:
                 # ABSENT ROW: not reported as a marker. Missing evidence, never a zero.
@@ -89,7 +100,8 @@ def main() -> None:
                              expression_state=a.state, compartment_state=ce.state,
                              tier_b_label=tb.label, tier_b_value=tb.value,
                              n_qualified_persons=a.n_qualified, floor=a.floor,
-                             donor_resolved=False, growth_plate_coverage="none",
+                             donor_resolved=False, n_cells_is_representation=True,
+                             pct1_denominator=PCT1_DENOMINATOR, growth_plate_coverage="none",
                              reference_state="elderly_osteoarthritic_femoral_head",
                              tau=tau))
     df = pd.DataFrame(rows)
@@ -125,7 +137,15 @@ def main() -> None:
         "absent rows must be unmeasured, never undetected"
     assert df.tier_b_value.isna().sum() >= (~df.reported_in_table).sum(), \
         "missing evidence must be NA, never 0"
-    print("\n  checks: absent rows are unmeasured (not zero); missing evidence is NA (not 0) OK")
+    # the published fraction and the engine's state must agree exactly: no quantization
+    n_above = int(df.above_threshold.sum())
+    n_penalty = int((df.tier_b_label == "penalty_present").sum())
+    assert n_above == n_penalty, (
+        f"pct.1 >= tau in {n_above} rows but the engine made {n_penalty} penalties: the "
+        f"denominator is quantizing the published fraction")
+    assert (df.loc[df.above_threshold, "expression_state"] == "above_threshold").all()
+    print(f"\n  checks OK: absent rows unmeasured (not zero); missing evidence NA (not 0); "
+          f"pct.1 >= tau ({n_above}) == penalty_present ({n_penalty}), no quantization")
 
 
 if __name__ == "__main__":

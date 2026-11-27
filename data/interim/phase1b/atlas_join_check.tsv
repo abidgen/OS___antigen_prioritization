@@ -1,0 +1,3 @@
+assay	n_features	n_cells	n_meta_cells	colnames_identical_to_meta_rownames	same_cell_set	n_only_in_counts	n_only_in_meta
+RNA	36588	90710	90710	TRUE	TRUE	0	0
+ADT	144	90710	90710	TRUE	TRUE	0	0

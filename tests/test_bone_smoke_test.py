@@ -67,5 +67,22 @@ def test_header_states_the_scope_and_the_non_independence(header):
         assert phrase in header, phrase
 
 
+def test_published_fraction_is_represented_without_quantization(df):
+    """pct.1 >= tau and the engine's penalty must agree EXACTLY. An earlier version used the
+    20-cell floor as the denominator, which quantized the fraction to steps of 0.05 and
+    promoted 21 observations in [0.076, 0.099] to above threshold (846 vs 825)."""
+    n_above = int(df.above_threshold.sum())
+    n_penalty = int((df.tier_b_label == "penalty_present").sum())
+    assert n_above == n_penalty == 825
+    assert df.pct1_denominator.dropna().eq(1000).all()
+    assert df.n_cells_is_representation.all()
+    # every reported fraction is reproduced exactly on that denominator
+    rep = df[df.reported_in_table]
+    assert ((rep.pct_1 * 1000).round() - rep.pct_1 * 1000).abs().max() < 1e-6
+    # and the two columns agree row by row, not just in total
+    assert (rep.above_threshold == (rep.pct_1 >= rep.tau)).all()
+    assert ((rep.tier_b_label == "penalty_present") == (rep.pct_1 >= rep.tau)).all()
+
+
 def test_candidate_universe_is_the_full_surfaceome(df):
     assert df.gene.nunique() == 2801      # approved HGNC symbols, Phase 0b mapping

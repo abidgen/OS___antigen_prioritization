@@ -1,0 +1,12 @@
+patient	archive	inner_dirs	dir_matches_patient	n_members	n_mac_junk	n_real	mtx_rows	mtx_cols	nnz	n_features	n_barcodes	orientation_genes_x_cells	feature_columns	ok	note
+BC10	GSE152048_BC10.matrix.tar.gz	BC10	True	9	4	5	32864	17481	23966003	32864	17481	True	3	True	
+BC11	GSE152048_BC11.matrix.tar.gz	BC11	True	9	4	5	32864	13444	19558382	32864	13444	True	3	True	
+BC16	GSE152048_BC16.matrix.tar.gz	BC16	True	4	0	4	32864	10210	28398018	32864	10210	True	3	True	
+BC17	GSE152048_BC17.matrix.tar.gz	BC17	True	14	8	6	32864	4032	18686411	32864	4032	True	3	True	
+BC2	GSE152048_BC2.matrix.tar.gz	BC2	True	8	4	4	32864	5962	4588551	32864	5962	True	3	True	
+BC20	GSE152048_BC20.matrix.tar.gz	BC20	True	8	4	4	32864	11096	31714210	32864	11096	True	3	True	
+BC21	GSE152048_BC21.matrix.tar.gz	BC21	True	8	4	4	32864	6580	15047117	32864	6580	True	3	True	
+BC22	GSE152048_BC22.matrix.tar.gz	BC22	True	8	4	4	32864	9236	23200135	32864	9236	True	3	True	
+BC3	GSE152048_BC3.matrix.tar.gz	BC3	True	9	5	4	32864	8812	6325598	32864	8812	True	3	True	
+BC5	GSE152048_BC5.matrix.tar.gz	BC5	True	4	0	4	32864	22106	32744086	32864	22106	True	3	True	
+BC6	GSE152048_BC6.matrix.tar.gz	BC6	True	4	0	4	32864	21802	37297655	32864	21802	True	3	True	

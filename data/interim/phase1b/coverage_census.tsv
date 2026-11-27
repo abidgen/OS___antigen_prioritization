@@ -1,0 +1,4 @@
+decision	n_candidates	pct_of_denominator	denominator
+flagged	2314	82.61	2801
+insufficient_evidence	447	15.96	2801
+eligible_for_exploratory_ranking	40	1.43	2801

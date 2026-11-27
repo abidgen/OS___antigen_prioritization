@@ -1,0 +1,5 @@
+assay	reason
+SCT	normalized_derivative_of_RNA
+prediction.score.celltype.disco	label_transfer_prediction
+prediction.score.celltype.Stuart	label_transfer_prediction
+predicted_ADT_Stuart	imputed_protein_never_merged
