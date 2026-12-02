@@ -15,10 +15,13 @@ data/interim/phase0b/cite_annotated_metadata.tsv
 data/interim/phase0b/census_extract_plan_cells.parquet
 data/interim/census_extract/
 
-# Publisher PDFs / supplementary files kept locally for reading — not ours to redistribute
-GSE245108/
-GSE253355/
-Hanemaaijer_2026/
+# Publisher PDFs / supplementary files kept locally for reading — not ours to redistribute.
+# ANCHORED to the repo root (leading /): an unanchored "GSE245108/" also matches
+# data/raw/GSE245108/, which shadowed the ACCESS_LOG.txt / SHA256SUMS exceptions above and left
+# that dataset the only one in the project with no provenance record in Git.
+/GSE245108/
+/GSE253355/
+/Hanemaaijer_2026/
 
 # Tooling
 .claude/settings.local.json

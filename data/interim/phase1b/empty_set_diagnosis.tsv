@@ -1,0 +1,8 @@
+median_detection_fraction	eligible_for_exploratory_ranking	flagged	insufficient_evidence	pct_eligible
+~0	38	917	374	2.9
+0.001-0.01	1	497	3	0.2
+0.01-0.05	0	439	0	0.0
+0.05-0.10	1	179	0	0.6
+0.10-0.25	0	158	0	0.0
+0.25-0.50	0	61	0	0.0
+>=0.50	0	19	0	0.0

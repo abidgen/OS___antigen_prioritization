@@ -1,0 +1,1 @@
+2026-12-02T13:56:47-05:00	https://rest.uniprot.org/uniprotkb/stream?query=reviewed:true AND organism_id:9606&format=tsv&fields=accession,gene_primary,gene_names,ft_topo_dom,ft_transmem,ft_intramem,cc_subcellular_location,protein_existence,ft_lipid,ft_signal	uniprot_human_reviewed_topology.tsv

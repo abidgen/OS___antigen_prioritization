@@ -1,0 +1,10 @@
+gene	gate_decision	n_tierA_triggered	triggering_organs	malignant_detection_fraction	tumor_signal	paper_had_IHC
+FRMD6	not_in_surfaceome_universe		-		-	False
+ANKH	flagged	24.0	brain;heart;kidney;liver;lung	0.2403609515996718	moderate	True
+LRRC15	eligible_for_exploratory_ranking	0.0		0.0515106488360574	low	True
+PTH1R	flagged	15.0	brain;heart;kidney;liver;lung	0.3565932608118864	moderate	True
+MXRA8	flagged	14.0	brain;heart;kidney;liver;lung	0.6901260504201681	high_malignant	True
+CLMP	flagged	12.0	brain;heart;kidney;lung	0.2241742796907941	moderate	False
+MMP14	flagged	19.0	brain;heart;kidney;liver;lung	0.4862965565706254	moderate	True
+RHBDL2	flagged	13.0	brain	0.1644413211524947	moderate	True
+IFITM5	not_in_surfaceome_universe		-		-	False

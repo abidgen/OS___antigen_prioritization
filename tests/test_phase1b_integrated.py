@@ -371,3 +371,145 @@ def test_the_verifier_never_exits_zero_on_a_tree_it_did_not_check():
     assert "TUMOR_PHASE_MANIFEST.txt" in r.stdout, "the primary manifest must be checked"
     assert "34 verified | OK" in r.stdout, (
         "all 34 primary tumour-phase outputs must still verify exactly:\n" + r.stdout)
+
+
+def test_the_measured_candidate_universe_reconciles_and_excludes_gd2_proxies():
+    """Regression for a reporting error: the gene summary carries 2,803 rows -- the 2,801
+    surfaceome candidates PLUS the two GD2 synthesis-enzyme proxies, which have no liability
+    decision because they are never ranked against protein candidates. A crosstab against the
+    gate silently drops a NaN gate, so a binned table summed to 2,687 while the prose said
+    2,689 measured 'candidates'. The proxies must be excluded explicitly, not incidentally."""
+    import pandas as pd
+    g = pd.read_csv(need(IP / "tumor_full_feature_gene_summary.tsv"), sep="\t")
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t")
+
+    assert len(dec) == 2801 and dec.gene.nunique() == 2801
+    assert len(g) == 2803, "the summary should carry the 2,801 candidates plus the 2 GD2 proxies"
+
+    extra = sorted(set(g.gene) - set(dec.gene))
+    assert extra == ["B4GALNT1", "ST8SIA1"], (
+        f"only the GD2 proxies may lack a liability decision; found {extra}")
+
+    measured = g[g.in_cellranger_reference == True]                       # noqa: E712
+    cand = measured[measured.gene.isin(set(dec.gene))]
+    unmeasured = g[(g.in_cellranger_reference == False)                   # noqa: E712
+                   & g.gene.isin(set(dec.gene))]
+    assert len(cand) == 2687, len(cand)
+    assert len(unmeasured) == 114, len(unmeasured)
+    assert len(cand) + len(unmeasured) == 2801
+
+    # the proxies must never be counted as candidates, in either direction
+    assert not cand.gene.isin(["B4GALNT1", "ST8SIA1"]).any()
+
+    # and the diagnostic's two headline counts must hold on the candidate universe alone
+    assert int((cand.median_detection_fraction >= 0.10).sum()) == 238
+    assert int((cand.median_detection_fraction >= 0.50).sum()) == 19
+    # every candidate clearing the moderate floor is gate-flagged: that IS the finding
+    gate = dec.set_index("gene").decision
+    clearing = cand[cand.median_detection_fraction >= 0.10].gene.map(gate)
+    assert (clearing == "flagged").all(), (
+        "a non-flagged candidate clears the moderate floor: the empty-set diagnosis changed")
+
+
+def test_the_external_signature_comparison_holds():
+    """The README's strongest claim is that an independently published nine-gene osteosarcoma
+    surface-target signature is largely removed by this pilot's Tier A gate. Pin it, so the
+    claim cannot drift away from the evidence table it rests on.
+
+    Source: Moquin-Beaudry et al., Nat Commun 2026, doi:10.1038/s41467-026-74603-x (GSE293065).
+    Gene symbols only; none of that study's data is ingested here."""
+    import pandas as pd
+    nine = ["FRMD6", "ANKH", "LRRC15", "PTH1R", "MXRA8", "CLMP", "MMP14", "RHBDL2", "IFITM5"]
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t").set_index("gene")
+    g = pd.read_csv(need(IP / "tumor_full_feature_gene_summary.tsv"), sep="\t").set_index("gene")
+
+    present = [x for x in nine if x in dec.index]
+    assert len(present) == 7, f"expected 7 of the 9 in the surfaceome universe, got {present}"
+    assert set(nine) - set(present) == {"FRMD6", "IFITM5"}
+
+    states = dec.loc[present, "decision"]
+    assert (states == "flagged").sum() == 6
+    assert states.loc["LRRC15"] == "eligible_for_exploratory_ranking"
+    assert int(dec.loc["ANKH", "n_triggering"]) == 24, "ANKH must trigger every assayed compartment"
+    assert int(dec.loc["LRRC15", "n_triggering"]) == 0
+
+    # the point of the comparison: these are not low-expression misses, they clear the floor
+    flagged = [x for x in present if states.loc[x] == "flagged"]
+    assert (g.loc[flagged, "median_detection_fraction"] >= 0.10).all(), (
+        "the comparison's force depends on these clearing the tumour floor and being flagged "
+        "anyway")
+
+
+def test_the_two_source_hsc_production_rule_was_exercised_and_only_shrinks():
+    """The pilot cleared all 40 on one source under an approved provisional bound. The approved
+    two-source production rule must be evaluable, must never emit the pilot's provisional state,
+    and must never GROW the cleared set -- its table has no path that upgrades a non-clearing
+    combination."""
+    import pandas as pd
+    t = pd.read_csv(need(IP / "hsc_production_decision.tsv"), sep="\t")
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t")
+    assert len(t) == 2801
+
+    assert (t.floor_applied == 5).all(), "production applies 5 qualified donors per source"
+    assert not (t.production_hsc_decision == "cleared_provisional").any(), (
+        "the pilot's provisional state must not leak into a production decision")
+    assert set(t.production_hsc_decision) <= {"cleared", "flagged", "insufficient_evidence"}
+
+    # a positive in EITHER source flags; clearance needs both negative_adequate
+    pos = t[(t.atlas_state == "positive") | (t.gse245108_state == "positive")]
+    assert (pos.production_hsc_decision == "flagged").all()
+    cl = t[t.production_hsc_decision == "cleared"]
+    assert (cl.atlas_state == "negative_adequate").all()
+    assert (cl.gse245108_state == "negative_adequate").all()
+
+    # unmeasured is never an implied zero
+    un = t[t.atlas_state == "unmeasured"]
+    assert (un.production_hsc_decision == "insufficient_evidence").all()
+
+    # the second source must actually discriminate, or the rule is ceremonial
+    newly = t[(t.atlas_state == "negative_adequate") & (t.gse245108_state == "positive")]
+    assert len(newly) == 126, len(newly)
+
+    # the 40 gate survivors all clear, and the set did not grow
+    e40 = set(dec.loc[dec.decision == "eligible_for_exploratory_ranking", "gene"])
+    f = t[t.gene.isin(e40)]
+    assert len(f) == 40
+    assert (f.production_hsc_decision == "cleared").all()
+    assert e40.isdisjoint(set(newly.gene)), "no gate survivor may be among the newly flagged"
+
+
+def test_topology_is_evidence_not_a_gate_and_gpi_anchors_are_handled():
+    """Extracellular accessibility became an evidence state. Two things must not regress:
+    a GPI-anchored protein must not be called non-extracellular (ALPL, this project's own
+    benchmark, has no transmembrane TOPO_DOM), and an inferred annotation must not be reported
+    as if it were experimental."""
+    import pandas as pd
+    t = pd.read_csv(need(IP / "candidate_topology_evidence.tsv"), sep="\t")
+    assert len(t) == 2801
+
+    # GPI case: a TOPO_DOM-only rule would get these wrong
+    for g in ("ALPL", "FOLR1"):
+        r = t[t.gene == g].iloc[0]
+        assert r.topology_state == "extracellular_gpi_anchored", (g, r.topology_state)
+        assert bool(r.is_gpi_anchored) is True
+
+    # the experimental/inferred split must be kept, not collapsed to a boolean
+    ann = t[t.topology_state == "extracellular_domain_annotated"]
+    assert set(ann.evidence_basis.dropna()) <= {"experimental", "inferred_sequence_model"}
+    assert (ann.evidence_basis == "inferred_sequence_model").sum() > \
+           (ann.evidence_basis == "experimental").sum(), (
+        "most membrane topology is predicted; if this flips, re-read the annotation basis")
+
+    # unavailable stays absent evidence
+    assert "unavailable_no_reviewed_uniprot_entry" in set(t.topology_state)
+
+    # the structural finding about the gate survivors
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t")
+    e40 = set(dec.loc[dec.decision == "eligible_for_exploratory_ranking", "gene"])
+    f = t[t.gene.isin(e40)]
+    assert len(f) == 40
+    small = f[f.max_ectodomain_residues.notna() & (f.max_ectodomain_residues < 50)]
+    assert len(small) == 14, len(small)
+    assert "CCKAR" in set(small.gene), (
+        "CCKAR meets the tumour detection threshold AND has a tiny ectodomain: that combination "
+        "is the point of this evidence layer")

@@ -504,7 +504,23 @@ unsafety.
    age-appropriate reference does deliver this directly. It replaces the elderly-OA femoral-head
    comparator whose direction of bias cuts against safety, and it is the only
    way to assess a bone-lineage antigen against the tissue osteosarcoma actually arises from.
-   This use is well founded.
+   This use is well founded — **but it is conditional on sampling, not on donor age.** Pediatric
+   age alone does not establish coverage of the growing metaphysis or growth plate; the pediatric
+   marrow atlas already demonstrates the two coming apart, since it is age-matched and still does
+   not cover the site of origin. A candidate dataset is therefore screened on **anatomy first**,
+   in this order, before anything else about it is considered:
+
+   1. **Anatomical site sampled** — does the dissection include the metaphysis or physis, or only
+      diaphysis, epiphysis, marrow aspirate or articular surface?
+   2. **Cell populations recovered** — are growth-plate chondrocytes (resting/proliferative/
+      hypertrophic zones) and metaphyseal osteoblasts actually present and annotated, at counts
+      that can carry a detection-fraction denominator, or are they lost to dissociation?
+   3. **Skeletal maturity** — open physis at collection, which is what "growing" means here, and
+      is not implied by chronological age.
+   4. Only then: donor count, protocol compatibility, licence and access terms.
+
+   A dataset failing (1) or (2) does not improve site-of-origin coverage whatever its donor ages,
+   and should not be acquired on that justification.
 
    **(b) An external non-malignant mesenchymal comparator for the localization estimand.** This
    use is **weaker than previously stated here.** The defect in the estimand is that the
