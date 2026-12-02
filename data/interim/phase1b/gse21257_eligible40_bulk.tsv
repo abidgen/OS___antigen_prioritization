@@ -1,0 +1,41 @@
+gene	is_surfaceome_candidate	is_liability_eligible	is_benchmark	is_gd2_proxy	is_stromal_control	is_liability_control	n_probes	bulk_state	median_log2_max_probe	min_log2	max_log2	median_log2_mean_probe	n_detected_primary	prevalence_primary	majority_detected_primary	n_detected_sensitivity_low	prevalence_sensitivity_low	majority_detected_sensitivity_low	n_detected_sensitivity_high	prevalence_sensitivity_high	majority_detected_sensitivity_high	n_detected_mean_probe_policy	prevalence_mean_probe_policy	n_samples	n_detected	prevalence	majority_detected
+CLRN1	True	True	False	False	False	False	3	measured	8.275094331	7.98251366	8.549882386	7.5433922703333325	53.0	1.0	True	53.0	1.0	True	0.0	0.0	False	0.0	0.0	53	53	1.0	True
+LRRC15	True	True	True	False	False	False	1	measured	9.82722965	7.812102423	11.19783001	9.82722965	52.0	0.9811320754716981	True	53.0	1.0	True	33.0	0.6226415094339622	True	52.0	0.9811320754716981	53	52	0.9811320754716981	True
+OR52N2	True	True	False	False	False	False	1	measured	7.628954911	7.408444284	8.261430717	7.628954911	4.0	0.07547169811320754	False	53.0	1.0	True	0.0	0.0	False	4.0	0.07547169811320754	53	4	0.07547169811320754	False
+GALR2	True	True	False	False	False	False	1	measured	7.227540339	7.101851154	10.12912428	7.227540339	4.0	0.07547169811320754	False	14.0	0.2641509433962264	False	3.0	0.05660377358490566	False	4.0	0.07547169811320754	53	4	0.07547169811320754	False
+FCRL5	True	True	False	False	False	False	1	measured	7.316363426	7.212171386	8.85756199	7.316363426	1.0	0.018867924528301886	False	23.0	0.4339622641509434	False	0.0	0.0	False	1.0	0.018867924528301886	53	1	0.018867924528301886	False
+ZACN	True	True	False	False	False	False	1	measured	7.497251251	7.390989508	8.015736421	7.497251251	1.0	0.018867924528301886	False	53.0	1.0	True	0.0	0.0	False	1.0	0.018867924528301886	53	1	0.018867924528301886	False
+ADRB3	True	True	False	False	False	False	1	measured	7.221475498	7.144795145	7.365153133	7.221475498	0.0	0.0	False	1.0	0.018867924528301886	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+ATP4B	True	True	False	False	False	False	4	measured	7.296036972	7.207385615	7.580279899	7.2081491935	0.0	0.0	False	17.0	0.32075471698113206	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+AMIGO3	True	True	False	False	False	False	1	measured	7.226463593	7.133383467	7.575507128	7.226463593	0.0	0.0	False	6.0	0.11320754716981132	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+CHRNA9	True	True	False	False	False	False	1	measured	7.243034031	7.13615585	7.36439639	7.243034031	0.0	0.0	False	5.0	0.09433962264150944	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+CCKAR	True	True	False	False	False	False	1	measured	7.230788516	7.142366699	7.790470344	7.230788516	0.0	0.0	False	6.0	0.11320754716981132	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+FCRL4	True	True	False	False	False	False	1	measured	7.183112218	7.098169224	7.287438112	7.183112218	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+DSG4	True	True	False	False	False	False	1	measured	7.247266008	7.177952843	7.35988049	7.247266008	0.0	0.0	False	5.0	0.09433962264150944	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+GABRR3	True	True	False	False	False	False	1	measured	7.203399211	7.127707596	7.35125131	7.203399211	0.0	0.0	False	2.0	0.03773584905660377	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+GALR3	True	True	False	False	False	False	1	measured	7.296300961	7.211955274	7.674774215	7.296300961	0.0	0.0	False	18.0	0.33962264150943394	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+GFRA4	True	True	False	False	False	False	2	measured	7.41479315	7.253988888	7.701507701	7.290266916	0.0	0.0	False	49.0	0.9245283018867925	True	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+CHRND	True	True	False	False	False	False	1	measured	7.255994851	7.132924124	7.399995933	7.255994851	0.0	0.0	False	9.0	0.16981132075471697	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+CEACAM7	True	True	False	False	False	False	1	measured	7.208675173	7.118957513	7.402982959	7.208675173	0.0	0.0	False	4.0	0.07547169811320754	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+CCR8	True	True	False	False	False	False	1	measured	7.122950562	7.041257287	7.209568153	7.122950562	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+KCNG4	True	True	False	False	False	False	2	measured	7.249335451	7.193634731	7.498384986	7.235603941	0.0	0.0	False	6.0	0.11320754716981132	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+IL9R	True	True	False	False	False	False	3	measured	7.364225923	7.264928242	7.813010565	7.2581406353333335	0.0	0.0	False	41.0	0.7735849056603774	True	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+GHSR	True	True	False	False	False	False	2	measured	7.314263717	7.221038433	7.520932731	7.2906189040000005	0.0	0.0	False	22.0	0.41509433962264153	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+KIR3DL1	True	True	False	False	False	False	1	measured	7.286287035	7.198936826	7.696684047	7.286287035	0.0	0.0	False	11.0	0.20754716981132076	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+MC2R	True	True	False	False	False	False	1	measured	7.312093687	7.245200843	7.801969021	7.312093687	0.0	0.0	False	23.0	0.4339622641509434	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+MTNR1B	True	True	False	False	False	False	1	measured	7.294100872	7.193361064	7.413323634	7.294100872	0.0	0.0	False	14.0	0.2641509433962264	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+OTOP2	True	True	False	False	False	False	1	measured	7.167129218	7.121890215	7.250488516	7.167129218	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+KCNK18	True	True	False	False	False	False	1	measured	7.206462577	7.149647794	7.309932571	7.206462577	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+PRSS41	True	True	False	False	False	False	1	measured	7.223541868	7.145544895	7.400391131	7.223541868	0.0	0.0	False	5.0	0.09433962264150944	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+RHO	True	True	False	False	False	False	1	measured	7.172779652	7.067473464	7.226323359	7.172779652	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+SPAM1	True	True	False	False	False	False	2	measured	7.187429086	7.119415649	7.360486961	7.1669555005	0.0	0.0	False	2.0	0.03773584905660377	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+RXFP2	True	True	False	False	False	False	1	measured	7.241842754	7.181907778	7.429538854	7.241842754	0.0	0.0	False	4.0	0.07547169811320754	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+TAS1R2	True	True	False	False	False	False	2	measured	7.212783405	7.141814542	7.339723568	7.1967759185	0.0	0.0	False	4.0	0.07547169811320754	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+TAS2R8	True	True	False	False	False	False	1	measured	7.177142092	7.105991394	7.341641306	7.177142092	0.0	0.0	False	1.0	0.018867924528301886	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+TAS2R9	True	True	False	False	False	False	1	measured	7.184769437	7.110368848	7.269295904	7.184769437	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+TMPRSS11B	True	True	False	False	False	False	1	measured	7.160309628	7.089564261	7.225176836	7.160309628	0.0	0.0	False	0.0	0.0	False	0.0	0.0	False	0.0	0.0	53	0	0.0	False
+CLRN2	True	True	False	False	False	False	0	unmapped_on_gpl10295																0	0		False
+ERVV-2	True	True	False	False	False	False	0	unmapped_on_gpl10295																0	0		False
+GPR33	True	True	False	False	False	False	0	unmapped_on_gpl10295																0	0		False
+IZUMO3	True	True	False	False	False	False	0	unmapped_on_gpl10295																0	0		False
+KLRF2	True	True	False	False	False	False	0	unmapped_on_gpl10295																0	0		False

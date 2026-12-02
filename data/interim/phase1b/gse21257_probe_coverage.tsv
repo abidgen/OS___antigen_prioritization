@@ -1,0 +1,6 @@
+mapping_status	n_probes	n_on_array	n_genes
+alias_resolved	5761	5761	4689
+ambiguous_multi_symbol	3	3	0
+exact	17480	17480	13621
+unmapped_no_symbol	18152	18152	0
+unmapped_symbol_not_in_hgnc	7305	7305	0

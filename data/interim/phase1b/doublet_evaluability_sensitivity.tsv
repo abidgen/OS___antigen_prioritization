@@ -1,0 +1,12 @@
+patient	indeterminate_primary	malignant_primary	non_malignant_primary	n_total_primary	evaluable_primary	pct_indeterminate_primary	indeterminate_after_exclusion	malignant_after_exclusion	non_malignant_after_exclusion	n_total_after_exclusion	evaluable_after_exclusion	pct_indeterminate_after_exclusion
+BC10	1275	87	10425	11787	True	10.82	1158	82	9430	10670	True	10.85
+BC11	4465	5247	712	10424	True	42.83	3894	4952	659	9505	True	40.97
+BC16	1072	2438	4733	8243	True	13.0	981	2386	4099	7466	True	13.14
+BC17	45	3070	303	3418	True	1.32	37	2954	300	3291	True	1.12
+BC2	1363	362	3184	4909	True	27.77	1222	358	2990	4570	True	26.74
+BC20	1350	6057	784	8191	True	16.48	1276	5675	765	7716	True	16.54
+BC21	1045	311	4096	5452	True	19.17	967	306	3836	5109	True	18.93
+BC22	2497	2698	2400	7595	True	32.88	2384	2475	2311	7170	True	33.25
+BC3	668	1904	4420	6992	True	9.55	624	1862	4060	6546	True	9.53
+BC5	2372	7538	6169	16079	True	14.75	1985	6712	5795	14492	True	13.7
+BC6	7904	1423	6590	15917	True	49.66	6861	1403	6327	14591	True	47.02

@@ -1,0 +1,286 @@
+adt_feature	target	hgnc_symbols	mapping_status	mapping_source_note	panel	is_isotype	n_genes	in_surfaceome	surfaceome_genes
+Hu.CD101	CD101	CD101	exact	hgnc_cd	pediatric_atlas	False	1	True	CD101
+Hu.CD103	CD103	ITGAE	exact	hgnc_cd	pediatric_atlas	False	1	True	ITGAE
+Hu.CD105_43A3	CD105	ENG	exact	hgnc_cd	pediatric_atlas	False	1	True	ENG
+Hu.CD107a	CD107a	LAMP1	exact	override	pediatric_atlas	False	1	True	LAMP1
+Hu.CD112	CD112	NECTIN2	exact	hgnc_cd	pediatric_atlas	False	1	True	NECTIN2
+Hu.CD115	CD115	CSF1R	exact	hgnc_cd	pediatric_atlas	False	1	True	CSF1R
+Hu.CD119	CD119	IFNGR1	exact	hgnc_cd	pediatric_atlas	False	1	True	IFNGR1
+Hu.CD11a	CD11a	ITGAL	exact	override	pediatric_atlas	False	1	True	ITGAL
+Hu.CD11b	CD11b	ITGAM	exact	override	pediatric_atlas	False	1	True	ITGAM
+Hu.CD11c	CD11c	ITGAX	exact	override	pediatric_atlas	False	1	True	ITGAX
+Hu.CD122	CD122	IL2RB	exact	hgnc_cd	pediatric_atlas	False	1	True	IL2RB
+Hu.CD123	CD123	IL3RA	exact	hgnc_cd	pediatric_atlas	False	1	True	IL3RA
+Hu.CD124	CD124	IL4R	exact	hgnc_cd	pediatric_atlas	False	1	True	IL4R
+Hu.CD127	CD127	IL7R	exact	hgnc_cd	pediatric_atlas	False	1	True	IL7R
+Hu.CD13	CD13	ANPEP	exact	hgnc_cd	pediatric_atlas	False	1	True	ANPEP
+Hu.CD134	CD134	TNFRSF4	exact	hgnc_cd	pediatric_atlas	False	1	True	TNFRSF4
+Hu.CD137	CD137	TNFRSF9	exact	hgnc_cd	pediatric_atlas	False	1	True	TNFRSF9
+Hu.CD141	CD141	THBD	exact	hgnc_cd	pediatric_atlas	False	1	True	THBD
+Hu.CD142	CD142	F3	exact	hgnc_cd	pediatric_atlas	False	1	True	F3
+Hu.CD146	CD146	MCAM	exact	hgnc_cd	pediatric_atlas	False	1	True	MCAM
+Hu.CD14_M5E2	CD14	CD14	exact	hgnc_cd	pediatric_atlas	False	1	True	CD14
+Hu.CD152	CD152	CTLA4	exact	hgnc_cd	pediatric_atlas	False	1	True	CTLA4
+Hu.CD154	CD154	CD40LG	exact	hgnc_cd	pediatric_atlas	False	1	True	CD40LG
+Hu.CD155	CD155	PVR	exact	hgnc_cd	pediatric_atlas	False	1	True	PVR
+Hu.CD158	CD158	KIR2DL1|KIR2DS1|KIR2DS3|KIR2DS5	multi_gene	override; KIR2DL1/S1/S3/S5 family antibody	pediatric_atlas	False	1	False	
+Hu.CD158b	CD158b	KIR2DL2|KIR2DL3|KIR2DS2	multi_gene	override; KIR2DL2/L3/S2	pediatric_atlas	False	1	False	
+Hu.CD158e1	CD158e1	KIR3DL1	exact	override	pediatric_atlas	False	1	True	KIR3DL1
+Hu.CD16	CD16	FCGR3A|FCGR3B	multi_gene	override; CD16a/b not distinguished	pediatric_atlas	False	1	False	
+Hu.CD161	CD161	KLRB1	exact	hgnc_cd	pediatric_atlas	False	1	True	KLRB1
+Hu.CD162	CD162	SELPLG	exact	hgnc_cd	pediatric_atlas	False	1	True	SELPLG
+Hu.CD163	CD163	CD163	exact	hgnc_cd	pediatric_atlas	False	1	True	CD163
+Hu.CD169	CD169	SIGLEC1	exact	hgnc_cd	pediatric_atlas	False	1	True	SIGLEC1
+Hu.CD172a	CD172a	SIRPA	exact	override	pediatric_atlas	False	1	True	SIRPA
+Hu.CD18	CD18	ITGB2	exact	hgnc_cd	pediatric_atlas	False	1	True	ITGB2
+Hu.CD185	CD185	CXCR5	exact	hgnc_cd	pediatric_atlas	False	1	True	CXCR5
+Hu.CD19	CD19	CD19	exact	hgnc_cd	pediatric_atlas	False	1	True	CD19
+Hu.CD192	CD192	CCR2	exact	hgnc_cd	pediatric_atlas	False	1	True	CCR2
+Hu.CD194	CD194	CCR4	exact	hgnc_cd	pediatric_atlas	False	1	True	CCR4
+Hu.CD195	CD195	CCR5	exact	hgnc_cd	pediatric_atlas	False	1	True	CCR5
+Hu.CD196	CD196	CCR6	exact	hgnc_cd	pediatric_atlas	False	1	True	CCR6
+Hu.CD1c	CD1c	CD1C	exact	override	pediatric_atlas	False	1	True	CD1C
+Hu.CD1d	CD1d	CD1D	exact	override	pediatric_atlas	False	1	True	CD1D
+Hu.CD2	CD2	CD2	exact	hgnc_cd	pediatric_atlas	False	1	True	CD2
+Hu.CD201	CD201	PROCR	exact	hgnc_cd	pediatric_atlas	False	1	True	PROCR
+Hu.CD20_2H7	CD20	MS4A1	exact	hgnc_cd	pediatric_atlas	False	1	True	MS4A1
+Hu.CD21	CD21	CR2	exact	hgnc_cd	pediatric_atlas	False	1	True	CR2
+Hu.CD22	CD22	CD22	exact	hgnc_cd	pediatric_atlas	False	1	True	CD22
+Hu.CD223	CD223	LAG3	exact	hgnc_cd	pediatric_atlas	False	1	True	LAG3
+Hu.CD224	CD224	GGT1	exact	hgnc_cd	pediatric_atlas	False	1	True	GGT1
+Hu.CD226_11A8	CD226	CD226	exact	hgnc_cd	pediatric_atlas	False	1	True	CD226
+Hu.CD23	CD23	FCER2	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD24	CD24	CD24	exact	hgnc_cd	pediatric_atlas	False	1	True	CD24
+Hu.CD244	CD244	CD244	exact	hgnc_cd	pediatric_atlas	False	1	True	CD244
+Hu.CD25	CD25	IL2RA	exact	hgnc_cd	pediatric_atlas	False	1	True	IL2RA
+Hu.CD26	CD26	DPP4	exact	hgnc_cd	pediatric_atlas	False	1	True	DPP4
+Hu.CD268	CD268	TNFRSF13C	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD27	CD27	CD27	exact	hgnc_cd	pediatric_atlas	False	1	True	CD27
+Hu.CD270	CD270	TNFRSF14	exact	hgnc_cd	pediatric_atlas	False	1	True	TNFRSF14
+Hu.CD271	CD271	NGFR	exact	hgnc_cd	pediatric_atlas	False	1	True	NGFR
+Hu.CD272	CD272	BTLA	exact	hgnc_cd	pediatric_atlas	False	1	True	BTLA
+Hu.CD274	CD274	CD274	exact	hgnc_cd	pediatric_atlas	False	1	True	CD274
+Hu.CD279	CD279	PDCD1	exact	hgnc_cd	pediatric_atlas	False	1	True	PDCD1
+Hu.CD28	CD28	CD28	exact	hgnc_cd	pediatric_atlas	False	1	True	CD28
+Hu.CD29	CD29	ITGB1	exact	hgnc_cd	pediatric_atlas	False	1	True	ITGB1
+Hu.CD303	CD303	CLEC4C	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD304	CD304	NRP1	exact	hgnc_cd	pediatric_atlas	False	1	True	NRP1
+Hu.CD31	CD31	PECAM1	exact	hgnc_cd	pediatric_atlas	False	1	True	PECAM1
+Hu.CD314	CD314	KLRK1	exact	hgnc_cd	pediatric_atlas	False	1	True	KLRK1
+Hu.CD319	CD319	SLAMF7	exact	hgnc_cd	pediatric_atlas	False	1	True	SLAMF7
+Hu.CD32	CD32	FCGR2A|FCGR2B|FCGR2C	multi_gene	override; CD32 a/b/c not distinguished	pediatric_atlas	False	1	False	
+Hu.CD328	CD328	SIGLEC7	exact	override	pediatric_atlas	False	1	True	SIGLEC7
+Hu.CD33	CD33	CD33	exact	hgnc_cd	pediatric_atlas	False	1	True	CD33
+Hu.CD335	CD335	NCR1	exact	hgnc_cd	pediatric_atlas	False	1	True	NCR1
+Hu.CD34	CD34	CD34	exact	hgnc_cd	pediatric_atlas	False	1	True	CD34
+Hu.CD35	CD35	CR1	exact	hgnc_cd	pediatric_atlas	False	1	True	CR1
+Hu.CD352	CD352	SLAMF6	exact	override	pediatric_atlas	False	1	True	SLAMF6
+Hu.CD36	CD36	CD36	exact	hgnc_cd	pediatric_atlas	False	1	True	CD36
+Hu.CD38_HIT2	CD38	CD38	exact	hgnc_cd	pediatric_atlas	False	1	True	CD38
+Hu.CD39	CD39	ENTPD1	exact	hgnc_cd	pediatric_atlas	False	1	True	ENTPD1
+Hu.CD3_UCHT1	CD3	CD3E	exact	override; clone UCHT1 binds CD3 epsilon	pediatric_atlas	False	1	False	
+Hu.CD40	CD40	CD40	exact	hgnc_cd	pediatric_atlas	False	1	True	CD40
+Hu.CD41	CD41	ITGA2B	exact	hgnc_cd	pediatric_atlas	False	1	True	ITGA2B
+Hu.CD42b	CD42b	GP1BA	exact	hgnc_cd	pediatric_atlas	False	1	True	GP1BA
+Hu.CD45RA	CD45RA	PTPRC	isoform_specific	override; CD45RA isoform of PTPRC	pediatric_atlas	False	1	True	PTPRC
+Hu.CD45RO	CD45RO	PTPRC	isoform_specific	override; CD45RO isoform of PTPRC	pediatric_atlas	False	1	True	PTPRC
+Hu.CD45_HI30	CD45	PTPRC	exact	override; pan-CD45 clone HI30	pediatric_atlas	False	1	True	PTPRC
+Hu.CD47	CD47	CD47	exact	hgnc_cd	pediatric_atlas	False	1	True	CD47
+Hu.CD48	CD48	CD48	exact	hgnc_cd	pediatric_atlas	False	1	True	CD48
+Hu.CD49a	CD49a	ITGA1	exact	override	pediatric_atlas	False	1	True	ITGA1
+Hu.CD49b	CD49b	ITGA2	exact	override	pediatric_atlas	False	1	True	ITGA2
+Hu.CD49d	CD49d	ITGA4	exact	override	pediatric_atlas	False	1	True	ITGA4
+Hu.CD4_RPA.T4	CD4	CD4	exact	override	pediatric_atlas	False	1	True	CD4
+Hu.CD5	CD5	CD5	exact	hgnc_cd	pediatric_atlas	False	1	True	CD5
+Hu.CD52	CD52	CD52	exact	hgnc_cd	pediatric_atlas	False	1	True	CD52
+Hu.CD54	CD54	ICAM1	exact	hgnc_cd	pediatric_atlas	False	1	True	ICAM1
+Hu.CD56	CD56	NCAM1	exact	hgnc_cd	pediatric_atlas	False	1	True	NCAM1
+Hu.CD57	CD57	B3GAT1	glycan_epitope	override; HNK-1 carbohydrate; B3GAT1 is the synthase	pediatric_atlas	False	1	False	
+Hu.CD58	CD58	CD58	exact	hgnc_cd	pediatric_atlas	False	1	True	CD58
+Hu.CD62L	CD62L	SELL	exact	override	pediatric_atlas	False	1	True	SELL
+Hu.CD62P	CD62P	SELP	exact	override	pediatric_atlas	False	1	True	SELP
+Hu.CD63	CD63	CD63	exact	hgnc_cd	pediatric_atlas	False	1	True	CD63
+Hu.CD64	CD64	FCGR1A	exact	override; FCGR1A; FCGR1B transcript exists but CD64 = FcgRIa	pediatric_atlas	False	1	True	FCGR1A
+Hu.CD69	CD69	CD69	exact	hgnc_cd	pediatric_atlas	False	1	True	CD69
+Hu.CD7	CD7	CD7	exact	hgnc_cd	pediatric_atlas	False	1	True	CD7
+Hu.CD71	CD71	TFRC	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD72	CD72	CD72	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD73	CD73	NT5E	exact	hgnc_cd	pediatric_atlas	False	1	True	NT5E
+Hu.CD79b	CD79b	CD79B	exact	override	pediatric_atlas	False	1	True	CD79B
+Hu.CD8	CD8	CD8A|CD8B	multi_gene	override; CD8 antibody; alpha/beta chain not stated	pediatric_atlas	False	1	False	
+Hu.CD81	CD81	CD81	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD82	CD82	CD82	exact	hgnc_cd	pediatric_atlas	False	1	True	CD82
+Hu.CD83	CD83	CD83	exact	hgnc_cd	pediatric_atlas	False	1	True	CD83
+Hu.CD85j	CD85j	LILRB1	exact	override	pediatric_atlas	False	1	True	LILRB1
+Hu.CD86	CD86	CD86	exact	hgnc_cd	pediatric_atlas	False	1	True	CD86
+Hu.CD88	CD88	C5AR1	exact	hgnc_cd	pediatric_atlas	False	1	True	C5AR1
+Hu.CD9	CD9	CD9	exact	hgnc_cd	pediatric_atlas	False	1	True	CD9
+Hu.CD90	CD90	THY1	exact	hgnc_cd	pediatric_atlas	False	1	True	THY1
+Hu.CD93	CD93	CD93	exact	hgnc_cd	pediatric_atlas	False	1	True	CD93
+Hu.CD94	CD94	KLRD1	exact	hgnc_cd	pediatric_atlas	False	1	False	
+Hu.CD95	CD95	FAS	exact	hgnc_cd	pediatric_atlas	False	1	True	FAS
+Hu.CX3CR1	CX3CR1	CX3CR1	exact	hgnc_symbol	pediatric_atlas	False	1	True	CX3CR1
+Hu.FceRIa	FceRIa	FCER1A	exact	override	pediatric_atlas	False	1	True	FCER1A
+Hu.HLA.ABC	HLA.ABC	HLA-A|HLA-B|HLA-C	multi_gene	override; pan class I	pediatric_atlas	False	1	False	
+Hu.HLA.DR	HLA.DR	HLA-DRA|HLA-DRB1|HLA-DRB3|HLA-DRB4|HLA-DRB5	multi_gene	override; HLA-DR alpha/beta	pediatric_atlas	False	1	False	
+Hu.HLA.E	HLA.E	HLA-E	exact	override	pediatric_atlas	False	1	True	HLA-E
+Hu.IgD	IgD	IGHD	complex	override; BCR isotype	pediatric_atlas	False	1	False	
+Hu.IgM	IgM	IGHM	complex	override; BCR isotype	pediatric_atlas	False	1	False	
+Hu.KLRG1	KLRG1	KLRG1	exact	hgnc_symbol	pediatric_atlas	False	1	True	KLRG1
+Hu.LOX.1	LOX.1	OLR1	exact	override; LOX-1	pediatric_atlas	False	1	True	OLR1
+Hu.Podoplanin	Podoplanin	PDPN	exact	override	pediatric_atlas	False	1	False	
+Hu.TCR.AB	TCR.AB		complex	override; TCR alpha/beta, rearranged	pediatric_atlas	False	0	False	
+Hu.TCR.Va7.2	TCR.Va7.2	TRAV1-2	complex	override; TCR V segment, rearranged	pediatric_atlas	False	1	False	
+Hu.TCR.Vd2	TCR.Vd2	TRDV2	complex	override; TCR V segment, rearranged	pediatric_atlas	False	1	False	
+Hu.TIGIT	TIGIT	TIGIT	exact	hgnc_symbol	pediatric_atlas	False	1	True	TIGIT
+HuMs.CD44	CD44	CD44	exact	hgnc_symbol	pediatric_atlas	False	1	True	CD44
+HuMs.CD49f	CD49f	ITGA6	exact	override	pediatric_atlas	False	1	True	ITGA6
+HuMs.integrin.b7	integrin.b7	ITGB7	exact	override	pediatric_atlas	False	1	True	ITGB7
+HuMsRt.CD278	CD278	ICOS	exact	hgnc_cd	pediatric_atlas	False	1	True	ICOS
+Isotype_MOPC.173			control	isotype control	pediatric_atlas	True	0	False	
+Isotype_MOPC.21			control	isotype control	pediatric_atlas	True	0	False	
+Isotype_MPC.11			control	isotype control	pediatric_atlas	True	0	False	
+Isotype_RTK2071			control	isotype control	pediatric_atlas	True	0	False	
+Isotype_RTK2758			control	isotype control	pediatric_atlas	True	0	False	
+Isotype_RTK4530			control	isotype control	pediatric_atlas	True	0	False	
+CD230	CD230	PRNP	exact	hgnc_cd	gse245108	False	1	True	PRNP
+Hu.C5L2	C5L2	C5AR2	exact	override; C5a receptor 2 (C5L2)	gse245108	False	1	True	C5AR2
+Hu.CD10	CD10	MME	exact	hgnc_cd	gse245108	False	1	True	MME
+Hu.CD101	CD101	CD101	exact	hgnc_cd	gse245108	False	1	True	CD101
+Hu.CD102	CD102	ICAM2	exact	hgnc_cd	gse245108	False	1	True	ICAM2
+Hu.CD103	CD103	ITGAE	exact	hgnc_cd	gse245108	False	1	True	ITGAE
+Hu.CD105_43A3	CD105	ENG	exact	hgnc_cd	gse245108	False	1	True	ENG
+Hu.CD106	CD106	VCAM1	exact	hgnc_cd	gse245108	False	1	True	VCAM1
+Hu.CD109	CD109	CD109	exact	hgnc_cd	gse245108	False	1	True	CD109
+Hu.CD110	CD110	MPL	exact	hgnc_cd	gse245108	False	1	True	MPL
+Hu.CD112	CD112	NECTIN2	exact	hgnc_cd	gse245108	False	1	True	NECTIN2
+Hu.CD115	CD115	CSF1R	exact	hgnc_cd	gse245108	False	1	True	CSF1R
+Hu.CD116	CD116	CSF2RA	exact	hgnc_cd	gse245108	False	1	True	CSF2RA
+Hu.CD117	CD117	KIT	exact	hgnc_cd	gse245108	False	1	True	KIT
+Hu.CD119	CD119	IFNGR1	exact	hgnc_cd	gse245108	False	1	True	IFNGR1
+Hu.CD11a	CD11a	ITGAL	exact	override	gse245108	False	1	True	ITGAL
+Hu.CD11b	CD11b	ITGAM	exact	override	gse245108	False	1	True	ITGAM
+Hu.CD11c	CD11c	ITGAX	exact	override	gse245108	False	1	True	ITGAX
+Hu.CD123	CD123	IL3RA	exact	hgnc_cd	gse245108	False	1	True	IL3RA
+Hu.CD127	CD127	IL7R	exact	hgnc_cd	gse245108	False	1	True	IL7R
+Hu.CD13	CD13	ANPEP	exact	hgnc_cd	gse245108	False	1	True	ANPEP
+Hu.CD133_S16016B	CD133	PROM1	exact	hgnc_cd	gse245108	False	1	True	PROM1
+Hu.CD135	CD135	FLT3	exact	hgnc_cd	gse245108	False	1	True	FLT3
+Hu.CD138_DL.101	CD138	SDC1	exact	hgnc_cd	gse245108	False	1	True	SDC1
+Hu.CD140b	CD140b	PDGFRB	exact	hgnc_cd	gse245108	False	1	True	PDGFRB
+Hu.CD141	CD141	THBD	exact	hgnc_cd	gse245108	False	1	True	THBD
+Hu.CD14_M5E2	CD14	CD14	exact	hgnc_cd	gse245108	False	1	True	CD14
+Hu.CD150	CD150	SLAMF1	exact	hgnc_cd	gse245108	False	1	True	SLAMF1
+Hu.CD151	CD151	CD151	exact	hgnc_cd	gse245108	False	1	True	CD151
+Hu.CD154	CD154	CD40LG	exact	hgnc_cd	gse245108	False	1	True	CD40LG
+Hu.CD155	CD155	PVR	exact	hgnc_cd	gse245108	False	1	True	PVR
+Hu.CD158e1	CD158e1	KIR3DL1	exact	override	gse245108	False	1	True	KIR3DL1
+Hu.CD158f	CD158f	KIR2DL5A	exact	hgnc_cd	gse245108	False	1	True	KIR2DL5A
+Hu.CD15_W6D3	CD15	FUT4	exact	hgnc_cd	gse245108	False	1	False	
+Hu.CD16	CD16	FCGR3A|FCGR3B	multi_gene	override; CD16a/b not distinguished	gse245108	False	1	False	
+Hu.CD162	CD162	SELPLG	exact	hgnc_cd	gse245108	False	1	True	SELPLG
+Hu.CD163	CD163	CD163	exact	hgnc_cd	gse245108	False	1	True	CD163
+Hu.CD164	CD164	CD164	exact	hgnc_cd	gse245108	False	1	True	CD164
+Hu.CD172a	CD172a	SIRPA	exact	override	gse245108	False	1	True	SIRPA
+Hu.CD177	CD177	CD177	exact	hgnc_cd	gse245108	False	1	True	CD177
+Hu.CD18	CD18	ITGB2	exact	hgnc_cd	gse245108	False	1	True	ITGB2
+Hu.CD183	CD183	CXCR3	exact	hgnc_cd	gse245108	False	1	True	CXCR3
+Hu.CD185	CD185	CXCR5	exact	hgnc_cd	gse245108	False	1	True	CXCR5
+Hu.CD186	CD186	CXCR6	exact	hgnc_cd	gse245108	False	1	True	CXCR6
+Hu.CD19	CD19	CD19	exact	hgnc_cd	gse245108	False	1	True	CD19
+Hu.CD192	CD192	CCR2	exact	hgnc_cd	gse245108	False	1	True	CCR2
+Hu.CD1a	CD1a	CD1A	exact	hgnc_cd	gse245108	False	1	True	CD1A
+Hu.CD1d	CD1d	CD1D	exact	override	gse245108	False	1	True	CD1D
+Hu.CD2	CD2	CD2	exact	hgnc_cd	gse245108	False	1	True	CD2
+Hu.CD200	CD200	CD200	exact	hgnc_cd	gse245108	False	1	True	CD200
+Hu.CD201	CD201	PROCR	exact	hgnc_cd	gse245108	False	1	True	PROCR
+Hu.CD202b	CD202b	TEK	exact	hgnc_cd	gse245108	False	1	True	TEK
+Hu.CD205	CD205	LY75	exact	hgnc_cd	gse245108	False	1	True	LY75
+Hu.CD226_TX25	CD226	CD226	exact	hgnc_cd	gse245108	False	1	True	CD226
+Hu.CD235a	CD235a	GYPA	exact	hgnc_cd	gse245108	False	1	True	GYPA
+Hu.CD24	CD24	CD24	exact	hgnc_cd	gse245108	False	1	True	CD24
+Hu.CD25	CD25	IL2RA	exact	hgnc_cd	gse245108	False	1	True	IL2RA
+Hu.CD26	CD26	DPP4	exact	hgnc_cd	gse245108	False	1	True	DPP4
+Hu.CD27	CD27	CD27	exact	hgnc_cd	gse245108	False	1	True	CD27
+Hu.CD271	CD271	NGFR	exact	hgnc_cd	gse245108	False	1	True	NGFR
+Hu.CD274	CD274	CD274	exact	hgnc_cd	gse245108	False	1	True	CD274
+Hu.CD279	CD279	PDCD1	exact	hgnc_cd	gse245108	False	1	True	PDCD1
+Hu.CD28	CD28	CD28	exact	hgnc_cd	gse245108	False	1	True	CD28
+Hu.CD29	CD29	ITGB1	exact	hgnc_cd	gse245108	False	1	True	ITGB1
+Hu.CD304	CD304	NRP1	exact	hgnc_cd	gse245108	False	1	True	NRP1
+Hu.CD305_LAIR1	CD305	LAIR1	exact	hgnc_cd	gse245108	False	1	True	LAIR1
+Hu.CD309	CD309	KDR	exact	hgnc_cd	gse245108	False	1	True	KDR
+Hu.CD32	CD32	FCGR2A|FCGR2B|FCGR2C	multi_gene	override; CD32 a/b/c not distinguished	gse245108	False	1	False	
+Hu.CD325	CD325	CDH2	exact	override; N-cadherin	gse245108	False	1	True	CDH2
+Hu.CD326	CD326	EPCAM	exact	hgnc_cd	gse245108	False	1	True	EPCAM
+Hu.CD33	CD33	CD33	exact	hgnc_cd	gse245108	False	1	True	CD33
+Hu.CD335	CD335	NCR1	exact	hgnc_cd	gse245108	False	1	True	NCR1
+Hu.CD34	CD34	CD34	exact	hgnc_cd	gse245108	False	1	True	CD34
+Hu.CD35	CD35	CR1	exact	hgnc_cd	gse245108	False	1	True	CR1
+Hu.CD354	CD354	TREM1	exact	override	gse245108	False	1	True	TREM1
+Hu.CD36	CD36	CD36	exact	hgnc_cd	gse245108	False	1	True	CD36
+Hu.CD366	CD366	HAVCR2	exact	override; TIM-3	gse245108	False	1	True	HAVCR2
+Hu.CD37	CD37	CD37	exact	hgnc_cd	gse245108	False	1	True	CD37
+Hu.CD38_HIT2	CD38	CD38	exact	hgnc_cd	gse245108	False	1	True	CD38
+Hu.CD41	CD41	ITGA2B	exact	hgnc_cd	gse245108	False	1	True	ITGA2B
+Hu.CD42b	CD42b	GP1BA	exact	hgnc_cd	gse245108	False	1	True	GP1BA
+Hu.CD43	CD43	SPN	exact	hgnc_cd	gse245108	False	1	True	SPN
+Hu.CD45RA	CD45RA	PTPRC	isoform_specific	override; CD45RA isoform of PTPRC	gse245108	False	1	True	PTPRC
+Hu.CD45RB	CD45RB	PTPRC	isoform_specific	override; CD45RB isoform of PTPRC	gse245108	False	1	True	PTPRC
+Hu.CD45RO	CD45RO	PTPRC	isoform_specific	override; CD45RO isoform of PTPRC	gse245108	False	1	True	PTPRC
+Hu.CD45_2D1	CD45	PTPRC	exact	override; pan-CD45 clone HI30	gse245108	False	1	True	PTPRC
+Hu.CD47	CD47	CD47	exact	hgnc_cd	gse245108	False	1	True	CD47
+Hu.CD49b	CD49b	ITGA2	exact	override	gse245108	False	1	True	ITGA2
+Hu.CD4_RPA.T4	CD4	CD4	exact	override	gse245108	False	1	True	CD4
+Hu.CD5	CD5	CD5	exact	hgnc_cd	gse245108	False	1	True	CD5
+Hu.CD52	CD52	CD52	exact	hgnc_cd	gse245108	False	1	True	CD52
+Hu.CD54	CD54	ICAM1	exact	hgnc_cd	gse245108	False	1	True	ICAM1
+Hu.CD55	CD55	CD55	exact	hgnc_cd	gse245108	False	1	True	CD55
+Hu.CD56	CD56	NCAM1	exact	hgnc_cd	gse245108	False	1	True	NCAM1
+Hu.CD57	CD57	B3GAT1	glycan_epitope	override; HNK-1 carbohydrate; B3GAT1 is the synthase	gse245108	False	1	False	
+Hu.CD58	CD58	CD58	exact	hgnc_cd	gse245108	False	1	True	CD58
+Hu.CD59	CD59	CD59	exact	hgnc_cd	gse245108	False	1	True	CD59
+Hu.CD61	CD61	ITGB3	exact	hgnc_cd	gse245108	False	1	True	ITGB3
+Hu.CD62L	CD62L	SELL	exact	override	gse245108	False	1	True	SELL
+Hu.CD62P	CD62P	SELP	exact	override	gse245108	False	1	True	SELP
+Hu.CD63	CD63	CD63	exact	hgnc_cd	gse245108	False	1	True	CD63
+Hu.CD64	CD64	FCGR1A	exact	override; FCGR1A; FCGR1B transcript exists but CD64 = FcgRIa	gse245108	False	1	True	FCGR1A
+Hu.CD69	CD69	CD69	exact	hgnc_cd	gse245108	False	1	True	CD69
+Hu.CD7	CD7	CD7	exact	hgnc_cd	gse245108	False	1	True	CD7
+Hu.CD71	CD71	TFRC	exact	hgnc_cd	gse245108	False	1	False	
+Hu.CD72	CD72	CD72	exact	hgnc_cd	gse245108	False	1	False	
+Hu.CD73	CD73	NT5E	exact	hgnc_cd	gse245108	False	1	True	NT5E
+Hu.CD8	CD8	CD8A|CD8B	multi_gene	override; CD8 antibody; alpha/beta chain not stated	gse245108	False	1	False	
+Hu.CD81	CD81	CD81	exact	hgnc_cd	gse245108	False	1	False	
+Hu.CD82	CD82	CD82	exact	hgnc_cd	gse245108	False	1	True	CD82
+Hu.CD83	CD83	CD83	exact	hgnc_cd	gse245108	False	1	True	CD83
+Hu.CD84	CD84	CD84	exact	hgnc_cd	gse245108	False	1	True	CD84
+Hu.CD85g	CD85g	LILRA4	exact	hgnc_cd	gse245108	False	1	True	LILRA4
+Hu.CD9	CD9	CD9	exact	hgnc_cd	gse245108	False	1	True	CD9
+Hu.CD90	CD90	THY1	exact	hgnc_cd	gse245108	False	1	True	THY1
+Hu.CD93	CD93	CD93	exact	hgnc_cd	gse245108	False	1	True	CD93
+Hu.CD98	CD98	SLC7A5	exact	hgnc_cd	gse245108	False	1	True	SLC7A5
+Hu.CLEC1B	CLEC1B	CLEC1B	exact	hgnc_symbol	gse245108	False	1	True	CLEC1B
+Hu.Cadherin.11	Cadherin.11	CDH11	exact	override; OB-cadherin	gse245108	False	1	True	CDH11
+Hu.FR.b	FR.b	FOLR2	exact	override; folate receptor BETA (FOLR2); NOT FOLR1, the FOLR1 benchmark	gse245108	False	1	True	FOLR2
+Hu.FceRIa	FceRIa	FCER1A	exact	override	gse245108	False	1	True	FCER1A
+Hu.GARP	GARP	LRRC32	exact	override	gse245108	False	1	True	LRRC32
+Hu.GPR56	GPR56	ADGRG1	exact	override	gse245108	False	1	True	ADGRG1
+Hu.HLA.ABC	HLA.ABC	HLA-A|HLA-B|HLA-C	multi_gene	override; pan class I	gse245108	False	1	False	
+Hu.HLA.DR.DP.DQ	HLA.DR.DP.DQ	HLA-DRA|HLA-DRB1|HLA-DPA1|HLA-DPB1|HLA-DQA1|HLA-DQB1	multi_gene	override; pan class II	gse245108	False	1	False	
+Hu.KLRG1	KLRG1	KLRG1	exact	hgnc_symbol	gse245108	False	1	True	KLRG1
+Hu.TIM.4	TIM.4	TIMD4	exact	override	gse245108	False	1	True	TIMD4
+Hu.TSPAN33	TSPAN33	TSPAN33	exact	hgnc_symbol	gse245108	False	1	True	TSPAN33
+HuMs.CD44	CD44	CD44	exact	hgnc_symbol	gse245108	False	1	True	CD44
+HuMs.CD49f	CD49f	ITGA6	exact	override	gse245108	False	1	True	ITGA6
+HuMs.integrin.b7	integrin.b7	ITGB7	exact	override	gse245108	False	1	True	ITGB7
+Isotype_G0114F7			control	isotype control	gse245108	True	0	False	
+Isotype_HTK888			control	isotype control	gse245108	True	0	False	
+Isotype_MOPC.173			control	isotype control	gse245108	True	0	False	
+Isotype_MOPC.21			control	isotype control	gse245108	True	0	False	
+Isotype_MPC.11			control	isotype control	gse245108	True	0	False	
+Isotype_RTK2071			control	isotype control	gse245108	True	0	False	
+Isotype_RTK2758			control	isotype control	gse245108	True	0	False	
+Isotype_RTK4174			control	isotype control	gse245108	True	0	False	
+Isotype_RTK4530			control	isotype control	gse245108	True	0	False	
+Hu.IgG.Fc	IgG.Fc		complex	override; anti-IgG Fc; binds bound immunoglobulin, not a cell gene product	gse245108	True	0	False	

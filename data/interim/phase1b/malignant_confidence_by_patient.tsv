@@ -1,0 +1,12 @@
+patient	discordant_lineage_and_cnv	insufficient_classification_evidence	malignant_compatible_lineage_with_strong_cnv	supported_nonmalignant_identity	uncertain_lineage_with_strong_cnv
+BC2	0	0	360	0	2
+BC3	0	0	1890	0	14
+BC5	0	0	3697	0	3841
+BC6	0	0	77	0	1346
+BC10	0	0	87	0	0
+BC11	0	0	2	0	5245
+BC16	0	0	2434	0	4
+BC17	0	0	0	0	3070
+BC20	0	0	6056	0	1
+BC21	0	0	311	0	0
+BC22	0	0	2693	0	5

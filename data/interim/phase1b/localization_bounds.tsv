@@ -1,0 +1,33 @@
+gene	is_benchmark	is_stromal_control	is_liability_eligible	primary_localization	primary_n_assessable	bound_stromal_localization	bound_stromal_n_assessable	bound_malignant_localization	bound_malignant_n_assessable	scenario_named_mesenchymal_as_nonmalignant_localization	scenario_named_mesenchymal_as_nonmalignant_n_assessable	pooled_f_malignant	pooled_f_established_nonmalignant	pooled_f_indeterminate_named_mesenchymal	pooled_f_indeterminate_uncertain_proliferating	pooled_f_indeterminate_mesenchymal_all	enrichment_ratio_primary	enrichment_ratio_scenario_as_nonmalignant	enrichment_ratio_scenario_as_malignant	n_malignant_cells	n_established_nonmalignant_cells	n_indeterminate_named_mesenchymal	n_indeterminate_uncertain_proliferating	all_groups_below_tau	localization_changes_under_scenarios	localization_changes_under_bounds
+LRRC15	True	False	True	not_detected	11	not_detected	11	not_detected	11	mixed	11	0.10997	0.03019	0.16632	0.22951	0.20475	3.6421	1.2449	4.9378	31135	43816	8574	13311	False	True	True
+ALPL	True	False	False	mixed	11	shared	11	mixed	11	shared	11	0.60944	0.16017	0.28971	0.40816	0.36175	3.805	2.681	3.1667	31135	43816	8574	13311	False	True	True
+FOLR1	True	False	False	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.19226	0.00874	0.07021	0.06596	0.06763	21.9949	6.7803	16.1095	31135	43816	8574	13311	False	False	False
+CD276	True	False	False	shared	11	shared	11	shared	11	shared	11	0.24403	0.152	0.29823	0.27894	0.2865	1.6055	1.24	1.7208	31135	43816	8574	13311	False	False	False
+ERBB2	True	False	False	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.0915	0.00913	0.09027	0.05432	0.0684	10.0234	3.1692	8.9789	31135	43816	8574	13311	True	False	False
+PTPRC	False	True	False	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	0.02669	0.37313	0.04607	0.02359	0.0324	0.0715	0.1028	0.0778	31135	43816	8574	13311	False	False	False
+CD163	False	True	False	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	0.02348	0.21761	0.03079	0.01983	0.02413	0.1079	0.1533	0.1091	31135	43816	8574	13311	False	False	False
+CDH5	False	True	False	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	0.01028	0.03647	0.00711	0.00398	0.00521	0.2818	0.3944	0.2244	31135	43816	8574	13311	True	False	False
+PECAM1	False	True	False	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	nonmalignant_dominant	11	0.02293	0.14568	0.03242	0.0145	0.02152	0.1574	0.2198	0.1534	31135	43816	8574	13311	False	False	False
+CALCR	False	True	False	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00058	0.00639	0.00128	0.00068	0.00091	0.0905	0.1266	0.1122	31135	43816	8574	13311	True	False	False
+ADRB3	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.001	0.00016	0.00035	0.0	0.00014	6.2323	6.5416	4.014	31135	43816	8574	13311	True	False	False
+AMIGO3	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00058	0.00016	0.00012	0.0006	0.00041	3.6187	2.374	3.1876	31135	43816	8574	13311	True	False	False
+ATP4B	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00013	7e-05	0.00047	0.0	0.00018	1.8764	1.2058	2.2037	31135	43816	8574	13311	True	False	False
+CCKAR	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.01352	2e-05	0.00058	0.00038	0.00046	592.4694	80.763	356.1806	31135	43816	8574	13311	True	False	False
+CCR8	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	3e-05	0.00023	0.00012	0.0	5e-05	0.1407	0.1918	0.1653	31135	43816	8574	13311	True	False	False
+CHRNA9	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00157	2e-05	0.00047	0.0009	0.00073	68.9573	6.0823	53.7163	31135	43816	8574	13311	True	False	False
+CHRND	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00067	5e-05	0.00012	0.0	5e-05	14.7766	14.7714	9.0905	31135	43816	8574	13311	True	False	False
+DSG4	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	6e-05	0.0	0.0	8e-05	5e-05		4.2204		31135	43816	8574	13311	True	False	False
+FCRL5	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00019	0.00073	0.0	0.00015	9e-05	0.2639	0.3724	0.2066	31135	43816	8574	13311	True	False	False
+GABRR3	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.0001	0.00055	0.00012	0.00015	0.00014	0.1759	0.2345	0.2066	31135	43816	8574	13311	True	False	False
+GALR2	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.0009	0.00215	0.00058	0.00068	0.00064	0.4192	0.5471	0.3692	31135	43816	8574	13311	True	False	False
+GALR3	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00585	0.00048	0.00257	0.00083	0.00151	12.1965	7.1121	8.4608	31135	43816	8574	13311	True	False	False
+GFRA4	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	6e-05	2e-05	0.0	0.0	0.0	2.8146	4.2204	1.6528	31135	43816	8574	13311	True	False	False
+GPR33	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.0	0.0003	0.0	8e-05	5e-05	0.0	0.0	0.0636	31135	43816	8574	13311	True	False	False
+IL9R	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00039	0.00048	0.00012	0.00015	0.00014	0.8042	1.0551	0.5903	31135	43816	8574	13311	True	False	False
+KIR3DL1	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.0	0.00034	0.0	0.0	0.0	0.0	0.0	0.0	31135	43816	8574	13311	True	False	False
+OTOP2	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	3e-05	0.00014	0.0	0.0	0.0	0.2345	0.3517	0.1377	31135	43816	8574	13311	True	False	False
+RHO	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00016	0.00014	0.00012	8e-05	9e-05	1.1727	1.3189	0.9641	31135	43816	8574	13311	True	False	False
+RXFP2	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.0	0.0	0.00047	0.0	0.00018		0.0		31135	43816	8574	13311	True	False	False
+TAS2R8	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00019	0.0	0.0	0.0	0.0				31135	43816	8574	13311	True	False	False
+TAS2R9	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00013	0.0	0.0	0.0	0.0				31135	43816	8574	13311	True	False	False
+ZACN	False	False	True	not_detected	11	not_detected	11	not_detected	11	not_detected	11	0.00061	0.00023	0.00047	0.00053	0.0005	2.6739	1.9092	2.4792	31135	43816	8574	13311	True	False	False

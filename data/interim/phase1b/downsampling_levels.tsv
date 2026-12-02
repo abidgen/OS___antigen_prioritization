@@ -1,0 +1,4 @@
+level_target_median_umis	derived_from	chosen_before_any_gene_was_read
+1100	min of patient medians	True
+2200	25th percentile of patient medians	True
+5300	median of patient medians	True

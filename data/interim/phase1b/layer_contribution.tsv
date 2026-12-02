@@ -1,0 +1,5 @@
+layer	n	pct_of_denominator	denominator
+bulk_only_positive	78	2.78	2801
+cell_type_only_positive	262	9.35	2801
+both_layers_positive	1974	70.47	2801
+neither_layer_positive	487	17.39	2801

@@ -1,0 +1,14 @@
+criterion	n_candidates	note
+passed the Tier A normal-liability gate	40	
+measured by the GSE152048 assay (in the CellRanger reference)	40	feature availability, verified identical across all 11 archives
+in the primary filtered tumour matrix (>=3-cell preprocessing)	23	a preprocessing property, NOT a measurement property
+has >= 1 evaluable patient (>= 20 called malignant cells)	40	
+any transcript observed in called malignant cells	24	the complement are measured_undetected: an observation, not a gap
+meets the approved detection-fraction threshold (>= 10% of called malignant cells) in >= 1 patient	2	approved threshold decision_contract tumor_detect_fraction
+tumor_signal is low / moderate / high_malignant	2	
+tumor_signal is moderate or high_malignant	0	
+tumor_signal is high_malignant (the frozen LRRC15/CD276 expectation)	0	
+localization is malignant_restricted or malignant_enriched	0	
+Tier B bone evidence is a QUALIFIED negative	0	bone_MSC is negative_inadequate in 7 atlas donors: not clearance, not a positive, and NOT a demonstrated biological failure
+HSC clearance at production standard	0	all 40 are cleared_provisional under the pilot's nine-donor bound only
+extracellular accessibility confirmed	0	UniProt topology not ingested in this pilot: UNAVAILABLE, not a biological failure

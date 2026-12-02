@@ -1,0 +1,8 @@
+variant	consensus	malignant	non_malignant	indeterminate	evaluable_patients	evaluable_patient_ids	is_primary	has_cnv_evidence	n_benchmarks_high_malignant	n_benchmarks_malignant_restricted_or_enriched	n_stromal_controls_failing	n_eligible40_meeting_threshold	n_eligible40_moderate_or_high
+burden_p95_corr0.3	propagated	31135	43816	24056	11	BC10;BC11;BC16;BC17;BC2;BC20;BC21;BC22;BC3;BC5;BC6	True	True	0	0	0	2	0
+burden_p90_corr0.3	propagated	35494	41635	21878	11	BC10;BC11;BC16;BC17;BC2;BC20;BC21;BC22;BC3;BC5;BC6	False	True	0	0	0	2	0
+burden_p99_corr0.3	propagated	21126	45535	32346	10	BC11;BC16;BC17;BC2;BC20;BC21;BC22;BC3;BC5;BC6	False	True	0	0	0	2	0
+burden_p95_corr0.2	propagated	31458	43816	23733	11	BC10;BC11;BC16;BC17;BC2;BC20;BC21;BC22;BC3;BC5;BC6	False	True	0	0	0	2	0
+burden_p95_corr0.4	propagated	30385	43816	24806	11	BC10;BC11;BC16;BC17;BC2;BC20;BC21;BC22;BC3;BC5;BC6	False	True	0	0	0	2	0
+strict_named_lineage_plus_cnv	inherited_from_primary	17607	43816	37584	9	BC10;BC16;BC2;BC20;BC21;BC22;BC3;BC5;BC6	False	True	0	0	0	1	0
+marker_only_NO_cnv	inherited_from_primary	22782	76225	0	10	BC10;BC11;BC16;BC2;BC20;BC21;BC22;BC3;BC5;BC6	False	False	0	0	0	1	1

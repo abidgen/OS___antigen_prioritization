@@ -1,0 +1,12 @@
+patient	n_cells	n_reference	n_observation	reference_sufficient	lineages
+BC2	4909	3183	1726	True	myeloid=2371;myocyte_pericyte=1525;endothelial=540;T_NK=272;osteoclast=165;proliferating=15;osteoblastic=8;uncertain=8;fibroblast=5
+BC3	6992	3656	3336	True	myeloid=3246;proliferating=2178;osteoclast=974;T_NK=270;endothelial=140;myocyte_pericyte=131;chondroblastic=22;uncertain=17;osteoblastic=9;fibroblast=5
+BC5	16079	5494	10585	True	uncertain=4562;myeloid=4355;proliferating=2356;fibroblast=2219;osteoclast=953;endothelial=911;myocyte_pericyte=470;T_NK=228;osteoblastic=19;chondroblastic=6
+BC6	15917	4220	11697	True	uncertain=8439;myeloid=3745;osteoclast=2681;proliferating=391;endothelial=342;myocyte_pericyte=176;T_NK=133;fibroblast=8;chondroblastic=1;osteoblastic=1
+BC10	11787	10750	1037	True	T_NK=9377;myeloid=1058;fibroblast=614;endothelial=315;osteoclast=212;myocyte_pericyte=198;chondroblastic=6;uncertain=4;proliferating=3
+BC11	10424	749	9675	True	uncertain=9612;myeloid=521;T_NK=196;fibroblast=38;endothelial=32;myocyte_pericyte=19;chondroblastic=6
+BC16	8243	4543	3700	True	myeloid=3676;osteoblastic=2675;myocyte_pericyte=536;T_NK=492;osteoclast=465;endothelial=375;uncertain=14;fibroblast=4;proliferating=3;chondroblastic=3
+BC17	3418	290	3128	True	uncertain=3088;myeloid=227;endothelial=61;osteoclast=30;myocyte_pericyte=7;fibroblast=3;T_NK=2
+BC20	8191	826	7365	True	chondroblastic=6122;myocyte_pericyte=1231;myeloid=777;T_NK=42;fibroblast=7;endothelial=7;uncertain=4;osteoblastic=1
+BC21	5452	2471	2981	True	osteoclast=1798;T_NK=1166;fibroblast=1069;myeloid=930;endothelial=375;myocyte_pericyte=84;chondroblastic=12;uncertain=12;osteoblastic=4;proliferating=2
+BC22	7595	2526	5069	True	chondroblastic=3773;myeloid=1354;fibroblast=1192;T_NK=900;endothelial=272;myocyte_pericyte=56;uncertain=45;osteoblastic=2;osteoclast=1

@@ -1,0 +1,3 @@
+lineage_definition	n_osteoclasts	n_detected	detection_fraction	total_umis	detection_fraction_all_other_cells
+primary	7279	195	0.02679	221	0.00137
+leave_marker_out	7279	195	0.02679	221	0.00137

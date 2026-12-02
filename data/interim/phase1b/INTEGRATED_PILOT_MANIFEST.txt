@@ -1,0 +1,16 @@
+# Final integrated Phase 1b pilot results: the 2,801-candidate evidence table, the proxy/control records, the coverage census, the 40-candidate evidence and attrition, and the GSE21257 bulk analysis. SUPERSEDES the SENSITIVITY_MANIFEST.txt entries for eligible40_integrated.tsv and eligible40_attrition.tsv, which were regenerated from the corrected full-feature evidence and now state the approved detection-fraction threshold explicitly. The v1 snapshot is preserved for the superseded values
+# generated 2026-11-28T05:21:17Z
+# sha256  bytes  path
+638dce4602db92635770a4fffe5bbc98b4540d350d0b8326b73d7340f4202cd2  189756  data/interim/phase1b/integrated_pilot_candidate_evidence.tsv.gz
+ae2510adfcc63dae50f69a10bd74a06a296ddcefef69e71c5754cb6c6b0bd02b  242248  data/interim/phase1b/integrated_pilot_candidate_evidence.parquet
+f844e30a88ab38b55cb5f7e151b2f209bc1eedadccad78c5da8147cbeb4b6866  3741  data/interim/phase1b/integrated_pilot_proxy_and_control_evidence.tsv
+8f65ccce1937d8d0b9196118a3faf5a76b966497915453774a3c42d2520eb204  1958  data/interim/phase1b/integrated_pilot_coverage_census.tsv
+ea92c92da83e9ac15e9ca6f992da4ebdbe7e4fdd87528b10688c3d9fcfcd90a8  16941  data/interim/phase1b/eligible40_integrated.tsv
+f042ae0fa050c8c6b1bce42cd9d876eee795ffc24e59952159f21d43b01798ae  1296  data/interim/phase1b/eligible40_attrition.tsv
+f12a9c7b50c988c1e0dd7b14e785c03d06f0eb136ad7ed71d29110190de12e31  543006  data/interim/phase1b/gse21257_bulk_expression.tsv
+c01bd2184f6a73a4274aa11da36cb276de537fe247a14548a6c00ad91df81156  7426  data/interim/phase1b/gse21257_eligible40_bulk.tsv
+89c8f9c6aac4468f7a2e5c9be7658adc2b6a68603db56904d5d297ac2bee9347  199  data/interim/phase1b/gse21257_probe_coverage.tsv
+9fcbd0a7a23988654e15b7ccda55202aa541857c7d0b50294a8fe61308cf2cd4  2514  data/interim/phase1b/gse21257_sample_thresholds.tsv
+bde83ba37b16ac63267959e15f689bb0333544a04937745d5dd52ffd83a97e32  10387  data/interim/phase1b/gse21257_sample_metadata.tsv
+ec2ab5f7331fca49602c0edf31f1944652a2ec59e731ed27464d5d9e40f5549b  100  data/interim/phase1b/gse21257_unmapped_features.tsv
+9e2ae309a5517af52c2ec0c908a68d376a9fdccf97b8cddba7c5f5777e97cdb3  5183  data/interim/phase1b/gse21257_vs_gse152048_descriptive.tsv

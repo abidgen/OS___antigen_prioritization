@@ -1,0 +1,11 @@
+lineage	n_markers	n_present	missing	also_stromal_controls
+T_NK	10	8	TRAC;TRBC2	
+myeloid	11	11		
+B_plasma	8	7	IGHG1	
+endothelial	7	7		CDH5;PECAM1
+osteoclast	7	7		CALCR
+fibroblast	7	7		
+osteoblastic	8	8		
+chondroblastic	5	5		
+proliferating	5	5		
+myocyte_pericyte	5	5		

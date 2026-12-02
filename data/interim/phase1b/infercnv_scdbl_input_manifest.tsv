@@ -1,0 +1,3 @@
+patient	n_cells_primary	n_cells_rerun	n_excluded	n_reference	reference_sufficient
+BC16	8243	7466	777	3925	True
+BC5	16079	14492	1587	5192	True

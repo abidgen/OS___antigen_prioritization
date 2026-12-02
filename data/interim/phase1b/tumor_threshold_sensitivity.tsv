@@ -1,0 +1,4 @@
+tau	is_primary	moderate	low	not_detected	high_malignant
+0.05	False	399	684	1135	19
+0.1	True	219	648	1351	19
+0.2	False	96	463	1659	19

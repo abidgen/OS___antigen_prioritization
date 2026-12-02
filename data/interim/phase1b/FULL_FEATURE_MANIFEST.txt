@@ -1,0 +1,7 @@
+# Corrected full-feature tumour evidence (implementation correction, 2026-11-28): gene measurement availability recorded separately from observed expression. SUPERSEDES the SENSITIVITY_MANIFEST.txt entry for candidate_denominator_reconciliation.tsv, whose taxonomy described all 566 absent genes as unmeasured; 452 of them were measured and removed by the >=3-cell preprocessing filter. The v1 snapshot is preserved for the superseded values
+# generated 2026-11-28T05:21:17Z
+# sha256  bytes  path
+01d0ae6d0ad6d7324c2ac53f57228f87d4e5f7962971cf6c68d8b051adf0d207  296  data/interim/phase1b/tumor_feature_availability_per_patient.tsv
+e11c6cb04b977b4e3f3263d38af870e82b6133f8a33fb07c352a0411365f1408  1265468  data/interim/phase1b/tumor_full_feature_gene_summary.tsv
+b188c74fe635ed04ca7f5a9e62d1a89cae98bbfca286c5d6d640347702db7a21  748544  data/interim/phase1b/tumor_full_feature_patient_expression.parquet
+e25919f575767a263b065ade7ffa41dea7cfba5b3b68a7e38f0a790340f56393  758483  data/interim/phase1b/candidate_denominator_reconciliation.tsv

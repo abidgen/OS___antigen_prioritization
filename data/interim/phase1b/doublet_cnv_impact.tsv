@@ -1,0 +1,12 @@
+patient	n_reference_cells	reference_cells_lost	reference_fraction_lost	reference_cells_remaining	reference_still_above_floor	n_consensus_members	consensus_members_lost	consensus_fraction_lost	reference_change_material	consensus_change_material
+BC10	10750	972	0.0904	9778	True	633	18	0.0284	False	False
+BC11	749	53	0.0708	696	True	5441	300	0.0551	False	False
+BC16	4543	618	0.136	3925	True	2746	56	0.0204	True	False
+BC17	290	6	0.0207	284	True	3090	120	0.0388	False	False
+BC2	3183	187	0.0587	2996	True	549	6	0.0109	False	False
+BC20	826	21	0.0254	805	True	6158	384	0.0624	False	False
+BC21	2471	83	0.0336	2388	True	484	6	0.0124	False	False
+BC22	2526	90	0.0356	2436	True	2941	224	0.0762	False	False
+BC3	3656	312	0.0853	3344	True	2116	46	0.0217	False	False
+BC5	5494	302	0.055	5192	True	7845	829	0.1057	False	True
+BC6	4220	171	0.0405	4049	True	1735	21	0.0121	False	False

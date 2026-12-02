@@ -1,0 +1,4 @@
+cell_class	indeterminate	malignant	non_malignant
+indeterminate	24056	0	0
+malignant	0	31135	0
+non_malignant	0	0	43816

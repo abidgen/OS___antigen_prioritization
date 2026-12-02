@@ -1,0 +1,6 @@
+gene	target	tumor_signal	tumor_signal_label	localization	localization_label	liability_state	liability_label	counts_as_recovery	median_detection_fraction	n_evaluable_patients	eligible_rank
+LRRC15	LRRC15	low	failure	not_detected	failure	eligible_for_exploratory_ranking	consistent	True	0.05151064883605745	11	descriptive_only_not_an_axis
+ALPL	ALPL-1 isoform	moderate	assay_scope_check	mixed	assay_scope_check	flagged	assay_scope_check	False	0.4436482084690554	11	descriptive_only_not_an_axis
+FOLR1	FOLR1	low	failure	not_detected	failure	flagged	consistent	True	0.04726510386887745	11	descriptive_only_not_an_axis
+CD276	B7-H3	moderate	failure	shared	failure	flagged	consistent	True	0.24174279690794098	11	descriptive_only_not_an_axis
+ERBB2	HER2	low	failure	not_detected	failure	flagged	consistent	True	0.06896551724137931	11	descriptive_only_not_an_axis

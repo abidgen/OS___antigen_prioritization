@@ -1,0 +1,11 @@
+lineage	T_NK	chondroblastic	endothelial	fibroblast	myeloid	myocyte_pericyte	osteoblastic	osteoclast	proliferating	uncertain
+T_NK	13078	0	0	0	0	0	0	0	0	0
+chondroblastic	0	9951	0	0	0	0	0	0	0	0
+endothelial	0	0	3370	0	0	0	0	0	0	0
+fibroblast	0	0	0	5164	0	0	0	0	0	0
+myeloid	0	0	0	0	22260	0	0	0	0	0
+myocyte_pericyte	0	0	0	0	0	4433	0	0	0	0
+osteoblastic	0	0	0	0	0	0	2719	0	0	0
+osteoclast	0	0	0	0	0	0	0	7279	0	0
+proliferating	0	0	0	0	0	0	0	0	4948	0
+uncertain	0	0	0	0	0	0	0	0	0	25805

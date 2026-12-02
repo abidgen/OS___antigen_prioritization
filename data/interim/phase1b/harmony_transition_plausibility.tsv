@@ -1,0 +1,5 @@
+transition	n_cells	pct
+unchanged	63848	64.49
+within mesenchymal / tumour-candidate labels	25373	25.63
+within immune / endothelial / osteoclast labels	1082	1.09
+CROSSES the immune-endothelial <-> mesenchymal boundary	8704	8.79

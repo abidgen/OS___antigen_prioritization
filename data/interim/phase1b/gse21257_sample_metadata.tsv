@@ -1,0 +1,54 @@
+sample	Sample_title	Sample_source_name_ch1	char_age	char_gender	char_histological_subtype	char_tumor_location	char_huvos_grade	char_group	char_status
+GSM530667	00043-05	Osteosarcoma pre-chemotherapy biopsy	174 months	M	Giant cell rich	Left distal femur	4	Metastases present at diagnosis	Deceased after 27 months.
+GSM530899	00745-04	Osteosarcoma pre-chemotherapy biopsy	162 months	M	Osteoblastic	Left proximal humerus	2	Metastases at 16 months after diagnosis of the primary tumor	Deceased at 21 months after diagnosis of the primary tumor
+GSM531283	00917-04	Osteosarcoma pre-chemotherapy biopsy	170 months	M	Osteoblastic	Left distal femur	3	Metastases present at diagnosis	Alive at 46 months after diagnosis of the primary tumor
+GSM531284	07677-05	Osteosarcoma pre-chemotherapy biopsy	133 months	F	Fibroblastic	Left distal femur	1	Metastases at 10 months after diagnosis of the primary tumor	Alive at 28 months after diagnosis of the primary tumor
+GSM531285	09541-05	Osteosarcoma pre-chemotherapy biopsy	81 months	F	Osteoblastic	Humerus	1	Metastases at 5 months after diagnosis of the primary tumor	Deceased at 11 months after diagnosis of the primary tumor
+GSM531286	09799-04	Osteosarcoma pre-chemotherapy biopsy	144 months	M	Chondroblastic	Tibia	2	Metastases at 30 months after diagnosis of the primary tumor	Alive at 37 months after diagnosis of the primary tumor
+GSM531287	14971-03	Osteosarcoma pre-chemotherapy biopsy	180 months	M	Sclerosing	Left distal femur	3	Metastases present at diagnosis	Alive at 45 months after diagnosis of the primary tumor
+GSM531288	16530-03	Osteosarcoma pre-chemotherapy biopsy	180 months	M	Chondroblastic	Right proximal tibia	2	Metastases present at diagnosis	Deceased at 13 months after diagnosis of the primary tumor
+GSM531289	17022-03	Osteosarcoma pre-chemotherapy biopsy	204 months	F	Osteoblastic	Left femur	1	Metastases at 9 months after diagnosis of the primary tumor	Deceased at 33 months after diagnosis of the primary tumor
+GSM531290	19264-05	Osteosarcoma pre-chemotherapy biopsy	181 months	M	Sclerosing	Right proximal tibia	1	Metastases at 25 months after diagnosis of the primary tumor	Alive at 25 months after diagnosis of the primary tumor
+GSM531291	1988-92P	Osteosarcoma pre-chemotherapy biopsy	948 months	M	Osteoblastic	Humerus	Unknown	Metastases at 12 months after diagnosis of the primary tumor	Deceased at 18 months after diagnosis of the primary tumor
+GSM531292	20014-05	Osteosarcoma pre-chemotherapy biopsy	200 months	M	Osteoblastic	Right proximal femur	1	Metastases present at diagnosis	Deceased at 30 months after diagnosis of the primary tumor
+GSM531293	21150-03	Osteosarcoma pre-chemotherapy biopsy	205 months	M	Chondroblastic	Left distal femur	3	Metastases at 9 months after diagnosis of the primary tumor	Deceased at 35 months after diagnosis of the primary tumor
+GSM531294	24939-05	Osteosarcoma pre-chemotherapy biopsy	129 months	F	Chondroblastic	Left distal femur	Unknown	Metastases present at diagnosis	Deceased at 4 months after diagnosis of the primary tumor
+GSM531295	26814-04	Osteosarcoma pre-chemotherapy biopsy	183 months	M	Osteoblastic	Distal femur	2	Metastases present at diagnosis	Deceased at 27 months after diagnosis of the primary tumor
+GSM531296	35215-05	Osteosarcoma pre-chemotherapy biopsy	220 months	M	Osteoblastic	Right proximal tibia	4	Metastases present at diagnosis	Alive at 26 months after diagnosis of the primary tumor
+GSM531297	35855-05	Osteosarcoma pre-chemotherapy biopsy	385 months	M	Possibly chondromyxoid fibroma like	Right humerus	1	Metastases at 10 months after diagnosis of the primary tumor	Deceased at 18 months after diagnosis of the primary tumor
+GSM531298	4474-05P	Osteosarcoma pre-chemotherapy biopsy	468 months	F	Fibroblastic	Unknown	Unknown	Metastases at 36 months after diagnosis of the primary tumor	Deceased at 189 months after diagnosis of the primary tumor
+GSM531299	IOR-001	Osteosarcoma pre-chemotherapy biopsy	264 months	M	Osteoblastic	Femur	1	Metastases at 10 months after diagnosis of the primary tumor	Alive at 36 months after diagnosis of the primary tumor
+GSM531300	IOR-004	Osteosarcoma pre-chemotherapy biopsy	228 months	M	Osteoblastic	Femur	3	Metastases at 24 months after diagnosis of the primary tumor	Alive at 123 months after diagnosis of the primary tumor
+GSM531301	IOR-008	Osteosarcoma pre-chemotherapy biopsy	144 months	F	Osteoblastic	Femur	3	Metastases at 44 months after diagnosis of the primary tumor	Deceased at 110 months after diagnosis of the primary tumor
+GSM531302	IOR-011	Osteosarcoma pre-chemotherapy biopsy	204 months	F	Fibroblastic	Humerus	2	No metastases	Alive at 63 months after diagnosis of the primary tumor
+GSM531303	IOR-015	Osteosarcoma pre-chemotherapy biopsy	264 months	M	Fibroblastic	Humerus	1	No metastases	Alive at 60 months after diagnosis of the primary tumor
+GSM531304	IOR-016	Osteosarcoma pre-chemotherapy biopsy	696 months	F	Telangiectatic	Tibia	Unknown	No metastases	Alive at 60 months after diagnosis of the primary tumor
+GSM531305	IOR-019	Osteosarcoma pre-chemotherapy biopsy	336 months	M	Fibroblastic	Femur	3	No metastases	Alive at 60 months after diagnosis of the primary tumor
+GSM531306	L1016	Osteosarcoma pre-chemotherapy biopsy	200 months	M	Osteoblastic	Left proximal tibia	1	Metastases at 6 months after diagnosis of the primary tumor	Deceased at 10 months after diagnosis of the primary tumor
+GSM531307	L1085	Osteosarcoma pre-chemotherapy biopsy	223 months	M	Chondroblastic	Left proximal tibia	3	Metastases at 21 months after diagnosis of the primary tumor	Deceased at 39 months after diagnosis of the primary tumor
+GSM531308	L1368	Osteosarcoma pre-chemotherapy biopsy	177 months	M	Osteoblastic	Left distal femur	4	Metastases present at diagnosis	Alive at 95 months after diagnosis of the primary tumor
+GSM531309	L1369	Osteosarcoma pre-chemotherapy biopsy	212 months	F	Osteoblastic	Right distal femur	2	Metastases at 17 months after diagnosis of the primary tumor	Deceased at 83 months after diagnosis of the primary tumor
+GSM531310	L1370	Osteosarcoma pre-chemotherapy biopsy	216 months	M	Osteoblastic	Left distal femur	3	No metastases	Alive at 246 months after diagnosis of the primary tumor
+GSM531311	L1372	Osteosarcoma pre-chemotherapy biopsy	200 months	M	Telangiectatic	Right distal femur	1	Metastases present at diagnosis	Deceased at 25 months after diagnosis of the primary tumor
+GSM531312	L1376	Osteosarcoma pre-chemotherapy biopsy	164 months	F	Telangiectatic	Right proximal tibia	1	Metastases at 18 months after diagnosis of the primary tumor	Deceased at 40 months after diagnosis of the primary tumor
+GSM531313	L1382	Osteosarcoma pre-chemotherapy biopsy	175 months	M	Osteoblastic	Right distal tibia	2	No metastases	Alive at 143 months after diagnosis of the primary tumor
+GSM531314	L1385	Osteosarcoma pre-chemotherapy biopsy	200 months	M	Osteoblastic	Left proximal humerus	Unknown	Metastases present at diagnosis	Deceased at 11 months after diagnosis of the primary tumor
+GSM531319	L1386	Osteosarcoma pre-chemotherapy biopsy	101 months	M	Osteoblastic	Diaphysis of left femur	1	No metastases	Alive at 105 months after diagnosis of the primary tumor
+GSM531320	L2292	Osteosarcoma pre-chemotherapy biopsy	136 months	M	Osteoblastic	Left proximal tibia	3	No metastases	Alive at 78 months after diagnosis of the primary tumor
+GSM531321	L2295	Osteosarcoma pre-chemotherapy biopsy	487 months	F	Anaplastic	Left proximal femur	2	No metastases	Alive at 97 months after diagnosis of the primary tumor
+GSM531322	L2296	Osteosarcoma pre-chemotherapy biopsy	198 months	M	Osteoblastic	Left proximal tibia	3	Metastases at 10 months after diagnosis of the primary tumor	Deceased at 33 months after diagnosis of the primary tumor
+GSM531323	L2297	Osteosarcoma pre-chemotherapy biopsy	137 months	F	Osteoblastic	Left proximal tibia	2	No metastases	Alive at 77 months after diagnosis of the primary tumor
+GSM531324	L2301	Osteosarcoma pre-chemotherapy biopsy	304 months	M	Osteoblastic	Left proximal tibia	2	Metastases at 27 months after diagnosis of the primary tumor	Deceased at 47 months after diagnosis of the primary tumor
+GSM531325	L2302	Osteosarcoma pre-chemotherapy biopsy	229 months	F	Chondroblastic	Right proximal humerus	2	No metastases	Alive at 120 months after diagnosis of the primary tumor
+GSM531326	L2611	Osteosarcoma pre-chemotherapy biopsy	242 months	F	Osteoblastic	Right distal femur	3	No metastases	Alive at 91 months after diagnosis of the primary tumor
+GSM531327	L2614	Osteosarcoma pre-chemotherapy biopsy	165 months	M	Osteoblastic	Left distal femur	2	Metastases present at diagnosis	Deceased at 29 months after diagnosis of the primary tumor
+GSM531328	L2616	Osteosarcoma pre-chemotherapy biopsy	218 months	M	Osteoblastic	Left proximal fibula	2	Metastases at 24 months after diagnosis of the primary tumor	Alive at 32 months after diagnosis of the primary tumor
+GSM531329	L2618	Osteosarcoma pre-chemotherapy biopsy	96 months	M	Osteoblastic	Left distal femur	2	Metastases present at diagnosis	Alive at 31 months after diagnosis of the primary tumor
+GSM531330	L2619	Osteosarcoma pre-chemotherapy biopsy	128 months	F	Osteoblastic	Right distal femur	1	Metastases present at diagnosis	Deceased at 25 months after diagnosis of the primary tumor
+GSM531331	L2620	Osteosarcoma pre-chemotherapy biopsy	217 months	M	Osteoblastic	Left distal femur	2	No metastases	Alive at 219 months after diagnosis of the primary tumor
+GSM531332	L428	Osteosarcoma pre-chemotherapy biopsy	192 months	F	Osteoblastic	Right proximal tibia	2	No metastases	Alive at 193 months after diagnosis of the primary tumor
+GSM531333	L432	Osteosarcoma pre-chemotherapy biopsy	111 months	F	Pleomorphic	Right distal femur	4	No metastases	Alive at 184 months after diagnosis of the primary tumor
+GSM531334	L436	Osteosarcoma pre-chemotherapy biopsy	37 months	F	Osteoblastic	Left proximal tibia	4	No metastases	Alive at 194 months after diagnosis of the primary tumor
+GSM531335	L975	Osteosarcoma pre-chemotherapy biopsy	244 months	F	Anaplastic	Right distal femur	3	No metastases	Alive at 94 months after diagnosis of the primary tumor
+GSM531351	L997	Osteosarcoma pre-chemotherapy biopsy	217 months	M	Osteoblastic	Right proximal fibula	3	No metastases	Alive at 87 months after diagnosis of the primary tumor
+GSM531352	TJA	Osteosarcoma pre-chemotherapy biopsy	192 months	M	Osteoblastic	Femur	Unknown	No metastases	Alive at 60 months after diagnosis of the primary tumor

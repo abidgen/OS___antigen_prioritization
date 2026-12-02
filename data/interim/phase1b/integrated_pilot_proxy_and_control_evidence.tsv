@@ -1,0 +1,19 @@
+gene	record_type	in_surfaceome_candidate_table	never_ranked_against_protein_candidates	liability_decision	is_stromal_control	is_liability_control	is_benchmark	tumour_observed_state	tumour_signal	tumour_localization	tumour_median_malignant_detection_fraction	enrichment_ratio_primary	gse21257_prevalence	note
+AGER	benchmark_or_control	True	False	flagged	False	True	False	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0071637039002387		1.0	control gene
+ALPL	benchmark_or_control	True	False	flagged	False	False	True	meets_detection_threshold_in_at_least_one_patient	moderate	mixed	0.4436482084690554	3.805	1.0	control gene
+ASGR1	benchmark_or_control	True	False	flagged	False	True	False	measured_detected_below_threshold	not_detected	not_detected	0.0072422336573279		0.8490566037735849	control gene
+B4GALNT1	gd2_proxy_enzyme	False	True		False	False	False	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0229885057471264		0.6037735849056604	synthesis enzyme, NOT the GD2 antigen: enzyme transcript level does not establish surface ganglioside density
+CACNA1C	benchmark_or_control	True	False	flagged	False	True	False	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0248618784530386		0.5471698113207547	control gene
+CALCR	benchmark_or_control	True	False	flagged	True	False	False	measured_detected_below_threshold	not_detected	not_detected	0.0	0.0905	0.4528301886792453	control gene
+CD163	benchmark_or_control	True	False	flagged	True	False	False	measured_detected_below_threshold	not_detected	nonmalignant_dominant	0.0140845070422535	0.1079	0.9433962264150944	control gene
+CD276	benchmark_or_control	True	False	flagged	False	False	True	meets_detection_threshold_in_at_least_one_patient	moderate	shared	0.2417427969079409	1.6055	0.5283018867924528	control gene
+CD34	benchmark_or_control	True	False	flagged	False	True	False	meets_detection_threshold_in_at_least_one_patient	low	nonmalignant_dominant	0.0091536216503051		0.6037735849056604	control gene
+CDH5	benchmark_or_control	True	False	flagged	True	False	False	measured_detected_below_threshold	not_detected	nonmalignant_dominant	0.0042164441321152	0.2818	0.981132075471698	control gene
+ERBB2	benchmark_or_control	True	False	flagged	False	False	True	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0689655172413793	10.0234	0.0	control gene
+FOLR1	benchmark_or_control	True	False	flagged	False	False	True	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0472651038688774	21.9949	0.6037735849056604	control gene
+LRRC15	benchmark_or_control	True	False	eligible_for_exploratory_ranking	False	False	True	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0515106488360574	3.6421	0.981132075471698	control gene
+NPHS1	benchmark_or_control	True	False	flagged	False	True	False	measured_detected_below_threshold	not_detected	not_detected	0.0		0.0188679245283018	control gene
+PDGFRB	benchmark_or_control	True	False	flagged	False	True	False	meets_detection_threshold_in_at_least_one_patient	moderate	mixed	0.2150437781905014		1.0	control gene
+PECAM1	benchmark_or_control	True	False	flagged	True	False	False	meets_detection_threshold_in_at_least_one_patient	low	nonmalignant_dominant	0.0114942528735632	0.1574	1.0	control gene
+PTPRC	benchmark_or_control	True	False	flagged	True	False	False	measured_detected_below_threshold	not_detected	nonmalignant_dominant	0.0210084033613445	0.0715	0.3584905660377358	control gene
+ST8SIA1	gd2_proxy_enzyme	False	True		False	False	False	meets_detection_threshold_in_at_least_one_patient	low	not_detected	0.0273282037675776		0.7735849056603774	synthesis enzyme, NOT the GD2 antigen: enzyme transcript level does not establish surface ganglioside density

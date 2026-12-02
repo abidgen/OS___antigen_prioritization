@@ -1,0 +1,1 @@
+2026-11-27T20:55:54Z	GPL10295.soft.gz	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL10295&targ=self&form=text&view=full

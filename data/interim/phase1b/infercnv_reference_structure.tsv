@@ -1,0 +1,12 @@
+patient	n_chromosomes	max_abs_chr_deviation	worst_chromosome	n_chr_dev_gt_0p02
+BC2	22	0.00376	chr18	0
+BC3	22	0.00365	chr21	0
+BC5	22	0.00229	chr19	0
+BC6	22	0.00144	chr4	0
+BC10	22	0.00324	chr6	0
+BC11	22	0.00293	chr4	0
+BC16	22	0.00164	chr19	0
+BC17	22	0.00346	chr13	0
+BC20	22	0.00164	chr4	0
+BC21	22	0.003	chr19	0
+BC22	22	0.00182	chr6	0

@@ -1,0 +1,4 @@
+cell_class	n_cells	n_scdbl_doublet	fraction
+indeterminate	24056	2667	0.1109
+malignant	31135	1970	0.0633
+non_malignant	43816	3244	0.074

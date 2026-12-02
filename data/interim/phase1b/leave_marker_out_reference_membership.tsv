@@ -1,0 +1,12 @@
+patient	n_reference_primary	n_reference_alternative	lost	gained	fraction_changed	alternative_above_floor	material
+BC10	10750	10750	0	0	0.0	True	False
+BC11	749	749	0	0	0.0	True	False
+BC16	4543	4543	0	0	0.0	True	False
+BC17	290	290	0	0	0.0	True	False
+BC2	3183	3183	0	0	0.0	True	False
+BC20	826	826	0	0	0.0	True	False
+BC21	2471	2471	0	0	0.0	True	False
+BC22	2526	2526	0	0	0.0	True	False
+BC3	3656	3656	0	0	0.0	True	False
+BC5	5494	5494	0	0	0.0	True	False
+BC6	4220	4220	0	0	0.0	True	False

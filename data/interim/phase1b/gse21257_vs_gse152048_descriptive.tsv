@@ -1,0 +1,50 @@
+gene	gse21257_bulk_state	gse21257_prevalence_53_samples	gse21257_median_log2	gse152048_feature_status	gse152048_median_malignant_detection_fraction	gse152048_mean_pseudobulk_cpm_malignant	gse152048_localization
+ADRB3	measured	0.0	7.221475498	measured_detected_below_threshold	0.0	0.0518410877268733	not_detected
+ALPL	measured	1.0	13.41855304	meets_detection_threshold_in_at_least_one_patient	0.4436482084690554	241.4461634296456	mixed
+AMIGO3	measured	0.0	7.226463593	measured_detected_below_threshold	0.0	0.0447716174139509	not_detected
+ATP4B	measured	0.0	7.296036972	measured_detected_below_threshold	0.0	0.0888463012837887	not_detected
+CALCR	measured	0.4528301886792453	7.702897891	measured_detected_below_threshold	0.0	0.0735402909083446	not_detected
+CCKAR	measured	0.0	7.230788516	meets_detection_threshold_in_at_least_one_patient	0.0	0.7853982117130773	not_detected
+CCR8	measured	0.0	7.122950562	measured_detected_below_threshold	0.0	0.0224979344083971	not_detected
+CD163	measured	0.9433962264150944	10.56417278	measured_detected_below_threshold	0.0140845070422535	5.41385328923322	nonmalignant_dominant
+CD276	measured	0.5283018867924528	7.959023528	meets_detection_threshold_in_at_least_one_patient	0.2417427969079409	51.06027822112205	shared
+CDH5	measured	0.9811320754716981	9.377477682	measured_detected_below_threshold	0.0042164441321152	1.295602979883571	nonmalignant_dominant
+CEACAM7	measured	0.0	7.208675173	measured_undetected	0.0	0.0	not_detected
+CHRNA9	measured	0.0	7.243034031	measured_detected_below_threshold	0.0	0.1167001570410841	not_detected
+CHRND	measured	0.0	7.255994851	measured_detected_below_threshold	0.0	0.04610045334849	not_detected
+CLRN1	measured	1.0	8.275094331	measured_undetected	0.0	0.0	not_detected
+CLRN2	unmapped_on_gpl10295			measured_undetected	0.0	0.0	not_detected
+DSG4	measured	0.0	7.247266008	measured_detected_below_threshold	0.0	0.0024685993501477	not_detected
+ERBB2	measured	0.0	7.563601421	meets_detection_threshold_in_at_least_one_patient	0.0689655172413793	13.91798444492762	not_detected
+ERVV-2	unmapped_on_gpl10295			measured_undetected	0.0	0.0	not_detected
+FCRL4	measured	0.0	7.183112218	measured_undetected	0.0	0.0	not_detected
+FCRL5	measured	0.018867924528301886	7.316363426	measured_detected_below_threshold	0.0	0.0191208441379455	not_detected
+FOLR1	measured	0.6037735849056604	8.12465656	meets_detection_threshold_in_at_least_one_patient	0.0472651038688774	19.92188577952035	not_detected
+GABRR3	measured	0.0	7.203399211	measured_detected_below_threshold	0.0	0.025385182417041	not_detected
+GALR2	measured	0.07547169811320754	7.227540339	measured_detected_below_threshold	0.0005252100840336	0.0760910845618849	not_detected
+GALR3	measured	0.0	7.296300961	measured_detected_below_threshold	0.0025945144551519	0.5752919610632736	not_detected
+GFRA4	measured	0.0	7.41479315	measured_detected_below_threshold	0.0	0.0033502777876127	not_detected
+GHSR	measured	0.0	7.314263717	measured_undetected	0.0	0.0	not_detected
+GPR33	unmapped_on_gpl10295			measured_undetected	0.0	0.0	not_detected
+IL9R	measured	0.0	7.364225923	measured_detected_below_threshold	0.0001905850962454	0.0993741147343129	not_detected
+IZUMO3	unmapped_on_gpl10295			measured_detected_below_threshold	0.0	0.0016751388938063	not_detected
+KCNG4	measured	0.0	7.249335451	measured_detected_below_threshold	0.0	0.0007934604563413	not_detected
+KCNK18	measured	0.0	7.206462577	measured_undetected	0.0	0.0	not_detected
+KIR3DL1	measured	0.0	7.286287035	measured_undetected	0.0	0.0	not_detected
+KLRF2	unmapped_on_gpl10295			measured_undetected	0.0	0.0	not_detected
+LRRC15	measured	0.9811320754716981	9.82722965	meets_detection_threshold_in_at_least_one_patient	0.0515106488360574	76.30869823887858	not_detected
+MC2R	measured	0.0	7.312093687	measured_detected_below_threshold	0.0	0.0016751388938063	not_detected
+MTNR1B	measured	0.0	7.294100872	measured_undetected	0.0	0.0	not_detected
+OR52N2	measured	0.07547169811320754	7.628954911	measured_undetected	0.0	0.0	not_detected
+OTOP2	measured	0.0	7.167129218	measured_detected_below_threshold	0.0	0.0016751388938063	not_detected
+PECAM1	measured	1.0	9.796646952	meets_detection_threshold_in_at_least_one_patient	0.0114942528735632	2.988571957404566	nonmalignant_dominant
+PRSS41	measured	0.0	7.223541868	measured_undetected	0.0	0.0	not_detected
+PTPRC	measured	0.3584905660377358	7.722265408	measured_detected_below_threshold	0.0210084033613445	6.049509880638127	nonmalignant_dominant
+RHO	measured	0.0	7.172779652	measured_detected_below_threshold	0.0	0.0116577106627106	not_detected
+RXFP2	measured	0.0	7.241842754	measured_undetected	0.0	0.0	not_detected
+SPAM1	measured	0.0	7.187429086	measured_undetected	0.0	0.0	not_detected
+TAS1R2	measured	0.0	7.212783405	measured_undetected	0.0	0.0	not_detected
+TAS2R8	measured	0.0	7.177142092	measured_detected_below_threshold	0.0	0.0091691549253731	not_detected
+TAS2R9	measured	0.0	7.184769437	measured_detected_below_threshold	0.0	0.0049371987002954	not_detected
+TMPRSS11B	measured	0.0	7.160309628	measured_detected_below_threshold	0.0	0.0069299180849032	not_detected
+ZACN	measured	0.018867924528301886	7.497251251	measured_detected_below_threshold	0.0003301964668978	0.0520199153102096	not_detected

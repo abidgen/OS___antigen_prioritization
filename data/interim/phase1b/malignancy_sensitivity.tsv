@@ -1,0 +1,12 @@
+variant	percentile	correlation_min	malignant	non_malignant	indeterminate	evaluable_patients	is_primary
+burden_p90_corr0.2	90.0	0.2	35970	41635	21402	11	False
+burden_p90_corr0.3	90.0	0.3	35452	41635	21920	11	False
+burden_p90_corr0.4	90.0	0.4	34310	41635	23062	11	False
+burden_p95_corr0.2	95.0	0.2	31458	43816	23733	11	False
+burden_p95_corr0.3	95.0	0.3	31135	43816	24056	11	True
+burden_p95_corr0.4	95.0	0.4	30385	43816	24806	11	False
+burden_p99_corr0.2	99.0	0.2	21229	45535	32243	10	False
+burden_p99_corr0.3	99.0	0.3	21141	45535	32331	10	False
+burden_p99_corr0.4	99.0	0.4	20871	45535	32601	10	False
+strict_named_lineage_plus_cnv			17607	43816	37584	9	False
+marker_only_NO_cnv			22782	76225	0	10	False

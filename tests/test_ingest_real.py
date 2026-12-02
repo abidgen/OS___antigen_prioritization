@@ -73,15 +73,36 @@ def test_atlas_cell_counts_reproduce_the_recorded_facts():
     assert int((msc >= 20).sum()) == 7
 
 
-def test_atlas_adt_panel_measures_no_candidate(C):
-    """Resolves the two-panel ADT figure: 114 surfaceome genes map exactly across BOTH panels,
-    but the pediatric pilot source measures none of them, so the pilot is RNA-only."""
+def test_atlas_adt_panel_overlap_is_measured_through_the_antibody_map(C):
+    """The audited figures. An earlier run compared antibody names (Hu.CD101) to HGNC symbols
+    and wrongly reported 0 overlap; the antibody->gene map gives 114 for the atlas panel.
+    Separately, 114 is the ATLAS panel alone, not the union across both panels (160)."""
+    a = pd.read_csv(need(IP / "adt_surfaceome_pediatric_atlas.tsv"), sep="\t")
+    g = pd.read_csv(need(IP / "adt_surfaceome_gse245108.tsv"), sep="\t")
+    u = pd.read_csv(need(IP / "adt_surfaceome_union.tsv"), sep="\t")
+    assert len(a) == 114 and len(g) == 118 and len(u) == 160
+    assert len(set(a.gene) & set(g.gene)) == 72
+    # the stored Phase 0b column is the atlas panel, not the union
+    surf = pd.read_csv(REPO / "data/interim/phase0b/surfaceome_measurability_by_protein.tsv",
+                       sep="\t")
+    assert set(surf.loc[surf.adt_exact.astype(bool), "hgnc_symbol"].dropna()) == set(a.gene)
     f = pd.read_csv(need(IP / "atlas_features.tsv"), sep="\t")
     f["measured"] = f.measured.astype(str).str.upper().eq("TRUE")
-    assert int(f[(f.assay == "ADT") & f.measured].gene.nunique()) == 0
     assert int(f[(f.assay == "RNA") & f.measured].gene.nunique()) == 2694
-    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t")
-    assert (dec.protein_evidence == "rna_only").all()
+
+
+def test_adt_is_unqualified_so_the_pilot_gate_stays_rna_only(C):
+    """The gate is RNA-only because no positive-control pair is registered, NOT because the
+    panel is empty. Unqualified ADT must neither flag nor clear."""
+    reg = C.tiers["adt_positive_controls"]
+    assert reg["status"] == "empty_for_pilot" and reg["entries"] == []
+    pe = pd.read_csv(need(IP / "candidate_protein_evidence.tsv"), sep="\t")
+    assert not pe.adt_qualified.any()
+    on_panel = pe[pe.on_any_adt_panel.astype(str).isin(["True", "true"])]
+    assert len(on_panel) == 160
+    assert (on_panel.adt_qc == "qc_failed_no_positive_control").all()
+    # candidates on the atlas panel report measured protein, for reporting only
+    assert int((pe.protein_evidence == "measured_ADT_unqualified").sum()) == 114
 
 
 # ------------------------------------------------------------------ Census
@@ -164,7 +185,7 @@ def test_gse152048_archives_are_patient_resolved_and_skip_mac_junk():
     assert len(s) == 11
     assert s.orientation_genes_x_cells.astype(str).str.upper().eq("TRUE").all()
     assert s.dir_matches_patient.astype(str).str.upper().eq("TRUE").all()
-    assert int(s.n_barcodes.sum()) == 130761      # raw, pre-QC (CLAUDE.md section 3)
+    assert int(s.n_barcodes.sum()) == 130761      # raw, pre-QC, from the 11 GEO archives
     assert int(s.n_mac_junk.sum()) == 37          # skipped, not read as data
     assert s.n_features.nunique() == 1 and int(s.n_features.iloc[0]) == 32864
 
@@ -221,3 +242,68 @@ def test_benchmarks_and_controls_on_the_liability_axis():
     assert len(stromal) == 5
     assert (stromal.localization_axis == "pending_tumor_processing").all()
     assert (stromal.liability_label == "not_scored_at_this_axis").all()
+
+
+# ------------------------------------------------------------------ denominator reconciliation
+def test_candidate_denominator_reconciles_across_stages():
+    """2,801 surfaceome candidates + 2 GD2 proxies = 2,803 requested. 566 are absent from the
+    FILTERED tumour matrix, leaving 2,237 in it. The 566 are NOT one thing: 114 are absent from
+    the CellRanger reference and genuinely unmeasured, and 452 were measured and removed by a
+    preprocessing filter. No candidate is dropped from the evidence table."""
+    r = pd.read_csv(need(IP / "candidate_denominator_reconciliation.tsv"), sep="\t")
+    surf = r[r.in_surfaceome_candidate_universe.astype(str).isin(["True", "true"])]
+    proxy = r[r.is_gd2_proxy.astype(str).isin(["True", "true"])]
+    assert len(surf) == 2801
+    assert len(proxy) == 2 and not proxy.in_surfaceome_candidate_universe.any()
+    assert len(r) == 2803
+    in_matrix = r[r.in_filtered_tumour_matrix.astype(str).isin(["True", "true"])]
+    assert len(in_matrix) == 2237
+    assert len(surf[surf.in_filtered_tumour_matrix.astype(str).isin(["True", "true"])]) == 2235
+    # the semantic split of the 566
+    unmeasured = r[r.feature_availability == "unmeasured_absent_from_reference"]
+    recovered = r[r.preprocessing_filter_status == "removed_by_min_3_cell_filter"]
+    assert len(unmeasured) == 114, "genes absent from the CellRanger reference"
+    assert len(recovered) == 452, "genes measured but removed by the >=3-cell filter"
+    assert len(unmeasured) + len(recovered) + len(in_matrix) == len(r)
+    # a recovered gene is MEASURED, never 'unmeasured'
+    assert (recovered.feature_availability == "measured_by_assay").all()
+    assert (recovered.tumour_assessment_status == "evaluable_from_full_feature_recovery").all()
+    assert not recovered.full_feature_status.str.startswith("unmeasured").any()
+    # all 11 benchmark and control genes were measured by the assay
+    for col in ("is_benchmark", "is_stromal_control", "is_liability_control"):
+        sub = r[r[col].astype(str).isin(["True", "true"])]
+        assert (sub.feature_availability == "measured_by_assay").all(), col
+
+
+def test_feature_availability_is_distinct_from_observed_expression():
+    """A gene removed by a preprocessing filter is measured. The semantic distinction must be
+    carried by two separate fields, not collapsed into one 'unmeasured' bucket."""
+    r = pd.read_csv(need(IP / "candidate_denominator_reconciliation.tsv"), sep="\t")
+    assert {"feature_availability", "preprocessing_filter_status",
+            "full_feature_status"} <= set(r.columns)
+    assert set(r.feature_availability) == {"measured_by_assay",
+                                           "unmeasured_absent_from_reference"}
+    assert set(r.preprocessing_filter_status) == {"retained_in_filtered_matrix",
+                                                  "removed_by_min_3_cell_filter",
+                                                  "absent_from_cellranger_reference"}
+    # the ONLY genes with an unmeasured observed state are the reference-absent ones
+    unmeas_obs = r[r.full_feature_status == "unmeasured_absent_from_reference"]
+    assert set(unmeas_obs.feature_availability) == {"unmeasured_absent_from_reference"}
+    # and every measured gene carries a real observation
+    meas = r[r.feature_availability == "measured_by_assay"]
+    assert set(meas.full_feature_status) <= {
+        "measured_undetected", "measured_detected_below_threshold",
+        "meets_detection_threshold_in_at_least_one_patient",
+        "measured_no_evaluable_patient"}
+
+
+def test_liability_denominator_is_unchanged_by_the_tumour_analysis():
+    """The liability census denominator must stay 2,801 regardless of tumour measurability."""
+    c = pd.read_csv(need(IP / "coverage_census.tsv"), sep="\t")
+    assert int(c.n_candidates.sum()) == 2801 and set(c.denominator) == {2801}
+    r = pd.read_csv(need(IP / "candidate_denominator_reconciliation.tsv"), sep="\t")
+    surf = r[r.in_surfaceome_candidate_universe.astype(str).isin(["True", "true"])]
+    absent = surf[~surf.in_filtered_tumour_matrix.astype(str).isin(["True", "true"])]
+    assert len(absent) == 566
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t")
+    assert absent.gene.isin(dec.gene).all()

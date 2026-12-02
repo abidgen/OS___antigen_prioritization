@@ -1,0 +1,6 @@
+evidence_confidence	indeterminate	malignant	non_malignant
+discordant_lineage_and_cnv	23624	0	0
+insufficient_classification_evidence	432	0	0
+malignant_compatible_lineage_with_strong_cnv	0	17607	0
+supported_nonmalignant_identity	0	0	43816
+uncertain_lineage_with_strong_cnv	0	13528	0

@@ -57,7 +57,7 @@ get_counts <- function(o, a) {
 #   SCT                            a normalized derivative of RNA, not an independent
 #                                  measurement; counts come from the RNA assay
 #   prediction.score.celltype.*    label-transfer scores from the DISCO and Stuart references,
-#                                  which is exactly the non-independence CLAUDE.md section 3
+#                                  which is exactly the non-independence the project's reference-independence rule
 #                                  warns about: they are predictions, never evidence
 #   predicted_ADT_Stuart           IMPUTED protein. It must never be merged with measured ADT
 #                                  (protein_evidence imputed_infinityflow vs measured_ADT), so
@@ -103,9 +103,27 @@ cand <- read.delim(cand_tsv, comment.char = "#")
 genes <- sort(unique(cand$gene[cand$candidate == "True" | cand$candidate == TRUE]))
 cat("candidates:", length(genes), "\n")
 
+# ADT features are ANTIBODY names (Hu.CD101, Hu.CD105-43A3), not HGNC symbols. Testing
+# `genes %in% rownames(ADT)` directly therefore matched nothing and produced the false claim
+# that the panel measures 0 of the 2,801 candidates (corrected 2026-11-27). The antibody->gene
+# map built in Phase 0b is applied instead; isotype controls and non-exact mappings (multi-gene,
+# complex, isoform-specific, glycan epitopes) never count as measuring a gene.
+adt_map_path <- file.path(dirname(dirname(prefix)), "phase0b", "adt_gene_map.tsv")
+adt_gene_for_feature <- function(features) {
+  if (!file.exists(adt_map_path)) {
+    warning("adt_gene_map.tsv not found; ADT feature presence left empty")
+    return(character(0))
+  }
+  mp <- read.delim(adt_map_path)
+  mp <- mp[mp$mapping_status == "exact" & !is.na(mp$hgnc_symbols) & mp$hgnc_symbols != "", ]
+  mp <- mp[mp$adt_feature %in% features, ]
+  unique(unlist(strsplit(mp$hgnc_symbols, ";")))
+}
+
 feat <- do.call(rbind, lapply(ASSAYS_USED, function(a) {
   f <- rownames(get_counts(obj, a))
-  data.frame(gene = genes, assay = a, measured = genes %in% f)
+  measured_names <- if (a == "ADT") adt_gene_for_feature(f) else f
+  data.frame(gene = genes, assay = a, measured = genes %in% measured_names)
 }))
 write.table(feat, paste0(prefix, "_features.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
 for (a in unique(feat$assay)) {
