@@ -513,3 +513,60 @@ def test_topology_is_evidence_not_a_gate_and_gpi_anchors_are_handled():
     assert "CCKAR" in set(small.gene), (
         "CCKAR meets the tumour detection threshold AND has a tiny ectodomain: that combination "
         "is the point of this evidence layer")
+
+
+def test_decision_packets_rest_on_a_premise_that_still_holds():
+    """The packets exist because six published targets clear this pipeline's tumour floor and
+    are removed by the liability gate. If either half of that stopped being true the packets
+    would be making an argument the data no longer supports, so pin both halves."""
+    import pandas as pd
+    SIX = ["MXRA8", "MMP14", "PTH1R", "ANKH", "CLMP", "RHBDL2"]
+    pk = REPO / "results" / "decision_packets"
+    assert pk.is_dir(), "run scripts/phase1b/decision_packets.py"
+
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t").set_index("gene")
+    gene = pd.read_csv(need(IP / "tumor_full_feature_gene_summary.tsv"), sep="\t").set_index("gene")
+
+    for g in SIX:
+        assert (pk / f"{g}.md").is_file(), g
+        assert dec.loc[g, "decision"] == "flagged", g
+        assert gene.loc[g, "median_detection_fraction"] >= 0.10, (
+            f"{g} no longer clears the tumour floor: the packets' premise is gone")
+    assert dec.loc["LRRC15", "decision"] != "flagged", "LRRC15 is the one survivor of the nine"
+    assert int(dec.loc["ANKH", "n_triggering"]) == 24
+
+    # every packet must carry the no-clinical-claim disclaimer; these name real published targets
+    for g in SIX:
+        t = (pk / f"{g}.md").read_text()
+        assert "clinically unsafe" in t and "not a toxicity prediction" in t, g
+        assert "no causal or clinical claims" in t, g
+
+    # the uncomfortable comparison must survive regeneration, not be quietly dropped
+    readme = (pk / "README.md").read_text()
+    assert "1.71" in readme and "lower enrichment" in readme, (
+        "the survivor's weaker enrichment ratio is reported on purpose; do not remove it")
+
+
+def test_the_interactive_views_empty_target_region_claim_holds():
+    """The published figure shades the region a viable candidate would occupy and its caption
+    says nothing is in it. That is a claim about every candidate, not only eligible ones, and
+    it is the figure's whole point -- so pin it here rather than only inside the app."""
+    import pandas as pd
+    dec = pd.read_csv(need(IP / "liability_candidate_decisions.tsv"), sep="\t")
+    gene = pd.read_csv(need(IP / "tumor_full_feature_gene_summary.tsv"), sep="\t")
+    m = dec.merge(gene[["gene", "median_detection_fraction", "in_cellranger_reference"]],
+                  on="gene")
+    m = m[m.in_cellranger_reference == True]                            # noqa: E712
+    box = m[(m.median_detection_fraction >= 0.10) & (m.n_triggering <= 2)]
+    assert len(box) == 0, (
+        f"a candidate now sits in the shaded 'target region': {sorted(box.gene)}. "
+        f"app/dashboard.py's caption claims that region is empty and must be corrected.")
+
+    html = REPO / "results" / "candidate_landscape.html"
+    assert html.is_file(), "run app/dashboard.py"
+    # collapse whitespace: the caption is prose in HTML, so line wrapping is arbitrary and a
+    # phrase can straddle a newline
+    t = " ".join(html.read_text().split())
+    assert "not a toxicity prediction" in t and "no causal or clinical claims" in t, (
+        "the standalone figure is shareable on its own; it must carry its own disclaimers")
+    assert "composite rank is computed or implied" in t

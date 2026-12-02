@@ -164,6 +164,23 @@ grounds for revision, and a revision that would rescue the benchmarks by relaxin
 threshold they fail cannot be distinguished from tuning. The reasoning is recorded in
 `docs/methodological_revision_assessment.md`.
 
+### Decision packets — the six published targets this gate excludes
+
+`results/decision_packets/` carries a one-page packet per gene. The deliverable asks for packets
+on the top candidates; the exploratory set is empty, so the externally published signature
+supplies the subjects instead, and those packets carry real content: a target someone nominated,
+with the normal-tissue evidence that argues against it, laid out so a reader can disagree with
+any single line. Each has a *How to disagree with this decision* section.
+
+**None of them claims a published target is unsafe.** A flag is a statement about RNA in a normal
+compartment at a chosen threshold, not a toxicity prediction.
+
+One result in there is uncomfortable and is reported rather than smoothed over: **`LRRC15`, the
+one gene of the nine this gate does not exclude, has a lower malignant-enrichment ratio (1.71×)
+than four of the six it does** (`MXRA8` 5.05×, `PTH1R` 5.54×, `RHBDL2` 3.66×, `CLMP` 3.27×). The
+survivor is not the strongest candidate on the tumour axis — it is the one that is clean on
+liability. That is what a gate does.
+
 ### Extracellular topology, resolved from UniProt (2026-12-02)
 
 The pilot reported accessibility as `unavailable` for all 2,801. It is now an evidence state,
@@ -283,6 +300,19 @@ data was ingested or reanalysed. Reproduce with
 
 ---
 
+## Interactive view
+
+`results/candidate_landscape.html` — **open it directly in a browser, no server required.**
+All 2,687 measured candidates, tumour expression on x, Tier A compartments on y, coloured by
+gate decision, with the published nine circled and labelled.
+
+The figure shades the region a viable CAR-T candidate would occupy — abundant in malignant
+cells, clean on liability — and **that region contains zero candidates of any decision class.**
+The two axes rise together because both read expression breadth, which is why moving the
+threshold line does not create a point in the box. `app/dashboard.py --serve` runs the Dash
+version with filters; the script asserts the empty-region claim before writing, so the figure
+cannot silently contradict its own caption.
+
 ## Coverage census
 
 Every one of the 2,801 candidates reached a decision state. `insufficient_evidence` is **not a
@@ -370,16 +400,23 @@ Read these as part of the result.
   head, all osteoarthritis/DJD, ages 52–74 — close to the opposite biological state from a
   growing metaphysis. The bias **cuts against safety**: an antigen expressed in proliferating
   pediatric osteoblasts can look convincingly tumour-specific against that comparator.
-- **Nine-donor bound on the primary normal reference**, so every pilot HSC decision is
-  `cleared_provisional`. The approved two-source production rule has not yet been exercised.
+- **Nine-donor bound on the primary normal reference.** *(Updated 2026-12-02: the two-source
+  production rule has now been exercised and all 40 survivors `cleared`, so the pilot's
+  `cleared_provisional` caveat is lifted.)* The bound itself remains: the second source
+  (GSE245108) has eight donors all aged 21–34, so a two-source `cleared` outcome is **not**
+  age-matched clearance and pediatric marrow coverage still rests on the atlas's nine donors.
 - **Non-independence of the normal references.** The pediatric atlas consumes the secondary bone
   dataset as one of its own annotation inputs, so agreement on *cell identity* between them is
   one observation, not independent replication.
 - **RNA–protein gap.** A CAR binds protein; this pipeline mostly scores RNA. Carried per
   candidate as `protein_evidence ∈ {measured_ADT, imputed_infinityflow, rna_only}`, never only
   as a global caveat. Imputed protein is never merged with measured.
-- **Extracellular topology not ingested**, so accessibility is `unavailable` for all 2,801 —
-  recorded as absent evidence, never scored as a biological failure.
+- **Extracellular topology is mostly predicted, not measured.** *(Resolved 2026-12-02; this
+  entry replaces "topology not ingested".)* 88.0% of candidates carry extracellular evidence,
+  but only 245 of 2,340 TOPO_DOM annotations are experimental — 2,085 are sequence-model
+  matches. An annotated extracellular region is not a demonstration that a CAR can bind:
+  epitope accessibility, glycosylation and surface density remain out of scope. 14 of the 40
+  gate survivors have an ectodomain under 50 residues.
 - **GD2 and the glycolipid blind spot.** GD2 is a ganglioside, not a protein product, and an
   RNA surfaceome method cannot rank it. The synthesis enzymes `B4GALNT1` and `ST8SIA1` are
   scored in a separate, labelled file and **never ranked against protein candidates**; enzyme

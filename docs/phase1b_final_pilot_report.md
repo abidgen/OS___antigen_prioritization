@@ -496,7 +496,12 @@ unsafety.
 
 ## 14. Proposed production-phase priorities
 
-1. **A pediatric growing-bone / growth-plate single-cell reference.** Highest-value
+1. **A pediatric growing-bone / growth-plate single-cell reference.** **SCOPED 2026-12-02**
+   (`docs/pediatric_bone_reference_scoping.md`): pubertal open-physis human growth-plate data
+   **does exist** — GSE288028 (single-cell, cartilage-focused, ~4 donors) and GSE246390 (bulk
+   biopsies from children, which could fill the organ-level bone bulk half GTEx lacks). Not
+   acquired. The binding constraint is that no dataset carries both growth-plate chondrocytes
+   and metaphyseal osteoblasts at donor counts near the production floor. Highest-value
    *scientific* search, but it serves **two separate uses that must be judged separately**, and
    an earlier draft of this section wrongly merged them:
 
@@ -536,12 +541,21 @@ unsafety.
    So this reference should be acquired on the strength of (a), with (b) treated as a secondary,
    explicitly bounded use. **It does not, on its own, fix the one methodological problem this
    pilot could identify but not fix** — an earlier version of this sentence claimed it did.
-2. **Ingest UniProt topology**, so extracellular accessibility becomes an evidence state rather
+2. ~~**Ingest UniProt topology**~~ — **DONE 2026-12-02** (`scripts/phase1b/uniprot_topology.py`).
+   88.0% of candidates carry extracellular evidence, but only 245 of 2,340 TOPO_DOM annotations
+   are experimental. **New finding: 14 of the 40 gate survivors have an ectodomain under 50
+   residues, including CCKAR** — one of only two candidates meeting the tumour detection
+   threshold. Original wording: so extracellular accessibility becomes an evidence state rather
    than a blank for all 2,801 candidates.
 3. **Qualified protein evidence** — GSE245108's 132-antibody CITE-seq panel with documented
    positive controls, keeping Infinity Flow imputed protein in its own tier and never merged
    with measured ADT.
-4. **Production HSC clearance** at 5 qualified donors per source across the atlas and
+4. ~~**Production HSC clearance**~~ — **DONE 2026-12-02**
+   (`docs/hsc_label_mapping.md`, `scripts/phase1b/hsc_production_decision.py`). All 40 clear at
+   production standard; the provisional caveat is removed. 126 genes that the atlas alone
+   cleared are flagged once the second source is consulted. A two-source `cleared` outcome is
+   **not** age-matched clearance: every GSE245108 donor is 21–34. Original wording: at 5
+   qualified donors per source across the atlas and
    GSE245108, replacing the provisional nine-donor pilot bound.
 5. **Expand the normal single-cell reference** so the 447 `insufficient_evidence` candidates and
    the 78 bulk-only positives can be resolved rather than left unassessable.
