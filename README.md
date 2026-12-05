@@ -439,18 +439,135 @@ Read these as part of the result.
 
 ---
 
-## Reproducing
+## Reproducing from scratch, step by step
+
+Everything is public data and every number in this repository comes from a step below. Steps are
+**idempotent**: downloads re-verify files already staged and never overwrite them, so an
+interrupted run can simply be repeated.
+
+**Before you start, two honest warnings.**
+
+- **Disk and time.** The raw inputs are **~20 GB** (the pediatric bone-marrow atlas alone is
+  15 GB) and derived intermediates another **~11 GB**. The single-cell steps are hours, not
+  minutes. A full cold run is most of a day.
+- **Two steps are stochastic.** inferCNV and scDblFinder are seeded but version-sensitive, so a
+  genuine from-scratch run may not reproduce the published tables **byte for byte**. That is why
+  checksum manifests are published: they pin what was actually computed. Scientific conclusions
+  are robust to this — the sensitivity analyses in step 5 exist precisely to show which results
+  depend on those calls — but do not expect identical hashes unless you skip to step 7.
+
+### Step 0 — environment
 
 ```bash
-mamba env create -f environment.yml          # plus a separate env for inferCNV
-PYTHONPATH=src python3 -m pytest tests/ -q   # 162 passed
-bash scripts/phase1b/run_phase1b_corrections.sh
-python3 -I scripts/phase1b/make_manifest.py data/interim/phase1b --verify-only
+mamba env create -f environment.yml
+mamba activate osarc-cart
+export OSARC_PY="$CONDA_PREFIX/bin/python"
+export OSARC_RSCRIPT="$CONDA_PREFIX/bin/Rscript"
 ```
 
-The verifier **exits 1 on a correct tree**: `SENSITIVITY_MANIFEST.txt` is superseded by its `_v2`
-and its 6 drifted entries are the documented correction. Exit 0 would mean a published snapshot
-had been silently rewritten. See `data/interim/phase1b/MANIFEST_README.md`.
+inferCNV and scDblFinder are **Bioconductor R packages installed into a separate environment**;
+they are intentionally not in `environment.yml`, because pinning them alongside the Python stack
+makes the solve unreliable. Steps 3 and 4 need them; every other step does not.
+
+### Step 1 — fetch and verify the inputs (network, ~20 GB)
+
+```bash
+bash scripts/phase0b/run_all_phase0b.sh
+```
+
+Fetches GSE152048, GSE21257, GTEx v10, HGNC, GENCODE v32, the Bausch-Fluck surfaceome, the
+Zenodo pediatric atlas and GSE245108, then runs the coverage and donor audits. GEO publishes no
+checksums, so each download is integrity-checked by type (`gzip -t`, tar listing, HDF5
+signature) before it is kept, and a sha256 plus an access line is recorded per file in
+`data/raw/<accession>/`.
+
+The UniProt topology reference is fetched separately (step 7 uses it):
+
+```bash
+# 20,429 reviewed human entries -> data/raw/uniprot/
+#   see data/raw/uniprot/ACCESS_LOG.txt for the exact query URL and date
+```
+
+### Step 2 — the decision contract and its tests (fast, no network)
+
+```bash
+bash scripts/phase1/run_phase1.sh
+```
+
+Builds the executable Tier A contract and enumerates **every combination of evidence states** to
+prove the precedence rules are total. Run this before anything expensive: if the contract does
+not hold, nothing downstream means anything.
+
+### Step 3 — malignant-cell calling (R, hours, stochastic)
+
+```bash
+bash scripts/phase1b/run_all_infercnv.sh      # inferCNV, per patient
+bash scripts/phase1b/run_scdbl_infercnv.sh    # scDblFinder doublet calls
+```
+
+Copy-number-based malignant calls, not marker-based — osteosarcoma is copy-number chaotic, and
+marker annotation alone would beg the question the pipeline is asking.
+
+### Step 4 — the pilot through the liability gate
+
+```bash
+scripts/phase1b/run_phase1b.sh                # add --skip-atlas to reuse atlas_*.tsv
+```
+
+Steps 5–10 in dependency order: candidate universe → atlas export (R, needs the 6.1 GB RDS,
+~5 min) → tumour ingestion validation → marrow donor evidence → Census compartment evidence
+(**resumable**; caches per compartment) → GTEx organ evidence and threshold sensitivity →
+the integrated Tier A gate and coverage census.
+
+### Step 5 — corrections and sensitivity analyses
+
+```bash
+bash scripts/phase1b/run_phase1b_corrections.sh
+```
+
+Twelve items: full-feature tumour evidence, denominator reconciliation, within-patient depth
+downsampling, pre-Scrublet cell export, classification-sensitivity propagation,
+leave-marker-out circularity, indeterminate-mesenchymal localization scenarios, GSE21257 bulk,
+Harmony annotation robustness, the integrated 2,801-candidate attrition, and manifest
+verification.
+
+### Step 6 — second-source marrow evidence and production HSC clearance
+
+```bash
+$OSARC_PY -I scripts/phase1b/gse245108_marrow_evidence.py \
+    data/raw/GSE245108 data/interim/phase1b
+$OSARC_PY -I scripts/phase1b/hsc_production_decision.py
+```
+
+The label mapping between the two marrow studies was **fixed in writing before any GSE245108
+expression was read** (`docs/hsc_label_mapping.md`), so "HSC" could not be defined against the
+result it produces.
+
+### Step 7 — evidence layers, diagnosis and outputs (fast, deterministic)
+
+```bash
+$OSARC_PY -I scripts/phase1b/uniprot_topology.py \
+    data/raw/uniprot/uniprot_human_reviewed_topology.tsv data/interim/phase1b
+$OSARC_PY -I scripts/phase1b/empty_set_diagnosis.py
+$OSARC_PY -I scripts/phase1b/external_signature_comparison.py
+$OSARC_PY -I scripts/phase1b/production_reachability.py
+$OSARC_PY -I scripts/phase1b/decision_packets.py
+$OSARC_PY    app/dashboard.py                       # --serve for the Dash version
+```
+
+These read only committed tables, so they **are** byte-reproducible and are the right place to
+start if you want to check the conclusions without a cold run.
+
+### Step 8 — verify
+
+```bash
+PYTHONPATH=src python3 -m pytest tests/ -q      # 168 passed
+$OSARC_PY -I scripts/phase1b/make_manifest.py data/interim/phase1b --verify-only
+```
+
+The verifier **exits 1 on a correct tree**: `SENSITIVITY_MANIFEST.txt` is superseded by its
+`_v2` and its 6 drifted entries are the documented correction. Exit 0 would mean a published
+snapshot had been silently rewritten. See `data/interim/phase1b/MANIFEST_README.md`.
 
 Published checksum manifests are **immutable**. A correction is published as a new versioned
 snapshot stating what it supersedes; the earlier one stays on disk.
@@ -465,7 +582,7 @@ snapshot stating what it supersedes; the earlier one stays on disk.
 | `scripts/phase1b/` | the pilot: tumour QC, classification, evidence assembly, sensitivity analyses |
 | `data/interim/phase1b/` | evidence tables, sensitivity outputs, checksum manifests |
 | `docs/` | the final pilot report and the methodological assessments |
-| `tests/` | 162 tests, including enumeration of the decision contract |
+| `tests/` | 168 tests, including enumeration of the decision contract |
 
 ### Data
 
