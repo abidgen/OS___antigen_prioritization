@@ -3,6 +3,10 @@
 data/raw/**
 !data/raw/**/
 !data/raw/**/ACCESS_LOG.txt
+# versioned supersessions of a provenance log (ACCESS_LOG.v2.txt and later): published
+# provenance is never rewritten in place, so a correction is a new file and must also be
+# tracked -- the bare ACCESS_LOG.txt exception above does not match it.
+!data/raw/**/ACCESS_LOG.v*.txt
 !data/raw/**/SHA256SUMS
 !data/raw/**/MANIFEST.txt
 

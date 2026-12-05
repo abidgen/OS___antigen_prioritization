@@ -1,0 +1,6 @@
+# ACCESS_LOG v2 — supersedes ACCESS_LOG.txt in this directory.
+# Reason: the v1 line recorded an absolute local staging path that carried incidental
+# tooling metadata and a session identifier. Nothing about the data access changed:
+# the timestamp, the source URL and the archive-to-file mapping are preserved exactly.
+# v1 is retained unedited, because published provenance is not rewritten in place.
+2026-11-25T13:15:51-05:00	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7730477/supplementaryFiles (local copy: staged under a local scratch directory)	PMC7730477_supp.zip -> 41467_2020_20059_MOESM1_ESM.pdf 41467_2020_20059_MOESM12_ESM.xlsx

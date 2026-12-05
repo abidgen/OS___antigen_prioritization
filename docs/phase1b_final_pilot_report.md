@@ -692,8 +692,6 @@ Manifests are now immutable: make_manifest.py verifies published snapshots, refu
 overwrite them, and records supersession in writing. No frozen configuration changed, no
 threshold relaxed, and the one permitted methodological revision is not consumed. 161 tests
 pass.
-
-Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>
 EOF
 )"
 ```

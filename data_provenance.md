@@ -336,6 +336,37 @@ either file is edited without a re-freeze. Verify with:
 sha256sum config/benchmarks.yaml config/decision_contract.yaml config/liability_tiers.yaml
 ```
 
+**Editorial re-freeze of `config/liability_tiers.yaml`, 2026-12-05, owner-authorised.**
+One `absent_reason` prose string (the `organ_bulk` bone entry) carried a cross-reference to a
+private planning document that is not part of the repository; the reference was removed so that
+committed files stand on their own. **Nothing else changed:** no threshold, compartment, tier,
+role, tissue list, donor floor or expected outcome.
+
+The change is *provably* non-functional rather than merely asserted to be. `absent_reason` is
+read by exactly one place in the codebase — a test asserting it is non-empty. The code that
+computes decisions reads `compartments`, `organ_bulk`, `role`, `tier` and `tissues`, and never
+the content of `absent_reason`.
+
+It was nonetheless verified by regeneration, not by inspection. The full configuration-dependent
+chain was rerun (`integrate_liability`, `hsc_production_decision`, `uniprot_topology`,
+`empty_set_diagnosis`, `external_signature_comparison`, `decision_packets`) and **all 146
+derived tables in `data/interim/` are byte-identical** to the pre-edit baseline. All four
+checksum manifests still verify and the full test suite passes.
+
+The upstream stochastic steps — inferCNV and scDblFinder — were deliberately **not** rerun. They
+do not read this configuration, and rerunning a stochastic step could alter published outputs
+and break the manifests, which would damage reproducibility rather than demonstrate it.
+
+| File | sha256 (2026-12-05) |
+|---|---|
+| `config/benchmarks.yaml` | `166c94ef4e6ee1dfcab6e9d8e457f7a58ebbba1ce17af60735a4d8674c4c6c24` |
+| `config/decision_contract.yaml` | `79be435ac83a3eedd5c615843fc76b4f9bdfa4b96a3394db14358d596d712a80` (unchanged) |
+| `config/liability_tiers.yaml` | `fbb7efac3b62e5eac15e86a748144de76c8fd3ef50ddb0d0852396e84c663678` |
+
+The superseded `liability_tiers.yaml` hash frozen on 2026-11-27 —
+`7e601d23ef9e287406a3ffdcc3634a7c876eb6dab375cc6f306eef569b808dff` — is retained in
+`config/benchmarks.yaml` as `superseded_sha256`, so the original freeze remains auditable.
+
 **Pre-analysis correction, 2026-11-27 (same day, before the freeze commit).** The owner
 reviewed the three files, verified the hashes, and required five targeted corrections, all
 applied before any score was computed: (1) the ADT coverage contradiction — no *benchmark* gene

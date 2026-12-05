@@ -1,6 +1,6 @@
 """The tumor axes: expression category, malignant-cell localization, antigen-negative fraction.
 
-Single-cell and bulk estimands are defined separately and never blended (CLAUDE.md 7). Every
+Single-cell and bulk estimands are defined separately and never blended. Every
 per-patient number carries its malignant-cell denominator; cohort calls are taken over
 evaluable patients, never over pooled cells.
 

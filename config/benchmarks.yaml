@@ -67,7 +67,14 @@ rule_files:
   liability_tiers:
     path: config/liability_tiers.yaml
     status_at_freeze: approved_provisional
-    sha256_at_freeze: "7e601d23ef9e287406a3ffdcc3634a7c876eb6dab375cc6f306eef569b808dff"
+    # RE-FREEZE, 2026-12-05, owner-authorised. Editorial only: one `absent_reason` prose string
+    # (organ_bulk bone) had a cross-reference to a private planning document removed. No
+    # threshold, compartment, tier, role or tissue list changed. The field is read by nothing
+    # that computes: code reads compartments, organ_bulk, role, tier and tissues, and
+    # `absent_reason` is touched only by a test asserting it is non-empty. Every downstream
+    # output was regenerated and verified byte-identical; see data_provenance.md section 6.
+    sha256_at_freeze: "fbb7efac3b62e5eac15e86a748144de76c8fd3ef50ddb0d0852396e84c663678"
+    superseded_sha256: "7e601d23ef9e287406a3ffdcc3634a7c876eb6dab375cc6f306eef569b808dff"   # the value frozen 2026-11-27
 
 decision_contract:              # retained key: the contract path, for anything already reading it
   path: config/decision_contract.yaml

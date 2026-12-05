@@ -146,7 +146,7 @@ organ_bulk:
       tissues: []
       absent_reason: >-
         GTEx has no bone, osteoblast or growth-plate tissue — the tissue of origin. This is the
-        project's central liability gap (CLAUDE.md 5.1). Tier B bone is assessed from the
+        project's central liability gap. Tier B bone is assessed from the
         pediatric atlas MSC compartment only, and no bone negative is reported as bone safety.
 
 # ---- ADT positive-control registry (decision_contract.yaml thresholds.adt.qualified_antibody) ----
